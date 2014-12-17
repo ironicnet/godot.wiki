@@ -1,13 +1,15 @@
 <p align="center"><img src="http://www.godotengine.org/wp/wp-content/uploads/2014/01/godot_logo_63px_alto-02-021.png"/></p>
-# Introduction
+# Introduccion
 
-Welcome to the Godot Engine documentation center. The aim of these pages is to provide centralized access to all documentation-related materials.
+Bienvenido al Centro de Documentación en Español del Motor Godot . El objetivo de estas páginas es de proveer un acceso centralizado a todos los materiales relacionados con la documentación.
 
-Items in ~~strikethrough~~ mean **the feature exists**, but documentation for it has not been written yet.
+Los elementos ~~tachados~~ signfica **que la funcionalidad existe**, pero que la documentación para ello no se ha escrito aùn.
 
-# Notice!
+# Atención!
 
-Some types and method names changed recently, please read this:
+Actualmente la wiki se encuentra en proceso de traducción, pero cualquier persona puede colaborar editando o añadiendo paginas.
+
+Algunos tipos y nombres de metodos cambiaron recientemente, por favor leer:
 * [SceneMainLoop -> SceneTree Notes](devel_scene_tree)
 
 # Roadmap
