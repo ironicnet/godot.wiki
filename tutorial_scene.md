@@ -30,29 +30,29 @@ In Godot, la habilidad para ordenar nodos en esta forma permite una poderosa her
 
 Esto probablemente no es claro aun y no tiene mucho sentido, pero todo hará clic unas cuantas secciones más adelante. El echo más importante para recordar por ahora es que los nodos existen y pueden ser ordenados de esta forma.
 
-### Scenes
+### Escenas
 
 <p align="center"><img src="images/scene.png"></p>
 
-Now that the existence of nodes has been defined, the next logical step is to explain what a Scene is.
-A scene is composed of a group of nodes organized hierarchically (in tree fashion). It has the following properties:
-*  A scene always has only one root node.
-*  Scenes can be saved to disk and loaded back.
-*  Scenes can be *instanced* (more on that later).
-*  Running a game means running a scene. 
-*  There can be several scenes in a project, but for it to start, one of them must selected to be loaded first.
+Ahora que la existencia de nodos ha sido definida, el próximo paso lógico es explicar que es una Escena.
+Una escena está compuesta de un grupo de nodos organizados jerárquicamente (en estilo de árbol). Esta tiene las siguientes propiedades:
+*  Una escena siempre tiene un solo nodo raíz
+*  Las Escenas pueden ser guardadas en disco y cargadas de vuelta.
+*  Las Escenas pueden ser *instanciadas* (más sobre eso después).
+*  Ejecutar un juego significa ejecutar una escena. 
+*  Puede haber varias escenas en un proyecto, pero para iniciar, una de ellas debe ser seleccionada para ser cargada primero.
 
-Basically, the Godot editor is a *scene editor*. It has plenty of tools for editing 2D and 3D scenes as well as user interfaces, but all the editor revolves around the concept of editing a scene and the nodes that compose it.
+Básicamente, El editor de Godot es un *editor de escena*. Tiene un montón de herramientas para editar escenas 2D y 3D, así como, una interfaz de usuario, pero todo el editor gira en torno al concepto de la edición de una escena y los nodos que la componen. 
 
-### Creating New Project
+### Creando un Nuevo Proyecto
 
-Theory is boring, so let's change subject and go practical. Following a long tradition in tutorials, the first project will be a hello world. For this, the editor will be used.
+La teoría es aburrida, entonces cambiemos de tema y vamos a lo practico. Siguiendo una larga tradición en tutoriales, El primer proyecto sera un Hola mundo. Para esto, el editor sera usado.
 
-When godot executable is run outside a project, the Project Manager appears. This helps developers manage their projects.
+Cuando Godot es ejecutado sin un proyecto, El Administrador de Proyectos aparece. Esto ayuda a los desarrolladores a gestionar sus proyectos.
 
 <p align="center"><img src="images/newproject.png"></p>
 
-To create a new project, the "New Project" option must be used. Choose and create a path for the project and specify the project name:
+Para crear un nuevo proyecto, la opción "New Project" debe ser usada. Elije y crea una ruta para el proyecto y especifica el nombre del proyecto:
 
 <p align="center"><img src="images/newproj.png"></p>
 
