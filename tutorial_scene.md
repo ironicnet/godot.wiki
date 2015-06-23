@@ -46,7 +46,7 @@ Básicamente, El editor de Godot es un *editor de escena*. Tiene un montón de h
 
 ### Creando un Nuevo Proyecto
 
-La teoría es aburrida, entonces cambiemos de tema y vamos a lo practico. Siguiendo una larga tradición en tutoriales, El primer proyecto sera un Hola mundo. Para esto, el editor sera usado.
+La teoría es aburrida, entonces cambiemos de tema y vamos a lo práctico. Siguiendo una larga tradición en tutoriales, El primer proyecto será un Hola mundo. Para esto el editor será usado.
 
 Cuando Godot es ejecutado sin un proyecto, El Administrador de Proyectos aparece. Esto ayuda a los desarrolladores a gestionar sus proyectos.
 
@@ -58,54 +58,53 @@ Para crear un nuevo proyecto, la opción "New Project" debe ser usada. Elije y c
 
 ### Editor
 
-Once the "New Project" is created, the next step is opening it. This will open the Godot editor. Here is how the editor looks when freshly opened:
+Luego que el "Nuevo Proyecto" es creado, el siguiente paso es abrirlo. Este abrirá el editor de Godot. Así es como el editor se ve cuando recién es abierto:
 
 <p align="center"><img src="images/editor.png"></p>
 
-
-As mentioned before, making games in Godot feels like being in a kitchen, so let's open the refrigerator and add some fresh nodes to the project. We'll begin with a Hello World! To do this, the "New Node" button must be pressed:
+Como mencioné antes, hacer juegos en Godot es como empezar en una cocina, vamos a abrir el refrigerador y agragar algunos nodos frescos al proyecto. Comenzaremos con un Hola Mundo!. Para hacer esto, El boton "New Node" debe ser presionado:
 
 <p align="center"><img src="images/newnode.png"></p>
 
-
-This will open the Create Node dialog, showing the long list of nodes that can be created:
+Este abrirá el dialogo de Creador de Nodo, mostrando una larga lista de nodos que pueden ser creados:
 
 <p align="center"><img src="images/createnode.png"></p>
 
-From there, select the "Label" node first. Searching for it is probably the quickest way:
+Desde allí, selecciona el nodo "Label" primero. Buscar por él es probablemente la forma más rápida:
 
 <p align="center"><img src="images/nodesearch.png"></p>
- 
-And finally, create the Label! A lot happens when Create is pressed:
+
+Y finalmente, crea el Label! Un montón de cosas pasan cuando Crear es presionado:
 
 <p align="center"><img src="images/addedlabel.png"></p>
 
-First of all, the scene is changed to the 2D editor (because Label is a 2D Node type), and the Label appears, selected, at the top left corner of the viewport.
-The node appears in the scene tree editor (box in the top right corner), and the label properties apear in the Inspector (box in the bottom right corner).
+Primero que todo, la escena es cambiada al editor 2D (porque Label es un tipo de nodo 2D), y el Label aparece seleccionado, en la esquina superior izquierda del Viewport.
 
-The next step, will be to change the "Text" Property of the label, let change it to "Hello, World!":
+El nodo aparece en el editor de árbol de la escena (caja en la esquina superior derecha), y el las propiedades de Label aparecen en el Inspector (caja en la esquina inferior derecha)
+
+El siguiente paso, sera cambiar la propiedad "Text" del Label, cambialo a "Hello, World!":
 
 <p align="center"><img src="images/hw.png"></p>
 
-Ok, everything's ready to run the scene! Press the PLAY SCENE Button on the top bar (or hit F6):
+Bien, todo esta listo para ejecutar la escena!, Presiona el botón PLAY SCENE en la barra superior (o presiona F6)
 
 <p align="center"><img src="images/playscene.png"></p>
 
-Aaaand.. Oops.
+Yyyyy.. Oops.
 
 <p align="center"><img src="images/neversaved.png"></p>
 
-Scenes need to be saved to be run, so save the scene to something like hello.scn in Scene -> Save:
+Las Escenas necesitan ser guardadas para ser ejecutadas, entonces guarda la escena con algo como hello.scn en Scene -> Save:
 
 <p align="center"><img src="images/savescene.png"></p>
  
-And here's when something funny happens. The file dialog is a special file dialog, and only allows to save inside the project. The project root is "res://" which means "resource path. This means that files can only be saved inside the project. For the future, when doing file operations in Godot, remember that "res://" is the resource path, and no matter the platform or install location, it is the way to locate where resource files are from inside the game.
+Y aqui es cuando algo divertido pasa. El dialogo de archivo es un dialogo de archivo especial, y solo permite guardar dentro del proyecto. La raíz del proyecto es "res://" que significa "ruta de recursos". Esto quiere decir que los archivos pueden ser solo guardados dentro del proyecto. Para el futuro, cuando hagas operaciones con archivos en Godot, recuerda que "res://" es la ruta de recursos, y no importa la plataforma o la ubicación de instalación, esta es la forma de ubicar donde están los archivos de recursos dentro del juego 
 
-After saving the scene and pressing run scene again, the "Hello, World!" demo should finally execute:
+Después guarda la escena y presiona ejecutar escena de nuevo, El demo "Hello, World!" debería finalmente ejecutarse:
 
 <p align="center"><img src="images/helloworld.png"></p>
 
-Success!!
+Listo!!
 
 ### Configuring the Project
 
