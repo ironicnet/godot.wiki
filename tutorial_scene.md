@@ -108,9 +108,9 @@ Listo!!
 
 ### Configurando el Proyecto
 
-Bien, es tiempo de de hacer alguna configuración del proyecto, Justo ahora, la unica forma de ejecutar algo es ejecutar la escena actual. Los Proyectos, sin embargo, tienen muchas escenas entonces una de ellas debe ser elejida como la escena principal. Esta escena es la única que será cargada al momento de que el proyecto se ejecute.
+Bien, es tiempo de de hacer alguna configuración del proyecto, Justo ahora, la única forma de ejecutar algo es ejecutar la escena actual. Los Proyectos, sin embargo, tienen muchas escenas entonces una de ellas debe ser elegida como la escena principal. Esta escena es la única que será cargada al momento de que el proyecto se ejecute.
 
-Esas configuraciones son todas almacenadas en el archivo engine.cfg, cual es un archivo de texto plano en formato ini de Windows, para fácilmente editarlo. Hay docenas de configuraciones que pueden ser cambiadas en ese archivo para alterar como un proyecto se ejecuta, así que para hacer las cosas más simples, un dialogo de configuración de proyecto existe, que es una especie de interfaz para editar engine.cfg.
+Esas configuraciones son todas almacenadas en el archivo engine.cfg, cual es un archivo de texto plano en formato ini de Windows, para fácilmente editarlo. Hay docenas de configuraciones que pueden ser cambiadas en ese archivo para alterar como un proyecto se ejecuta, así que para hacer las cosas más simples, existe un dialogo de configuración del proyecto, que es una especie de interfaz para editar engine.cfg.
 
 Para entrar al dialogo, simplemente ve a Scene -> Project Settings.
 
@@ -120,7 +120,7 @@ Luego la ventana se abre, la tarea será seleccionar una escena principal. Esto 
 
 Con este cambio, presionando el simple boton Play (o F5) podra ejecutar el proyecto, no importa qué escena se está editando.
 
-volviendo al dialogo de configuraciones del proyecto. Este dialogo provee un montón de opciones que pueden ser agregadas al engine.cfg y mostrar sus valores por defecto. Si el valor por defecto esta bien, entonces no es necesario cambiarlo. Cuando un valor es cambiado, un tique es marcado a la izquierda del nombre. Esto significa que la propiedad será guardada al archivo engine.cfg y recordada.
+volviendo al dialogo de configuraciones del proyecto. Este dialogo provee un montón de opciones que pueden ser agregadas al engine.cfg y mostrar sus valores por defecto. Si el valor por defecto está bien, entonces no es necesario cambiarlo. Cuando un valor es cambiado, un tique es marcado a la izquierda del nombre. Esto significa que la propiedad será guardada al archivo engine.cfg y recordada.
 
 Como nota al margen, para futuras referencias y un poco fuera de contexto (este es el primer tutorial después de todo!), es también posible agregar opciones de configuraciones personalizadas y leerlas en tiempo de ejecución usando el singletón [Globals](class_globals).
 
