@@ -19,9 +19,9 @@ Pero vamos a lo básico. Un nodo es un elemento básico para crear juegos, y tie
 
 *  Tiene un nombre.
 *  tiene propiedades editables.
-*  Pueden recibir una llamada a procesar en cada frame.
-*  Pueden ser extendidos (tener más funciones).
-*  Pueden ser agregados a otros nodos como hijos.
+*  Puede recibir una llamada a procesar en cada frame.
+*  Puede ser extendido (tener más funciones).
+*  Puede ser agregado a otros nodos como hijo.
 
 <p align="center"><img src="images/tree.png"></p>
 Lo ultimo es muy importante. Los nodos pueden tener otros nodos como hijos. Cuando se ordena en esta forma, los nodos se convierten en un *árbol*.
