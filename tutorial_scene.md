@@ -18,7 +18,7 @@ Hay docenas de ellos.
 Pero vamos a lo básico. Un nodo es un elemento básico para crear juegos, y tiene las siguientes características:
 
 *  Tiene un nombre.
-*  tiene propiedades editables.
+*  Tiene propiedades editables.
 *  Puede recibir una llamada a procesar en cada frame.
 *  Puede ser extendido (tener más funciones).
 *  Puede ser agregado a otros nodos como hijo.
