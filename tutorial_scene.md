@@ -80,13 +80,13 @@ Y finalmente, crea el Label! Un montón de cosas pasan cuando Crear es presionad
 
 Primero que todo, la escena es cambiada al editor 2D (porque Label es un tipo de nodo 2D), y el Label aparece seleccionado, en la esquina superior izquierda del Viewport.
 
-El nodo aparece en el editor de árbol de la escena (caja en la esquina superior derecha), y el las propiedades de Label aparecen en el Inspector (caja en la esquina inferior derecha)
+El nodo aparece en el editor de árbol de la escena (caja en la esquina superior derecha), y las propiedades de Label aparecen en el Inspector (caja en la esquina inferior derecha)
 
-El siguiente paso, sera cambiar la propiedad "Text" del Label, cambialo a "Hello, World!":
+El siguiente paso, será cambiar la propiedad "Text" del Label, cambialo a "Hello, World!":
 
 <p align="center"><img src="images/hw.png"></p>
 
-Bien, todo esta listo para ejecutar la escena!, Presiona el botón PLAY SCENE en la barra superior (o presiona F6)
+Bien, todo está listo para ejecutar la escena!, Presiona el botón PLAY SCENE en la barra superior (o presiona F6)
 
 <p align="center"><img src="images/playscene.png"></p>
 
@@ -94,11 +94,11 @@ Yyyyy.. Oops.
 
 <p align="center"><img src="images/neversaved.png"></p>
 
-Las Escenas necesitan ser guardadas para ser ejecutadas, entonces guarda la escena con algo como hello.scn en Scene -> Save:
+Las Escenas necesitan ser guardadas para ser ejecutadas, entonces guarda la escena como hello.scn en Scene -> Save:
 
 <p align="center"><img src="images/savescene.png"></p>
  
-Y aqui es cuando algo divertido pasa. El dialogo de archivo es un dialogo de archivo especial, y solo permite guardar dentro del proyecto. La raíz del proyecto es "res://" que significa "ruta de recursos". Esto quiere decir que los archivos pueden ser solo guardados dentro del proyecto. Para el futuro, cuando hagas operaciones con archivos en Godot, recuerda que "res://" es la ruta de recursos, y no importa la plataforma o la ubicación de instalación, esta es la forma de ubicar donde están los archivos de recursos dentro del juego 
+Y aquí es cuando algo divertido pasa. El dialogo de archivo es un dialogo de archivo especial, y solo permite guardar dentro del proyecto. La raíz del proyecto es "res://" que significa "ruta de recursos". Esto quiere decir que los archivos pueden ser solo guardados dentro del proyecto. Para el futuro, cuando hagas operaciones con archivos en Godot, recuerda que "res://" es la ruta de recursos, y no importa la plataforma o la ubicación de instalación, esta es la forma de ubicar donde están los archivos de recursos dentro del juego 
 
 Después guarda la escena y presiona ejecutar escena de nuevo, El demo "Hello, World!" debería finalmente ejecutarse:
 
