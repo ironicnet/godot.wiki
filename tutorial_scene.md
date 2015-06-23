@@ -10,7 +10,7 @@ Entonces, Como hace un chef para crear una receta?. Las recetas están divididas
 
 Hacer juegos en Godot se siente más o menos de la misma manera. Usar el motor se siente como empezar en una cocina. En esta cocina, los *nodos* son como un refrigerador lleno de ingredientes frescos para cocinarlos.
 
-Hay muchos tipos de nodos, algunos muestran imágenes, otros tocan sonido, otros muestran modelos 3D, etc.
+Hay muchos tipos de nodos, algunos muestran imágenes, otros reproducen sonido, otros muestran modelos 3D, etc.
 Hay docenas de ellos.
 
 ### Nodos
