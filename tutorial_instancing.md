@@ -28,52 +28,51 @@ Descomprime esta escena en cualquier lugar de tu preferencia. Luego, agrégala a
 
 Simplemente navega hasta dentro de la carpeta del proyecto y abre el archivo "engine.cfg". El nuevo proyecto aparecerá en la lista de proyectos. Edita el proyecto utilizando la opción "Edit".
 
-This project contains two scenes "ball.scn" and "container.scn". The ball scene is just a ball with physics, while container scene has a nicely shaped collision, so balls can be thrown in there.
+Este proyecto contiene dos escenas "ball.scn" y "container.scn". La escena de la pelota consiste simplemente en una pelota con propiedades físicas ("physics"), mientras que la escena contenedora tiene una colisión apropiadamente establecida, de modo que las pelotas puedan ser arrojadas a la misma.
 
 <p align="center"><img src="images/ballscene.png"></p>
 <p align="center"><img src="images/contscene.png"/></p>
 
-Open the container scene, then select the root node:
+Abre la escena contenedora, y luego selecciona el nodo raíz:
 
 <p align="center"><img src="images/controot.png"/></p>
 
-Afterwards, push the '+' shaped button, this is the instancing button!
+A continuación, presiona el botón con el símbolo "+". Este es el botón de instanciación!
 
 <p align="center"><img src="images/continst.png"/></p>
 
-Select the ball scene (ball.scn), the ball should appear in the origin (0,0), move it to around the center
-of the scene, like this:
+Selecciona la escena de la pelota (ball.scn). La pelota debería aparecer en el origen de coordenadas (0,0). Muévela alrededor del centro de la escena, así:
 
 <p align="center"><img src="images/continstanced.png"/></p>
 
-Press Play and Voila! 
+Presiona "Play" y Voila!
 
 <p align="center"><img src="images/playinst.png"/></p>
 
-The instanced ball fell to the bottom of the pit. 
+La pelota instanciada cayó en el fondo del pozo. 
 
-###A Little More
+###Un poco más
 
-There can be as many instances as desired in a scene, just try instancing more balls, or duplicating them (ctrl-D or duplicate button):
+Pueden haber tantas instancias en una escena como se desee. Sólo intenta instanciar más pelotas o duplicarlas (presionando "ctrl-D" o el botón "Duplicate"):
 
 <p align="center"><img src="images/instmany.png"/></p>
 
-Then try running the scene again:
+Luego intenta correr la escena otra vez:
 
 <p align="center"><img src="images/instmanyrun.png"/></p>
 
-Cool, huh? This is how instancing works.
+Está bueno, no? Así es como funciona el instanciamiento.
 
-###Editing Instances
+###Editando instancias
 
-Select one of the many copies of the balls and go to the property editor. Let's make it bounce a lot more, so look for the bounce parameter and set it to 1.0:
+Selecciona una de las muchas copias de la pelota y ve al editor de propiedades ("Property Editor"). Hagamos que rebote mucho más, buscando el parámetro "Bounce" y estableciéndolo a "1.0":
 
 <p align="center"><img src="images/instedit.png"/></p>
 
-The next it will happen is that a green "revert" button appears. When this button is present, it means we modified a property from the instanced scene to override for a specific value in this instance. Even if that property is modified in the original scene, the custom value will always overwrite it. Pressing the revert button will restore the property to the original value that came from the scene.
+Lo próximo que sucederá es que aparecerá un botón verde con la etiqueta "Revert". Cuando este botón está presente, significa que hemos modificado una propiedad en la escena instanciada, ignorando su valor original. Aún cuando esa propiedad es modificada en la escena original, el valor establecido siempre prevalecerá por sobre el de la escena original. Al presionar el botón "Revert" se reestablecerá la propiedad a su valor por defecto, proveniente de la escena original.
 
-###Conclusion
+###Conclusión
 
-Instancing seems handy, but there is more to it than it meets the eye! The next part of the instancing tutorial should cover the rest..
+El instanciamiento resulta provechoso, pero hay más en esto de lo que se ve a simple vista! La próxima parte del tutorial de instanciamiento debería cubrir el resto.
 
 
