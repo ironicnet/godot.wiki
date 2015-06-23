@@ -23,7 +23,7 @@ Algunos tipos y nombres de metodos cambiaron recientemente, por favor leer:
 ####  Basic (Step by Step)
 
  1.  [Escenas y Nodos](tutorial_scene)
- 2.  [Instancing](tutorial_instancing)
+ 2.  [Instanciamiento](tutorial_instancing)
  3.  [Instancing (Continued)](tutorial_instancing_2)
  4.  [Scripting](tutorial_scripting)
  5.  [Scripting (Continued)](tutorial_scripting_2)
