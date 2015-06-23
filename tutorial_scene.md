@@ -106,26 +106,25 @@ Después guarda la escena y presiona ejecutar escena de nuevo, El demo "Hello, W
 
 Listo!!
 
-### Configuring the Project
+### Configurando el Proyecto
 
-Ok, It's time to do some configuration to the project. Right now, the only way to run something is to execute the current scene. Projects, however, have several scenes so one of them must be set as the main scene. This scene is the one that will be loaded at the time the project is run. 
+Bien, es tiempo de de hacer alguna configuración del proyecto, Justo ahora, la unica forma de ejecutar algo es ejecutar la escena actual. Los Proyectos, sin embargo, tienen muchas escenas entonces una de ellas debe ser elejida como la escena principal. Esta escena es la única que será cargada al momento de que el proyecto se ejecute.
 
-These settings are all stored in the engine.cfg file, which is a plaintext file in win.ini format, for easy editing. There are dozens of settings that can be set in that file to alter how a project executes, so to make matters simpler, a project setting dialog exists, which is sort of a frontend to editing engine.cfg
+Esas configuraciones son todas almacenadas en el archivo engine.cfg, cual es un archivo de texto plano en formato ini de Windows, para fácilmente editarlo. Hay docenas de configuraciones que pueden ser cambiadas en ese archivo para alterar como un proyecto se ejecuta, así que para hacer las cosas más simples, un dialogo de configuración de proyecto existe, que es una especie de interfaz para editar engine.cfg.
 
-To access that dialog, simply go to Scene -> Project Settings.
+Para entrar al dialogo, simplemente ve a Scene -> Project Settings.
 
-Once the window opens, the task will be to select a main scene. This can be done easily by changing the application/main_scene property and selecting 'hello.scn'.
+Luego la ventana se abre, la tarea será seleccionar una escena principal. Esto puede hacerse fácilmente cambiando la propiedad application/main_scene y seleccionado 'hello.scn'.
 
 <p align="center"><img src="images/main_scene.png"></p>
 
-With this change, pressing the regular Play button (or F5) will run the project, no matter which scene is being edited.
+Con este cambio, presionando el simple boton Play (o F5) podra ejecutar el proyecto, no importa qué escena se está editando.
 
-Going back to the project settings dialog. This dialog provides a lot of options that can be added to engine.cfg and show their default values. If the default value is ok, then there isn't any need to change it.
-When a value is changed, a tick is marked to the left of the name. This means that the property will be saved to the engine.cfg file and remembered. 
+volviendo al dialogo de configuraciones del proyecto. Este dialogo provee un montón de opciones que pueden ser agregadas al engine.cfg y mostrar sus valores por defecto. Si el valor por defecto esta bien, entonces no es necesario cambiarlo. Cuando un valor es cambiado, un tique es marcado a la izquierda del nombre. Esto significa que la propiedad será guardada al archivo engine.cfg y recordada.
 
-As a side note, for future reference and a little out of context (this is the first tutorial after all!), it is also possible to add custom configuration options and read them in run-time using the [Globals](class_globals) singleton. 
+Como nota al margen, para futuras referencias y un poco fuera de contexto (este es el primer tutorial después de todo!), es también posible agregar opciones de configuraciones personalizadas y leerlas en tiempo de ejecución usando el singletón [Globals](class_globals).
 
-### To Be Continued...
 
-This tutorial talks about "Scene**s** and Node**s**", but so far there has been only **one** scene and **one** node! Don't worry, the next tutorial will deal with that...
+### Continuará...
 
+Este tutorial habla sobre "Escena**s** y Nodo**s**", pero hasta ahora ha habido solo **una** escena y **un** nodo! No te preocupes, el próximo tutorial se ocupará de eso...
