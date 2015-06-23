@@ -1,34 +1,34 @@
-# Scenes and Nodes
+# Escenas y Nodos
 
-### Introduction
+### Introducción
 
 <p align="center"><img src="images/chef.png"></p>
 
-Imagine for a second that you are not a game developer anymore. Instead, You are a chef! Change your hipster outfit for a toque and a double breasted jacket. Now, instead of making games, you create new and delicious recipes for your guests. 
+Imagina por un segundo que tu no eres más un desarrollador de juegos, sino, un chef!, así que cambia tu estilo hipster y cámbiala por un toque y una chaqueta doblemente abotonada. Ahora, en vez de hacer juegos, tu creas unas nuevas y deliciosas recetas para tus invitados.
 
-So, how does a chef create a recipe? Recipes are divided in two sections, the first is the ingredients and the second is the instructions to prepare it. This way, anyone can follow the recipe and savor your magnificent creation.
+Entonces, Como hace un chef para crear una receta?. Las recetas están divididas en 2 partes, la primera son los ingredientes y la segunda las instrucciones para prepararla. De esta forma, cualquiera puede seguir la receta y saborear su magnifica creación.
 
-Making games in Godot feels pretty much the same way. Using the engine feels like being in a kitchen. In this kitchen, *nodes* are like a refrigerator full of fresh ingredients to cook with.
+Hacer juegos en Godot se siente más o menos de la misma manera. Usar el motor se siente como empezar en una cocina. En esta cocina, los *nodos* son como un refrigerador lleno de ingredientes frescos para cocinarlos.
 
-There are many types of nodes, some show images, others play sound, other nodes display 3D models, etc. There's dozens of them.
+Hay muchos tipos de nodos, algunos muestran imágenes, otros tocan sonido, otros muestran modelos 3D, etc.
+Hay docenas de ellos.
 
-### Nodes
+### Nodos
 
-But let's go to the basics. A node is a basic element for creating a game, it has the following characteristics:
+Pero vamos a lo básico. Un nodo es un elemento básico para crear juegos, y tiene las siguientes características:
 
-*  Has a name.
-*  Has editable properties.
-*  Can receive a callback to process every frame.
-*  Can be extended (to have more functions).
-*  Can be added to other nodes as children.
-
+*  Tiene un nombre.
+*  tiene propiedades editables.
+*  Pueden recibir una llamada a procesar en cada frame.
+*  Pueden ser extendidos (tener más funciones).
+*  Pueden ser agregados a otros nodos como hijos.
 
 <p align="center"><img src="images/tree.png"></p>
-The last one is very important. Nodes can have other nodes as children. When arranged in this way, the nodes become a *tree*. 
+Lo ultimo es muy importante. Los nodos pueden tener otros nodos como hijos. Cuando se ordena en esta forma, los nodos se convierten en un *árbol*.
 
-In Godot, the ability to arrange nodes in this way creates a powerful tool for organizing the projects. Since different nodes have different functions, combining them allows to create more complex functions.
+In Godot, la habilidad para ordenar nodos en esta forma permite una poderosa herramienta para organizar los proyectos. Dado que los diferentes nodos tienen diferentes funciones, combinarlos permite crear funciones más complejas.
 
-This is probably not clear yet and it makes little sense, but everything will click a few sections ahead. The most important fact to remember for now is that nodes exist and can be arranged this way.
+Esto probablemente no es claro aun y no tiene mucho sentido, pero pero todo hará clic unas cuantas secciones mas adelante. El echo mas importante para recordar por ahora es que los nodos existen y pueden ser ordenados de esta forma.
 
 ### Scenes
 
