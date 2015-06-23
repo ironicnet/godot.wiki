@@ -28,7 +28,7 @@ Lo último es muy importante. Los nodos pueden tener otros nodos como hijos. Cua
 
 In Godot, la habilidad para ordenar nodos en esta forma permite una poderosa herramienta para organizar los proyectos. Dado que los diferentes nodos tienen diferentes funciones, combinarlos permite crear funciones más complejas.
 
-Esto probablemente no es claro aun y no tiene mucho sentido, pero pero todo hará clic unas cuantas secciones mas adelante. El echo mas importante para recordar por ahora es que los nodos existen y pueden ser ordenados de esta forma.
+Esto probablemente no es claro aun y no tiene mucho sentido, pero todo hará clic unas cuantas secciones más adelante. El echo más importante para recordar por ahora es que los nodos existen y pueden ser ordenados de esta forma.
 
 ### Scenes
 
