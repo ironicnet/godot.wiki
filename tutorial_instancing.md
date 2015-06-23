@@ -2,31 +2,31 @@
 
 ###Rationale
 
-Having a scene and throwing nodes to it might work for small projects, but as a project grows, more and more nodes are used and it can quickly become unmanageable. To solve this, Godot allows a project to be separated in several scenes. This, however, does not work the same way as in other game engines. In fact, it's quite different, So please do not skip this tutorial!
+Tener una escena y arrojarle nodos puede funcionar en proyectos pequeños, pero a medida que los proyectos crecen, se utilizan más y más nodos y el trabajo puede volverse rápidamente inmanejable. Para resolver esto, Godot permite que los proyectos sean divididos en varias escenas. Esto, sin embargo, no funciona de igual manera en otros motores de desarrollo de juegos. De echo, es bastante diferente, motivo por el cual no deberías perderte este tutorial!
 
-To recap: A scene is a collection of nodes organized as a tree, where they can have only one single node as the tree root. 
+Recapitulando: Una escena es una colección de nodos organizados en una estructura de árbol, donde sólo puede haber un solo nodo actuando como raíz. 
 
 <p align="center"><img src="images/tree.png"/></p>
 
-In Godot, a scene can be created and saved it to disk. As many scenes can be created and saved as desired.
+En Godot, una escena puede ser creada y guardada en el disco. Pueden crearse y guardarse tantas escenas como se desee.
 
 <p align="center"><img src="images/instancingpre.png"/></p>
 
-Afterwards, while editing an existing or a new scene, other scenes can be instanced as part of it:
+Luego, mientras se está editando una escena existente o una nueva, otras escenas pueden instanciarse como parte de ésta:
 
 <p align="center"><img src="images/instancing.png"/></p>
 
-In the above picture, Scene B was added to Scene A as an instance. It may seem weird at first, but at the end of this tutorial it will make complete sense!
+En figura anterior, la Escena B fue agregada a la Escena A como una instancia. Puede parecer extraño en un principio, pero al final de este tutorial tendrá mucho sentido!
 
-###Instancing, Step by Step
+###Instanciamiento, paso a paso
 
-To learn how to do instancing, let's start with downloading a [pre-made scene](media/instancing.zip).
+Para aprender cómo hacer un instanciamiento, comencemos por descargar una escena preparada para tales efectos [pre-made scene](media/instancing.zip).
 
-Unzip this scene in any place of our preference. Then, add this scene to the project manager using the 'Import' option:
+Descomprime esta escena en cualquier lugar de tu preferencia. Luego, agrégala al "Project Manager" usando la opción "Import":
 
 <p align="center"><img src="images/importproject.png"/></p>
 
-Simply browse to inside the project location and open the "engine.cfg" file. The new project will appear on the list of projects. Edit the project by using the 'Edit' option.
+Simplemente navega hasta dentro de la carpeta del proyecto y abre el archivo "engine.cfg". El nuevo proyecto aparecerá en la lista de proyectos. Edita el proyecto utilizando la opción "Edit".
 
 This project contains two scenes "ball.scn" and "container.scn". The ball scene is just a ball with physics, while container scene has a nicely shaped collision, so balls can be thrown in there.
 
