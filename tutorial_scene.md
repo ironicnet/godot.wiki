@@ -24,7 +24,7 @@ Pero vamos a lo básico. Un nodo es un elemento básico para crear juegos, y tie
 *  Puede ser agregado a otros nodos como hijo.
 
 <p align="center"><img src="images/tree.png"></p>
-Lo ultimo es muy importante. Los nodos pueden tener otros nodos como hijos. Cuando se ordena en esta forma, los nodos se convierten en un *árbol*.
+Lo último es muy importante. Los nodos pueden tener otros nodos como hijos. Cuando se ordena en esta forma, los nodos se convierten en un *árbol*.
 
 In Godot, la habilidad para ordenar nodos en esta forma permite una poderosa herramienta para organizar los proyectos. Dado que los diferentes nodos tienen diferentes funciones, combinarlos permite crear funciones más complejas.
 
