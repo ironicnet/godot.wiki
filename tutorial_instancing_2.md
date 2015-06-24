@@ -34,9 +34,8 @@ Hace algunos cuartos con muebles, entonces conéctalos. Haz una casa después, y
 Con Godot, los juegos pueden crecer rápidamente como decidas, ya que sólo más escenas tienen que ser hechas e instanciadas. El editor UI está también diseñado para ser operado por no programadores también, ya que el proceso usual de un equipo de desarrollo contempla artistas 3D o 2D, diseñadores de niveles, diseñadores de juego, animadores, etc, todos trabajando con la interfaz del editor.
 
 
-###Information Overload!
+###Sobrecarga de información!
+No te preocupes mucho, la parte importante de este tutorial es crear conciencia de como las escenas e instancias son usadas en la vida real. La mejor forma de entender todo esto es hacer algunos juegos.
 
-Do not worry to much, the important part of this tutorial is to create awareness on how scenes and instancing are used in real life. The best way to understand all this is to make some games. 
-
-Everything will become very obvious when put to practice, so, please do not scratch your head and go on to the next tutorial!
+Todo será muy obvio cuando lo pongas en practica, entonces, por favor no te rasques la cabeza y ve al siguiente tutorial!
 
