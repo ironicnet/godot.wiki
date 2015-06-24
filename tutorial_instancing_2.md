@@ -1,37 +1,38 @@
-# Instancing (Continued)
+# Instanciamiento (Continuación)
 
-###Recap
+###Recapitulación
 
-Instancing has many handy uses. At a glance, with instancing you have:
+Las Instancias tiene muchos usos prácticos. Echa un vistazo, al instanciar tienes:
 
-* The ability to subdivide scenes and make them easier to manage.
-* A more flexible alternative to prefabs (and much more powerful given instances work at many levels).
-* A way to design more complex game flows or even UIs (UI Elements are nodes in Godot too). 
+* La habilidad para subdividir las escenas y hacerlas fácil de administrar
+* Una mayor alternativa flexible para prefabricados (y mucho más poderoso dado que las instancias trabajan a muchos niveles)
+* Una forma de diseño del flujo del juego más compleja o incluso UIs (Los elementos UI son nodos en Godot también).
 
-###Design Language
+###Lenguaje de Diseño
 
-But the real strong point of instancing scenes is that it works as an excellent design language. This is pretty much what makes Godot special and different to any other engine out there. All the engine was designed from the ground around this concept.
+Pero el real punto fuerte de las instancias de escena es que trabajan como un excelente lenguaje de diseño.
+Este es mas o menos lo que hace a Godot especial y diferente a cualquier otro motor que hay. Todo el motor fue diseñado desde cero en torno a este concepto.
 
-When making games with Godot, the recommended approach is to leave aside other design patterns such as MVC or Entity-Relationship diagrams and start thinking games in a more natural way. Start by imagining the visible elements in a game, the ones that can be named not by just a programmer but by anyone.
+Cuando haces juegos con Godot, el enfoque recomendado es dejar de lado otros patrones de diseño como MVC o diagramas de Relacion-Entidad y comenzar pensando en juegos de una forma más natural. Empieza por imaginar los elementos visibles en un juego, los que pueden ser nombrados no solo por un programador sino por cualquiera.
 
-For example, here's how a simple shooter game can be imagined:
+Por ejemplo, Así es como un simple juego de disparos puede ser imaginado:
 
 <p align="center"><img src="images/shooter_instancing.png"/></p>
 
-It's pretty easy to come up with a diagram like this for almost any kind of game. Just write down the elements that come to mind, and then the arrows that represent ownership.
+Es bastante fácil llegar con un diagrama como este para casi cualquier tipo de juego. Solo describe los elementos que vengan a la mente, y luego las flechas que representan pertenencia.
 
-Once this diagram exists, making a game is about creating a scene for each of those nodes, and use instancing (either by code -more of that later- or from the editor) to represent ownership. 
+Luego que este diagrama existe, hacer un juego se trata de crear una escena para cada una de esos nodos, y usar instancias  (ya sea por código -más de eso después- o desde el editor) para representar la pertenencia.
 
-Most of the time programming games (or software in general) is spent designing an architecture and fitting game components to that architecture. Designing based on scenes replaces that and makes development much faster and more straightforward, allowing to concentrate on the game itself. Scene/Instancing based design is extremely efficient at saving a large part of that work, since most of the components designed map directly to a scene. This way, none or little architectural code is needed.
+Mucho del tiempo programando juegos (o software en general) es usado en diseñar una arquitectura y montando componentes del juego a la arquitectura. Diseñar basado en escenas remplaza eso y hace el desarrollo mucho mas rápido y mas sencillo, permitiendo concentrarse en el juego en si. un diseño basado en Escenas/instancia es extremadamente eficiente en el ahorro de una gran parte del trabajo, ya que la mayoría de los componentes diseñados hacen referencia directamente a la escena. De esta forma, nada o poco código estructurado es necesario.
 
-The following is a more complex example, an open-world type of game with lots of assets and parts that interact: 
+Lo siguiente es un ejemplo mas complejo, un tipo de juego de mundo abierto con un montón de assets y partes que interactúan:
 
 <p align="center"><img src="images/openworld_instancing.png"/></p>
 
-Make some rooms with furniture, then connect them. Make a house later, and use those rooms are the interior.
-The house can be part of a citadel, which has many houses. Finally the citadel can be put on the world map terrain. Add also guards and other NPCs to the citadel by previously creating their scenes. 
+Hace algunos cuartos con muebles, entonces conéctalos. Haz una casa después, y usa esos cuartos en su interior. La casa puede ser parte de una ciudadela, que tiene muchas casas. Finalmente la ciudadela puede ser puesta en el mapa del terreno del mundo. Agrega también guardias y otros NPCs al la ciudadela, previamente creados en su escena.
 
-With Godot, games can grow as quickly as desired, as only more scenes have to be made and instanced. The editor UI is also designed to be operated by non programmers too, so an usual team development process involves 3D or 2D artists, level designers, game designers, animators, etc all working with the editor interface.
+Con Godot, los juegos pueden crecer rápidamente como decidas, ya que sólo más escenas tienen que ser hechas e instanciadas. El editor UI está también diseñado para ser operado por no programadores también, ya que un usual proceso de un equipo de desarrollo contempla artistas 3D o 2D, diseñadores de niveles, diseñadores de juego, animadores, etc, todos trabajando con la interfaz del editor.
+
 
 ###Information Overload!
 
