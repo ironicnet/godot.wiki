@@ -1,15 +1,15 @@
 <p align="center"><img src="http://www.godotengine.org/wp/wp-content/uploads/2014/01/godot_logo_63px_alto-02-021.png"/></p>
-# Introduccion
+# Introducción
 
 Bienvenido al Centro de Documentación en Español del Motor Godot . El objetivo de estas páginas es de proveer un acceso centralizado a todos los materiales relacionados con la documentación.
 
-Los elementos ~~tachados~~ signfica **que la funcionalidad existe**, pero que la documentación para ello no se ha escrito aùn.
+Los elementos ~~tachados~~ significa **que la funcionalidad existe**, pero que la documentación para ello no se ha escrito aún.
 
 # Atención!
 
 Actualmente la wiki se encuentra en proceso de traducción, pero cualquier persona puede colaborar editando o añadiendo paginas.
 
-Algunos tipos y nombres de metodos cambiaron recientemente, por favor leer:
+Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
 * [SceneMainLoop -> SceneTree Notes](devel_scene_tree)
 
 # Roadmap
@@ -18,13 +18,13 @@ Algunos tipos y nombres de metodos cambiaron recientemente, por favor leer:
 * [Volunteers Needed](devel_volunteers)
 * [Frequently Asked Questions](devel_faq)
 
-# Tutorials
+# Tutoriales
 
-####  Basic (Step by Step)
+####  Básico (Paso a Paso)
 
  1.  [Escenas y Nodos](tutorial_scene)
  2.  [Instanciamiento](tutorial_instancing)
- 3.  [Instancing (Continued)](tutorial_instancing_2)
+ 3.  [Instancing (Continued)](tutorial_instancing_2)(Editando)
  4.  [Scripting](tutorial_scripting)
  5.  [Scripting (Continued)](tutorial_scripting_2)
  6.  [Creating a 2D Game](tutorial_2d)
