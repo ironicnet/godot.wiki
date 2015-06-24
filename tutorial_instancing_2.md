@@ -31,7 +31,7 @@ Lo siguiente es un ejemplo mas complejo, un tipo de juego de mundo abierto con u
 
 Hace algunos cuartos con muebles, entonces conéctalos. Haz una casa después, y usa esos cuartos en su interior. La casa puede ser parte de una ciudadela, que tiene muchas casas. Finalmente la ciudadela puede ser puesta en el mapa del terreno del mundo. Agrega también guardias y otros NPCs al la ciudadela, previamente creados en su escena.
 
-Con Godot, los juegos pueden crecer rápidamente como decidas, ya que sólo más escenas tienen que ser hechas e instanciadas. El editor UI está también diseñado para ser operado por no programadores también, ya que un usual proceso de un equipo de desarrollo contempla artistas 3D o 2D, diseñadores de niveles, diseñadores de juego, animadores, etc, todos trabajando con la interfaz del editor.
+Con Godot, los juegos pueden crecer rápidamente como decidas, ya que sólo más escenas tienen que ser hechas e instanciadas. El editor UI está también diseñado para ser operado por no programadores también, ya que el proceso usual de un equipo de desarrollo contempla artistas 3D o 2D, diseñadores de niveles, diseñadores de juego, animadores, etc, todos trabajando con la interfaz del editor.
 
 
 ###Information Overload!
