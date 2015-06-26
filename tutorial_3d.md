@@ -2,9 +2,9 @@
 
 ### Introduction
 
-Creating a 3D game can be challenging. That extra Z coordinate makes many of the common techniques that helped to make 2D games simple no longer work. To aid in this transition, it is worth mentioning that Godot uses very similar APIs for 2D and 3D. Most nodes are the same and are present in both 2D and 3D versions. In fact, it is worth checking the 3D platformer tutorial, or the 3D kinematic character tutorials, which are almost identical to their 2D counterparts.
+Desarrollar un juego 3D puede ser un reto. Esa coordenada extra, la Z, hace que muchas de las técnicas comunes que ayudaban a hacer juegos 2D simplemente ya no sirvan. Para ayudar en esta transición, vale la pena mencionar que Godot utiliza APIs muy similares para 2D y 3D. La mayoría de los nodos son iguales y están presentes tanto en 2D como 3D. De hecho, vale la pena darle un vistazo al tutorial de plataformas 3D, o los tutoriales de animación 3D de un personaje, los cuales son identicos a sus contrapartes 2D.
 
-In 3D, math is a little more complex than in 2D, so also checking the [vector math tutorials](https://github.com/okamstudio/godot/wiki#math) in the wiki (which were specially created for game developers, not mathematicians or engineers) will help pave the way into efficiently developing 3D games.
+En 3D, los cálculos matemáticos son un poco más complejos que en 2D, so also checking the [vector math tutorials](https://github.com/okamstudio/godot/wiki#math) in the wiki (which were specially created for game developers, not mathematicians or engineers) will help pave the way into efficiently developing 3D games.
 
 ### Spatial Node
 
