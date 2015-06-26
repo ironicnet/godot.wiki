@@ -91,39 +91,39 @@ func _notification(what):
         
 ```
 
-La documentación de cada clase en el [class list](class_class_list) muestra las notificaciones que pueden recibir.
-Sin embargo, de nuevo, para la mayoría de los casos el script proporciona funciones más simples sobrescribirles.
+La documentación de cada clase en [class list](class_class_list) muestra las notificaciones que pueden recibir.
+Sin embargo, de nuevo, para la mayoría de los casos el script proporciona funciones más simples sobrescribibles.
 
 ### Funciones Sobrescribirles
 
-As mentioned before, it's better to use these functions. Nodes provide many useful overrideable functions, which are described as follows:
+Como se mencionó antes, es mejor usar esas funciones. Los nodos proveen muchas funciones sobrescribibles útiles, que son descritas como sigue:
 
 ```python
 
 func _enter_tree():
-   pass # When the node enters the _Scene Tree_, it become acive and  this function is called. Children nodes have not entered the active scene yet. In general, it's better to use _ready() for most cases.
+   pass # Cundo el nodo entra al _Scene Tree_, se activa y esta función es llamada. los nodos hijos no han entrado a la escena activa aun. En general, es mejor usar _ready() en algunos casos.
 
 func _ready():
-   pass # This function is called after _enter_tree, but it ensures that all children nodes have also entered the _Scene Tree_, and became active.
+   pass # Esta función es llamada después de _enter_tree, pero se asegura que todos los nodos hijos hayan entrado al _Scene Tree_ y se activen
    
 func _exit_tree():
-   pass # When the node exists the _Scene Tree_, this function is called. Children nodes have all exited the _Scene Tree_  at this point and all became inactive.
+   pass #Cuando el nodo existe en el _Scene Tree_, esta funcion es llamada. Todos los nodos hijos han salido de _Scene Tree_ en este punto y todos quedan inactivos.
    
 func _process(delta):
-   pass # When set_process() is enabled, this is called every frame
+   pass #Cuando set_process() es activado, este es llamado en cada frame.
 
 func _fixed_process(delta):
-   pass # When set_fixed_process() is enabled, this is called every physics frame
+   pass #Cuando set_fixed_process() es activado, este es llamado en cada frame de física.
    
 func _paused():
-   pass #Called when game is paused, after this call, the node will not receive any more process callbacks
+   pass #Se llama cuando el juego es pausado, después de esta llamada, el nodo no recibirá ningún proceso de callbax más.
    
 func _unpaused():
-   pass #Called when game is unpaused   
+   pass #Se llama cuando el juego es resumido
    
 ```
 
-### Creating Nodes
+### Creando Nodos
 
 To create a node from code, just call the .new() method, (like for any other class based datatype). Example:
 
