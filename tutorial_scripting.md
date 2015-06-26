@@ -26,10 +26,9 @@ que encaja dentro de Godot. Fue diseñado con los siguientes objetivos:
 
 Los programadores generalmente toman algunos días en aprenderlo, y en dos semanas sentirse confortables con él.
 
-Aunque como con muchos lenguajes dinámicamente tipados, la mayor productividad (código es fácil de aprender, rápido de escribir, sin complicaciones, etc.) esta balanceado con una penalización en el rendimiento, pero mas código critico ya está escrito in C++ en el motor (operaciones con vectores, física, matematica, indexación, etc.), hace que el rendimiento resultante sea más que suficiente para la mayoría de los tipos de juegos.
+Aunque como con muchos lenguajes dinámicamente tipados, la mayor productividad (código es fácil de aprender, rápido de escribir, sin complicaciones, etc.) está balanceada con una penalización en el rendimiento, pero más código crítico ya está escrito en C++ en el motor (operaciones con vectores, física, matemática, indexación, etc.), hace que el rendimiento resultante sea más que suficiente para la mayoría de los tipos de juegos.
 
 En este caso, si más rendimiento es requerido, las secciones críticas pueden ser escritas en C++ y expuestas transparentemente al script. Esto permite remplazar una clase GDScript con una en C++ sin alterar el resto del juego.
-
 
 ### Codificando una Escena
 
