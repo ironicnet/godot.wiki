@@ -1,4 +1,4 @@
-# Materiales (Editando)
+# Materiales
 
 ## Introducción
 
@@ -38,7 +38,7 @@ Cuando se usa Lightmapping (Ver el tutorial [Baked Light](tutorial_lightmapping)
 
 Existen también algunos parámetros para controlar el dibujado y la mezcla:
 
-### Blend Mode
+### Blend Mode (Modo de mezcla)
 
 Los objetos son generalmente mezclados en "Mix mode". Otros modos de mezcla (Add y Sub) existen para casos especiales (generalmente efectos de partículas, rayos de luz, etc) pero deben definirse materiales para esto:
 
