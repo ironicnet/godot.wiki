@@ -1,14 +1,14 @@
-# Creating a 3D Game
+# Creando un juego 3D
 
-### Introduction
+### Introducción
 
 Desarrollar un juego 3D puede ser un reto. Esa coordenada extra, la Z, hace que muchas de las técnicas comunes que ayudaban a hacer juegos 2D simplemente ya no sirvan. Para ayudar en esta transición, vale la pena mencionar que Godot utiliza APIs muy similares para 2D y 3D. La mayoría de los nodos son iguales y están presentes tanto en 2D como 3D. De hecho, vale la pena darle un vistazo al tutorial de plataformas 3D, o los tutoriales de animación 3D de un personaje, los cuales son identicos a sus contrapartes 2D.
 
-En 3D, los cálculos matemáticos son un poco más complejos que en 2D, so also checking the [vector math tutorials](https://github.com/okamstudio/godot/wiki#math) in the wiki (which were specially created for game developers, not mathematicians or engineers) will help pave the way into efficiently developing 3D games.
+En 3D, los cálculos matemáticos son un poco más complejos que en 2D, así que también dale un vistazo a los [tutoriales de matemática de vectores](https://github.com/okamstudio/godot/wiki#math) en la wiki (los cuales fueron especialmente creados para desarrolladores de videojuegos, no matemáticos o ingenieros) estos tutoriales te abriran paso para desarrollar de forma eficiente juegos 3D.
 
-### Spatial Node
+### Spatial Node (Nodo espacial)
 
-[Node2D](class_node2d) is the base node for 2D. [Control](class_control) is the base node for everything GUI. Following this reasoning, the 3D engine uses the [Spatial](class_spatial) node for everything 3D.
+[Node2D](class_node2d) es el nodo base para 2D. [Control](class_control) es el nodo base para toda GUI. Siguiendo este razonamiento, el engine 3D utiliza [Spatial](class_spatial) node para todo lo que sea 3D.
 
 <p align="center"><img src="images/tuto_3d1.png"></p>
 
