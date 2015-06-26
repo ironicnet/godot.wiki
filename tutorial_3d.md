@@ -8,11 +8,11 @@ En 3D, los cálculos matemáticos son un poco más complejos que en 2D, así que
 
 ### Spatial Node (Nodo espacial)
 
-[Node2D](class_node2d) es el nodo base para 2D. [Control](class_control) es el nodo base para toda GUI. Siguiendo este razonamiento, el engine 3D utiliza [Spatial](class_spatial) node para todo lo que sea 3D.
+[Node2D](class_node2d) es el nodo base para 2D. [Control](class_control) es el nodo base para toda GUI. Siguiendo este razonamiento, el engine 3D utiliza el nodo [Spatial](class_spatial) para todo lo que sea 3D.
 
 <p align="center"><img src="images/tuto_3d1.png"></p>
 
-Spatial nodes have a local transform, which is relative to the parent node (as long as the parent node is also -or inherits- of type Spatial). This transform can be accessed as a 4x3 [Transform](class_transform), or as 3 [Vector3](class_vector3) members representing location, euler rotation (x,y and z angles) and scale.
+Los nodos Spatial tienen una transformada local, la cual es relativa al nodo padre (siempre y cuando el nodo padre también sea o herede de tipo Spatial). Esta transformada puede ser accedida como 4x3 [Transform](class_transform), o como tres miembros [Vector3](class_vector3) los cuales representan ubicación, rotación euler (ángulos x,y,z) y escala.
 
 <p align="center"><img src="images/tuto_3d2.png"></p>
 
