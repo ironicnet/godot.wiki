@@ -94,7 +94,7 @@ func _notification(what):
 La documentación de cada clase en [class list](class_class_list) muestra las notificaciones que pueden recibir.
 Sin embargo, de nuevo, para la mayoría de los casos el script proporciona funciones más simples sobrescribibles.
 
-### Funciones Sobrescribirles
+### Funciones Sobrescribibles
 
 Como se mencionó antes, es mejor usar esas funciones. Los nodos proveen muchas funciones sobrescribibles útiles, que son descritas como sigue:
 
