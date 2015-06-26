@@ -70,11 +70,11 @@ Una ves echo esto, el script será creado y agragado al nodo. tu puedes ver esto
 
 <p align="center"><img src="images/scriptadded.png"></p>
 
-Para editar el script, pulser el icono de arriba debería hacerlo (si bien, la interfaz de usuario le llevará directamente a la pantalla del editor de script). Entonces, aquí:
+Para editar el script, pulser el icono de script de arriba (la interfaz de usuario le llevará directamente a la pantalla del editor de script). Entonces aquí:
 
 <p align="center"><img src="images/script_template.png"></p>
 
-No hay mucho allí, La función "_ready()" es llamada cuando el nodo (y todos sus hijos) entran en la escena activa. (Recuerda, Esto no es un constructor, el constructor es "_init()").
+No hay mucho, La función "_ready()" es llamada cuando el nodo (y todos sus hijos) entran en la escena activa. (Recuerda, Esto no es un constructor, el constructor es "_init()").
 
 #### El Rol del Script
 
@@ -145,7 +145,7 @@ func _ready():
 
 ```
 
-Corriendo la escena debería tener el resultado esperado cuando presione el Button:
+Ejecutando la escena debería tener el resultado esperado cuando presione el Button:
 
 <p align="center"><img src="images/scripthello.png"></p>
 
