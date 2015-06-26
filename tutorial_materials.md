@@ -32,30 +32,30 @@ Cuando este flag este activado, el objeto se dibujara una vez dibujado los demá
 
 ### Ligthmap on UV2
 
-When using lightmapping (see the [Baked Light](tutorial_lightmapping) tutorial), this option determines that the lightmap should be accessed on the UV2 array instead of regular UV.
+Cuando se usa Lightmapping (Ver el tutorial [Baked Light](tutorial_lightmapping)), esta opción determina que debería ser accesado el lightmap en el array UV2 en lugar del UV regular.
 
-## Parameters
+## Parámetros
 
-Some parameters also exist for controlling drawing and blending:
+Existen también algunos parámetros para controlar el dibujado y la mezcla:
 
 ### Blend Mode
 
-Objects are usually blended in Mix mode. Other blend modes (Add and Sub) exist for special cases (usually particle effects, light rays, etc) but materials can be set to them:
+Los objetos son generalmente mezclados en "Mix mode". Otros modos de mezcla (Add y Sub) existen para casos especiales (generalmente efectos de partículas, rayos de luz, etc) pero deben definirse materiales para esto:
 
 <p align="center"><img src="images/fixed_material_blend.png"></p>
 
-### Line Width
+### Line Width (Ancho de línea)
 
-When drawing lines, the size of them can be adjusted here per material.
+Cuando se dibujan líneas, el tamaño de estas puede ser ajustado aquí para cada material.
 
 ### Depth Draw Mode
 
-This is a tricky but very useful setting. By default, opaque objects are drawn using the depth buffer and translucent objects are not (but are sorted by depth). This behavior can be changed here. The options are:
+Este es un ajuste tramposo pero muy útil. Por defecto, los objetos opacos son dibujados usando el buffer de profundidad y los objetos traslucidos no (pero son ordenados según profundidad). Este comportamiento se puede cambiar aquí. Las opciones son:
 
-* **Always**: Draw objects with depth always, even those with alpha. This often results in glitches like the one in the first image (which is why it's not the default).
-* **Opaque Only**: Draw objects with depth only when they are opaque, and do not se depth for alpha. This is the default because it's fast, but it's not the most correct setting. Objects with transparency that self-intersect will always look wrong, specially those that mix opaque and transparent areas, like grass tree leaves, etc. Objects with transparency also can't cast shadows, this is evident i the second image.
-* **Alpha Pre-Pass**: The same as above, but a depth pass is performed for the opaque areas of objects with transparency. This makes objects with transparency look much more correct. In the third image it is evident how the leaves cast shadows between them and into the floor. This setting is turned off by default because, while on PC this is not very costly, mobile devices suffer a lot when this setting is turned on, so use it with care.
-* **Never**: Never use the depth buffer for this material. This is mostly useful in combination with the "On Top" flag explained above.
+* **Always (Siempre)**: Dibujar siempre objetos con profundidad, incluso aquellos con alfa. Esto suele producir glitches (errores leves) como se muestra en la primer imagen de aquí abajo (por lo cual esta opción no es la predeterminada).
+* **Opaque Only (Solo opacos)**: Dibujar objetos con profundidad solo cuando estos son opacos, y sin profundidad para traslucidos. Este modo es el predeterminado porque es el más rápido, pero no el más correcto. Objetos con transparencia que intersecten consigo mismo siempre tendrán una apariencia errónea, especialmente si combinan áreas traslucidas y opacas, como las hojas de un árbol, etc. Los objetos con transparencias tampoco pueden proyectar sombras, esto es evidente en la segunda imágen de aquí abajo.
+* **Alpha Pre-Pass (pasada de alfa previa)**: The same as above, but a depth pass is performed for the opaque areas of objects with transparency. This makes objects with transparency look much more correct. In the third image it is evident how the leaves cast shadows between them and into the floor. This setting is turned off by default because, while on PC this is not very costly, mobile devices suffer a lot when this setting is turned on, so use it with care.
+* **Never (Nunca)**: Never use the depth buffer for this material. This is mostly useful in combination with the "On Top" flag explained above.
 
 <p align="center"><img src="images/material_depth_draw.png"></p>
 
