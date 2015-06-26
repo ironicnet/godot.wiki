@@ -18,7 +18,7 @@ Los nodos Spatial tienen una transformada local, la cual es relativa al nodo pad
 
 ### Contenido 3D
 
-A diferencia de 2D, donde la carga de imágenes y el dibujado es sencillo, en 3D es un poco más dificil. El contenido necesita ser creado por una herramienta 3D especial (usualmente conocida como DCCs) y exportado a un formato de archivo de intercambio para poder ser importados en Godot (Los formatos 3D no estan estandarizados como las imágenes).
+A diferencia del 2D, donde la carga de imágenes y el dibujado es sencillo, en 3D es un poco más dificil. El contenido necesita ser creado por una herramienta 3D especial (usualmente conocida como DCCs) y exportado a un formato de archivo de intercambio para poder ser importados en Godot (Los formatos 3D no estan estandarizados como las imágenes).
 
 #### DCC-Created Models
 
