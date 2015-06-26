@@ -65,7 +65,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
 *  ~~[Physics Object Guide](tutorial_physics_objects_guide)~~
 
 #### 3D Tutorials
-*  [Creating a 3D game](tutorial_3d)
+*  [Creando un juego 3D](tutorial_3d) (Editando)
 *  [Materiales](tutorial_materials)
 *  [Fixed Materials](tutorial_fixed_materials) 
 *  [Shader Materials](tutorial_shader_materials) 
