@@ -14,7 +14,7 @@ func _ready():
 	set_process(true)
 
 func _process(delta):
-	[dosomething..]
+	# dosomething...
 
 ```
 
@@ -42,11 +42,11 @@ Que permitirá mostrar un contador incrementándose en cada segundo.
 
 ### Grupos
 
-Nodes can be added to groups (as many as desired per node). This is a simple yet useful feature for organizing large scenes. There are two ways to do this, the first is from the UI, from tne Groups button:
+Los nodos pueden ser agregados a grupos (tantos como desee por nodo). Esta es una característica simple pero útil para organizar escenas grandes. Hay dos formas de hacer esto, la primera es desde el UI, desde el boton Groups:
 
 <p align="center"><img src="images/groups.png"></p>
 
-And the second from code. One useful example would be, for example, to tag scenes which are enemies. 
+Y la segunda desde código. Una ejemplo útil podría ser, por ejemplo, etiquetar las escenas que son enemigos.
 
 ```python 
 
@@ -55,7 +55,7 @@ func _ready():
 
 ```
 
-This way, if the player, sneaking into the secret base, is discovered, all enemies can be notified about the alarm sounding, by using [SceneTree.call_group](class_scenemainloop#call_group)():
+De esta forma, si el jugador, sigilosamente dentro de una base secreta, es descubierto, todos los enemigos pueden ser notificados por medio de una alarma sonora, usando [SceneTree.call_group](class_scenemainloop#call_group)():
 
 ```python 
 
@@ -65,19 +65,18 @@ func _on_discovered():
 
 ```
 
-The above code calls the function "player_was_discovered" on every member of the group "guards".
-Optionally, it is possible to get the full list of "guards" nodes by calling [SceneTree.get_nodes_in_group](class_scenemainloop#get_nodes_in_group)():
+El anterior código llama a la función "player_was_discovered" a cada miembro del grupo "guards" 
+Opcionalmente, es posible obtener la lista completa de nodos "guards" llamando a [SceneTree.get_nodes_in_group](class_scenemainloop#get_nodes_in_group)():
 
 ```python
 
 var guards = get_tree().get_nodes_in_group("guards")
 
 ```
+Mas sobre [SceneTree](class_scenemainloop) será agregado después.
 
-More will be added about [SceneTree](class_scenemainloop) later.
 
-
-### Notifications
+### Notificaciones
 
 Godot has a system of notifications. This is usually not needed to be used from scripting, as it's too low level and virtual functions are provided for most of them. It's just good to know they exists. Simply add a [Object._notification](class_object#_notification)() function in your script:
 
