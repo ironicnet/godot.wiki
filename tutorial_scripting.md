@@ -47,11 +47,11 @@ Esto debería verse como en este árbol de escena:
 
 <p align="center"><img src="images/scriptscene.png"></p>
 
-And try to make it look like this in the 2D editor, so it makes sense:
+E intente hacer que se vea como esta, en el editor 2D, asi tiene sentido:
 
 <p align="center"><img src="images/scriptsceneimg.png"></p>
 
-Finally, save the scene, a fitting name could be "sayhello.scn"
+Finalmente, guarde la escena, un adecuado nombre deberia ser "sayhello.scn"
 
 #### Adding a Script
 
