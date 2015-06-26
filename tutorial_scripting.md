@@ -53,32 +53,30 @@ E intente hacer que se vea como esto, en el editor 2D, así tiene sentido:
 
 Finalmente, guarde la escena, un adecuado nombre deberia ser "sayhello.scn"
 
-#### Adding a Script
+#### Agregando un Script
 
-Select the Panel node, then press the "Add Script" Icon as follows:
+Seleccione el nodo Panel, entonces presione el icono "Add Script" como muestra:
 
 <p align="center"><img src="images/addscript.png"></p>
 
-The script creation diallog will popup. This dialog allows to select the language, class name, etc. 
-GDScript does not use class names in script files, so that field is not editable.
-The script should inherit from "Panel" (as it is meant to extend the node, which is of Panel type, this is automatically filled anyway).
-Select the filename for the script (if you saved the scene previously, one will be automatically generated as sayhello.gd) and push "Create":
+El dialogo de creación de script aparecerá. Este dialogo permite selecciona el lenguaje, el nombre de la clase, etc. GDScript no usa nombres de clases en los archivos de script, así que ese campo no es editable.
+El script debería heredar de "Panel" (ya que está destinado a extender el nodo, que es de tipo Panel, este es declarado automáticamente).
+Escoja el nombre del archivo para el script (si tu guardaste la escena anteriormente, se le generará una automáticamente como sayhello.gd) y pulse "Create":
+
 
 <p align="center"><img src="images/scriptcreate.png"></p>
 
-Once this is done, the script will be created and added to the node. You can see this both as an extra icon in the node, as well as in the script property:
+Una ves echo esto, el script será creado y agragado al nodo. tu puedes ver esto tanto como un icono extra en el nodo, como también en la propiedad script:
 
 <p align="center"><img src="images/scriptadded.png"></p>
 
-
-To edit the script, pushing the icon above should do it (although, the UI will take you directly to the Script editor screen). So, here's the template script:
+Para editar el script, pulser el icono de arriba debería hacerlo (si bien, la interfaz de usuario le llevará directamente a la pantalla del editor de script). Entonces, aquí:
 
 <p align="center"><img src="images/script_template.png"></p>
 
-There is not much in there. The "_ready()" function is called when the node (and all it's children) entered the active scene. (Remember, It's not a constructor, the constructor is "_init()" ). 
+No hay mucho allí, La función "_ready()" es llamada cuando el nodo (y todos sus hijos) entran en la escena activa. (Recuerda, Esto no es un constructor, el constructor es "_init()").
 
-
-#### The Role of the Script
+#### El Rol del Script
 
 A script basically adds a behavior to a node. It is used to control the node functions as well as other nodes (children, parent, siblings, etc). The local scope of the script is the node (just like in regular inheritance) and the virtual functions of the node are captured by the script.
 
