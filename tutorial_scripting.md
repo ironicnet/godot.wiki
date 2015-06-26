@@ -32,17 +32,18 @@ En este caso, si más rendimiento es requerido, las secciones críticas pueden s
 
 ### Codificando una Escena
 
-Before continuing, please make sure to read the [GDScript](gdscript) reference. It's a simple language and the reference is short, should not take more than a few minutes to glance.
+Antes de continuar, por favor asegúrate de leer la referencia a [GDScript](gdscript). Es un lenguaje simple y la referencia es corta, no debería tomarte más de algunos minutos en mirarlo.
 
-#### Scene Setup
 
-This tutorial will begin by scripting a simple GUI scene. Use the add node dialog to create the following hierarchy, with the following nodes:
+#### Configurar la Escena
+
+Este tutorial empresará por programar una simple escena GUI. Usa el Dialogo de agregar nodo para crear la siguiente jerarquia, con los siguientes nodos:
 
 *  Panel
     * Label
     * Button
 
-It should look like this in the scene tree:
+Esto debería verse como en este árbol de escena:
 
 <p align="center"><img src="images/scriptscene.png"></p>
 
