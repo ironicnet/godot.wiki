@@ -18,18 +18,20 @@ Godot además usa el patrón [extend](http://c2.com/cgi/wiki?EmbedVsExtend) para
 
 ### GDScript
 
-[GDScript](gdscript) (click link for reference) is a dynamically typed scripting language to fit inside Godot. It was designed with the following goals:
+[GDScript](gdscript) (click en el link para referencia) es un lenguaje de scripting dinámicamente tipado 
+que encaja dentro de Godot. Fue diseñado con los siguientes objetivos:
 
-*  First and most importantly, making it simple, familiar and as easy to learn as possible.
-*  Making the code readable and error safe. The syntax is mostly borrowed from Python.
+* Los primero y mas importante, hacerlo simple, familiar y tan fácil de aprender como sea posible.
+* Crear código legible y libre de errores. La sintaxis es principalmente tomada de Python.
 
-Programmers generally take a few days to learn it, and within two weeks feel comfortable with it.
+Los programadores generalmente toman algunos días en aprenderlo, y en dos semanas sentirse confortables con él.
 
-As with most dynamically typed languages though, the higher productivity (code is easier to learn, faster to write, no compilation, etc) is balanced with a performance penalty, but most critical code is written in C++ already in the engine (vector ops, physics, math, indexing, etc), making the resulting performance more than enough for most types of games.
+Aunque como con muchos lenguajes dinámicamente tipados, la mayor productividad (código es fácil de aprender, rápido de escribir, sin complicaciones, etc.) esta balanceado con una penalización en el rendimiento, pero mas código critico ya está escrito in C++ en el motor (operaciones con vectores, física, matematica, indexación, etc.), hace que el rendimiento resultante sea más que suficiente para la mayoría de los tipos de juegos.
 
-In any case, if more performance is required, critical sections can be rewritten in C++ and exposed transparently to the script. This allows for replacing a GDScript class with a C++ class without altering the rest of the game.
+En este caso, si más rendimiento es requerido, las secciones críticas pueden ser escritas en C++ y expuestas transparentemente al script. Esto permite remplazar una clase GDScript con una en C++ sin alterar el resto del juego.
 
-### Scripting a Scene
+
+### Codificando una Escena
 
 Before continuing, please make sure to read the [GDScript](gdscript) reference. It's a simple language and the reference is short, should not take more than a few minutes to glance.
 
