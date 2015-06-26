@@ -1,18 +1,20 @@
 # Scripting
 
-### Introduction
+### Introducción
 
-Much has been said about tools that allow users to create video games without programming. It's been a dream for many independent developers to create games without learning how to code. This need has been around for a long time, even inside companies, where game designers wish to have more control of the game flow.
+Mucho se ha dicho de herramientas que permiten a los usuarios crear video juegos sin programación. Ha sido un sueño para muchos desarrolladores independientes crear juegos sin aprender como codificar. Esta necesidad ha estado por mucho tiempo, incluso dentro de empresas, donde los diseñadores de juegos que tienen más control del flujo del juego.
 
-Many products have been shipped promising a no-programming environment, but the result is often incomplete, too complex or inefficient compared to traditional code. As a result, programming is here to stay for a long time. In fact, the general direction in game engines has been to add tools that try to reduce the amount of code that needs to be written for specific tasks, to speed up development. 
+Muchos productos han sido lanzados prometiendo un entorno sin programación, pero el resultado es a menudo incompleto, muy complejo o ineficiente comparado con el tradicional código. Como resultado, la programación esta aquí para quedarse por un largo tiempo. De hecho, la dirección general en el motor del juego ha sido agregar herramientas que intenten reducir la cantidad de código que se necesita para escribir tareas especificas, para acelerar el desarrollo.
 
-In that sense, Godot has taken some useful design decisions towards that goal. The first and most important is the scene system. The aim of it is not obvious at first, but works well later on. That is, to relieve programmers from the responsibility of architecting code. 
+En este sentido, Godot ha tomado algunas decisiones de diseño usables para alcanzar esa meta. Lo primero y mas importante es el sistema de escenas. El objetivo de este, no tan obvio al principio, pero que trabaja bien después. Es decir, para aliviar a los programadores de la responsabilidad de la arquitectura de código.
 
-When designing games using the scene system, the whole project is fragmented in *complementary* scenes (not individual ones). Scenes complement each other, instead of being separate. There will be plenty of examples  about this later on, but it's very important to remember it.
+Cuando se diseñan juegos usando el sistema de escenas, el proyecto entero es fragmentado en escenas *complementarias* (no individuales en si). Las escenas complementan a otra, envés de partir por separado. 
+Habrá un montón de ejemplos sobre esto más adelante, pero es muy importante que lo recuerde.
 
-For those with a good amount of programming expertise, this means a different design pattern to MVC. Godot promises efficiency at the expense of dropping the MVC habits, which are replaced by the *scenes as a complement* pattern.
+Para aquellos con una buena cantidad de conocimientos de programación, esto significa un patrón de diseño diferente a MVC. Godot promete eficiencia a costa de abandonar los hábitos del MVC, que se sustituyen por el patrón *escenas como complementos*.
 
-Godot also uses the [extend](http://c2.com/cgi/wiki?EmbedVsExtend) pattern for scripting, meaning that scripts extends from all the available engine classes.
+Godot además usa el patrón [extend](http://c2.com/cgi/wiki?EmbedVsExtend) para el scripting, significa que los scripts se extienden de todas las clases disponibles en el motor.
+
 
 ### GDScript
 
