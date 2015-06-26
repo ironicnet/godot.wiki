@@ -47,7 +47,7 @@ Esto debería verse como en este árbol de escena:
 
 <p align="center"><img src="images/scriptscene.png"></p>
 
-E intente hacer que se vea como esta, en el editor 2D, asi tiene sentido:
+E intente hacer que se vea como esto, en el editor 2D, así tiene sentido:
 
 <p align="center"><img src="images/scriptsceneimg.png"></p>
 
