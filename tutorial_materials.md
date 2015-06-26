@@ -48,14 +48,14 @@ Los objetos son generalmente mezclados en "Mix mode". Otros modos de mezcla (Add
 
 Cuando se dibujan líneas, el tamaño de estas puede ser ajustado aquí para cada material.
 
-### Depth Draw Mode
+### Depth Draw Mode (Modo de dibujado de profundidad)
 
 Este es un ajuste tramposo pero muy útil. Por defecto, los objetos opacos son dibujados usando el buffer de profundidad y los objetos traslucidos no (pero son ordenados según profundidad). Este comportamiento se puede cambiar aquí. Las opciones son:
 
 * **Always (Siempre)**: Dibujar siempre objetos con profundidad, incluso aquellos con alfa. Esto suele producir glitches (errores leves) como se muestra en la primer imagen de aquí abajo (por lo cual esta opción no es la predeterminada).
 * **Opaque Only (Solo opacos)**: Dibujar objetos con profundidad solo cuando estos son opacos, y sin profundidad para traslucidos. Este modo es el predeterminado porque es el más rápido, pero no el más correcto. Objetos con transparencia que intersecten consigo mismo siempre tendrán una apariencia errónea, especialmente si combinan áreas traslucidas y opacas, como las hojas de un árbol, etc. Los objetos con transparencias tampoco pueden proyectar sombras, esto es evidente en la segunda imágen de aquí abajo.
 * **Alpha Pre-Pass (pasada de alfa previa)**: The same as above, but a depth pass is performed for the opaque areas of objects with transparency. This makes objects with transparency look much more correct. In the third image it is evident how the leaves cast shadows between them and into the floor. This setting is turned off by default because, while on PC this is not very costly, mobile devices suffer a lot when this setting is turned on, so use it with care.
-* **Never (Nunca)**: Never use the depth buffer for this material. This is mostly useful in combination with the "On Top" flag explained above.
+* **Never (Nunca)**: Nunca usar el buffer de profundidad para este material. Esto suele ser más util cuando se combina con el flag "On Top" explicado anteriormente.
 
 <p align="center"><img src="images/material_depth_draw.png"></p>
 
