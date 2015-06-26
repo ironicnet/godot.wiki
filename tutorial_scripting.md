@@ -78,28 +78,28 @@ No hay mucho allí, La función "_ready()" es llamada cuando el nodo (y todos su
 
 #### El Rol del Script
 
-A script basically adds a behavior to a node. It is used to control the node functions as well as other nodes (children, parent, siblings, etc). The local scope of the script is the node (just like in regular inheritance) and the virtual functions of the node are captured by the script.
+Un script básicamente agrega un comportamiento al nodo. es usado para controlar las funciones del nodo como también otros nodos (hijos, padres, pares, etc). El contexto local del script es el nodo (tal cual como en una regular herencia) y las funciones virtuales del nodo son capturadas por el script.
 
 <p align="center"><img src="images/brainslug.jpg"></p>
 
-#### Handling a Signal
+#### Manipulando una Señal
 
-Signals are used mostly in GUI nodes, (although other nodes have them too). Signals are "emitted" when some specific kind of action happens, and can be connected to any function of any script instance. In this step, the "pressed" signal from the button will be connected to a custom function.
+Señales son usadas en su mayoría en los nodos de GUI, (aunque otro nodos también tienen). Las señales son "emitidas" cuando algun tipo de accion especifica pasa, y puede ser conectado a cualquier funcion de cualquier instancia de script. En este paso, la señal "pressed" del Button será conectada a una función personalizada.
 
-There is a GUI for connecting signals, just select the node and press the "Signals" button:
+Hay una Interfaz para conectar señales, solo selecciona el nodo y presiona el botón "Signals":
 
 <p align="center"><img src="images/signals.png"></p>
 
-Which will show the list of signals a Button can emit.
+Cual mostrará la lista de señales que un Button puede emitir
 
 <p align="center"><img src="images/button_connections.png"></p>
 
-But this example will not use it. We don't want to make things *too* easy. So please close that screen!
-In any case, at this point it is clear that that we are interested in the "pressed" signal, so instead of doing it with the visual interface, the connection will be done using code. 
+Pero este ejemplo no lo uses. Nosotros no queremos hacer cosas *tan* fáciles. Entonces por favor cierra esa pantalla!.
+En cualquier caso, en este punto es claro que nosotros estamos interesados en la señal "pressed", entonces en ves de hacerlo con la interfaz visual, la conexión será hecha usando código.
 
-For this, there is a function that is probably the one that Godot programmers will use the most, this is [get_node](class_node#get_node)(). This function uses paths to fetch nodes in the current tree or anywhere in the scene, relative to the node holding the script.
+Para esto, hay una función que probablemente es la única que los programadores de Godot usaran más, esta es [get_node](class_node#get_node)(). Esta función usa rutas para traer nodos en el árbol actual o de cualquier parte de la escena, relativa al nodo que mantiene el script.
 
-To fetch the button, the following must be used:
+Para traer el Button, lo siguiente debe ser usado:
 
 ```python
 
@@ -107,7 +107,7 @@ get_node("Button")
 
 ```
 
-So, next, a callback will be added for when a button is pressed, that will change the label's text:
+Entonces, al lado, un callback podra ser agregado para cuando un Button es precionado, que cambiara el texto del Label:
 
 ```python
 
@@ -116,7 +116,7 @@ func _on_button_pressed():
 
 ```
 
-Finally, the button "pressed" signal will be connected to that callback in _ready(), by using [connect](class_object#connect)().
+Finalmente, la señal "pressed" del Button será conectada a ese callback en _ready(), usando [connect](class_object#connect)().
 
 ```python
 
@@ -124,7 +124,7 @@ func _ready():
 	get_node("Button").connect("pressed",self,"_on_button_pressed")
 ```
 
-The final script should look like this:
+El script final debería verse así:
 
 ```python
 
@@ -145,15 +145,8 @@ func _ready():
 
 ```
 
-Running the scene should have the expected result when pressing the button:
+Corriendo la escena debería tener el resultado esperado cuando presione el Button:
 
 <p align="center"><img src="images/scripthello.png"></p>
-
-
-
-
-
-
-
 
  --- //[Juan Linietsky](reduzio@gmail.com) 2013/12/08 07:54//
