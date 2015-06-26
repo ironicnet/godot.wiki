@@ -1,24 +1,24 @@
-# Materials
+# Materiales (Editando)
 
-## Introduction
+## Introducción
 
-Materials can be applied to most visible 3D objects, they basically are a description to how light reacts to that object. There are many types of materials, but the main ones are the [FixedMaterial](class_fixedmaterial) and [ShaderMaterial](class_shadermaterial). Tutorials for each of them exist [here (FixedMaterial)](tutorial_fixed_materials) and [here (ShaderMaterial)](tutorial_shader_materials). 
-This tutorial is about the basic properties shared between them.
+Los materiales pueden ser aplicados a casi todos los objetos 3D. Un material define como la luz reacciona sobre un objeto. Hay muchos tipos de materiales, pero los principales son [FixedMaterial](class_fixedmaterial) y [ShaderMaterial](class_shadermaterial). Existen tutoriales para cada uno de ellos [aquí (FixedMaterial)](tutorial_fixed_materials) y [aquí (ShaderMaterial)](tutorial_shader_materials). 
+Este tutorial es sobre las propiedades básicas comunes entre ellos.
 
 <p align="center"><img src="images/material_flags.png"></p>
 
 ## Flags
 
-Materials, no matter which type they are, have a set of flags associated. Each has a different use and will be explained as follows.
+Sin importar de que tipo sean los materiales, hay un conjunto de flags asociadas. Cada una tiene diferente uso y se explican a continuación.
 
 ### Visible
 
-Toggles whether the material is visible. If unchecked, the object will not be shown.
+Conmuta la visibilidad o no de un objeto. Si no esta tildada el objeto no se vera.
 
-### Double Sided & Invert Faces
+### Double Sided & Invert Faces (Doble cara y caras invertidas)
 
-Godot by default only shows geometry faces (triangles) when facing the camera. To do this it needs them to be in view in clockwise order. This saves a lot of GPU power by ensuring that not visible triangles are not drawn. 
-Some flat objects might need to be drawn all the times though, for this the "double sided" flag will make sure that no matter the facing, the triangle will always be drawn. It is also possible to invert this check and draw counter-clockwise looking faces too, though it's not very useful except for a few cases (like drawing outlines).
+Por defecto, Godot solo muestra caras geométricas (triángulos) cuando la cámara los apunta. Para hacer esto dichas caras deben ser vistas en sentido de las agujas del reloj. Esto ahorra mucho procesamiento de GPU ya que los triángulos no visibles no se dibujarán. Sin embargo, se puede necesitar que algunos objetos planos sean dibujados siempre y para esto existe la flag “Doubled Sided” que asegura que sin importar desde donde se apunte, siempre se dibuje.
+También es posible invertir este chequeo y dibujar caras que miran en contra del sentido de las agujas del reloj, lo cual no es muy útil salvo algunos casos como el dibujado de contornos.
 
 ### Unshaded
 
