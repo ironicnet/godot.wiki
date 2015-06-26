@@ -15,20 +15,20 @@ Sin importar de que tipo sean los materiales, hay un conjunto de flags asociadas
 
 Conmuta la visibilidad o no de un objeto. Si no esta tildada el objeto no se vera.
 
-### Double Sided & Invert Faces (Doble cara y caras invertidas)
+### Double Sided & Invert Faces (Doble faz y caras invertidas)
 
 Por defecto, Godot solo muestra caras geométricas (triángulos) cuando la cámara los apunta. Para hacer esto dichas caras deben ser vistas en sentido de las agujas del reloj. Esto ahorra mucho procesamiento de GPU ya que los triángulos no visibles no se dibujarán. Sin embargo, se puede necesitar que algunos objetos planos sean dibujados siempre y para esto existe la flag “Doubled Sided” que asegura que sin importar desde donde se apunte, siempre se dibuje.
 También es posible invertir este chequeo y dibujar caras que miran en contra del sentido de las agujas del reloj, lo cual no es muy útil salvo algunos casos como el dibujado de contornos.
 
-### Unshaded
+### Unshaded (Sin sombra)
 
-Objects are always black unless light affects them, and their shading changes according to the type and direction of lights. When this flag is turned on, the diffuse color is displayed right the same as it appears in the texture or parameter:
+Los objetos son siempre oscuros a menos que una luz incida sobre ellos, y los cambios en su sombreado dependerán del tipo y la dirección de las luces. Cuando esta flag este tildada en vez de ver un color difuso, se mostrará la textura tal como es, sin sombras:
 
 <p align="center"><img src="images/material_unshaded.png"></p>
 
-### On Top
+### On Top (Encima de todo)
 
-When this flag is turned on, te object will be drawn after everything else has been drawn and without a depth test. This is generally only useful for HUD effects or gizmos.
+Cuando este flag este activado, el objeto se dibujara una vez dibujado los demás objetos y sin evaluar profundidad. Esto suele ser útil solo para HUD (Interfaces durante el juego) o artilugios.
 
 ### Ligthmap on UV2
 
