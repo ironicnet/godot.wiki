@@ -77,8 +77,8 @@ Mas sobre [SceneTree](class_scenemainloop) será agregado después.
 
 
 ### Notificaciones
+Godot tiene un sistema de notificaciones. Este usualmente no es necesario usarlo desde código, ya que es de muy bajo nivel y funciones virtuales son provistas por muchos de ellos. Solo es bueno saber que existen. Simplemente agrega una función [Object._notification](class_object#_notification)() en tu script:
 
-Godot has a system of notifications. This is usually not needed to be used from scripting, as it's too low level and virtual functions are provided for most of them. It's just good to know they exists. Simply add a [Object._notification](class_object#_notification)() function in your script:
 
 ```python
 
@@ -91,9 +91,10 @@ func _notification(what):
         
 ```
 
-The documentation of each class in the [class list](class_class_list) shows the notifications it can receive. However, again, for most cases script provides simpler overrideable functions.
+La documentación de cada clase en el [class list](class_class_list) muestra las notificaciones que pueden recibir.
+Sin embargo, de nuevo, para la mayoría de los casos el script proporciona funciones más simples sobrescribirles.
 
-### Overrideable Functions
+### Funciones Sobrescribirles
 
 As mentioned before, it's better to use these functions. Nodes provide many useful overrideable functions, which are described as follows:
 
