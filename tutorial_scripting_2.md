@@ -130,11 +130,11 @@ Para crear un nodo desde código, solo llama al método .new(), (como para cualq
 ```python
 var s
 func _ready():
-   s = Sprite.new() # create a new sprite!
-   add_child(s) #add it as a child of this node
+   s = Sprite.new() # crea un nuevo sprite!
+   add_child(s) # agrégalo como un hijo de este nodo
 ```
 
-Para eliminar unnodo, estando dentro o fuera de la escena, free() debe ser usado:
+Para eliminar un nodo, estando dentro o fuera de la escena, .free() debe ser usado:
 
 ```python
 func _someaction():
