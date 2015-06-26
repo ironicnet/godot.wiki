@@ -1,12 +1,12 @@
-# Scripting (Continued)
+# Scripting (Cotinuación)
 
-### Processing
+### Procesamiento
 
-Several actions in Godot are triggered by callbacks or virtual functions, so there is no need to check for writing code that runs all time time. Additionally, a lot can be done with animation players.
+Muchas acciones en Godot son lanzadas por callbacks o funciones virtuales, así que no hay necesidad de comprobar en el código escrito a cada momento. Adicionalmente, se puede hacer mucho con los Animation Players (Reproductores de animación).
 
-However,it is still a very common case to have a script process on every frame. There are two types of processing, idle processing and fixed processing.
+Sin embargo, todavía es un caso muy común tener un proceso de script en cada frame. hay dos tipos de procesamiento, procesamiento idel (inactivo) y procesamiento fixed (fijo)
 
-Idle processing is activated with the [Node.set_process](class_node#set_process)() function. Once active, the [Node._process](class_node#set_process)() callback will be called every frame. Example:
+El procesamiento Idle  es activado con la funcion [Node.set_process](class_node#set_process)(). yá activado, el callback [Node._process](class_node#set_process)() podra ser llamada en cada frame. Ejemplo:
 
 ```python
 
@@ -17,10 +17,12 @@ func _process(delta):
 	[dosomething..]
 
 ```
-The delta parameter describes the time elapsed (in seconds, as floating point) since the previous call to _process().
-Fixed processing is similar, but only needed for synchronization with the physics engine.
 
-A simple way to test this is to create a scene with a single Label node, with the following script:
+El parámetro delta describe el tiempo que ha pasado (en segundo, en punto flotante) desde la anterior llamada a _process().
+
+El procesamiento Fixed es similar, pero solo necesario para la sincronización con el motor de física.
+
+Una forma simple de probar esto es crear una escena con un solo nodo Label, con el siguiente script:
 
 ```python 
 extends Label
@@ -36,9 +38,9 @@ func _process(delta):
 
 ```
 
-Which will show a counter increasing each second.
+Que permitirá mostrar un contador incrementándose en cada segundo.
 
-### Groups
+### Grupos
 
 Nodes can be added to groups (as many as desired per node). This is a simple yet useful feature for organizing large scenes. There are two ways to do this, the first is from the UI, from tne Groups button:
 
