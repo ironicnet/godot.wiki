@@ -101,7 +101,7 @@ Como se mencionó antes, es mejor usar esas funciones. Los nodos proveen muchas 
 ```python
 
 func _enter_tree():
-   pass # Cundo el nodo entra al _Scene Tree_, se activa y esta función es llamada. los nodos hijos no han entrado a la escena activa aun. En general, es mejor usar _ready() en algunos casos.
+   pass # Cuando el nodo entra al _Scene Tree_, se activa y esta función es llamada. los nodos hijos no han entrado a la escena activa aun. En general, es mejor usar _ready() en algunos casos.
 
 func _ready():
    pass # Esta función es llamada después de _enter_tree, pero se asegura que todos los nodos hijos hayan entrado al _Scene Tree_ y se activen
@@ -125,7 +125,7 @@ func _unpaused():
 
 ### Creando Nodos
 
-To create a node from code, just call the .new() method, (like for any other class based datatype). Example:
+Para crear un nodo desde código, solo llama al método .new(), (como para cualquier otra clase basada en un tipo de dato). Ejemplo:
 
 ```python
 var s
@@ -134,11 +134,11 @@ func _ready():
    add_child(s) #add it as a child of this node
 ```
 
-To delete a node, be it inside or outside the scene, free() must be used:
+Para eliminar unnodo, estando dentro o fuera de la escena, free() debe ser usado:
 
 ```python
 func _someaction():
-   s.free() # immediately removes the node from the scene and frees it
+   s.free() # inmediatamente remueve el nodo desde la escena y lo libera
 ```
 
 When a node is freed, it also frees all it's children nodes. Because of this, manually deleting nodes is much simpler than it appears. Just free the base node and everything else in the sub-tree goes away with it.
