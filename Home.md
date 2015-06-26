@@ -26,7 +26,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
  2.  [Instanciamiento](tutorial_instancing)
  3.  [Instanciamiento (Continuación)](tutorial_instancing_2)
  4.  [Scripting](tutorial_scripting)
- 5.  [Scripting (Continued)](tutorial_scripting_2)
+ 5.  [Scripting (Continuación)](tutorial_scripting_2)(Editando)
  6.  [Creating a 2D Game](tutorial_2d)
  7.  [GUI Introduction](tutorial_gui)
  8.  [Creating a Splash Screen](tutorial_splash)
