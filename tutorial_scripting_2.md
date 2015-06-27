@@ -152,28 +152,24 @@ func _someaction():
    s.queue_free() # remueve el nodo y lo elimina mientras nada este pasando
 ```
 
-### Instancing Scenes
+### Instanciando Escenas
 
-Instancing a scene from code is pretty easy and done in two steps. The first one is to load the scene from disk.
-
-```python
-var scene = load("res://myscene.scn") # will load when the script is instanced
-```
-
-Preloading it can be more convenient sometimes, as it happens at parse time.
+Instanciar una escena desde código es muy fácil y hazlo en dos pasos. Lo primero es cargar la escena desde el disco.
 
 ```python
-var scene = preload("res://myscene.scn") # will load when parsing the script
+var scene = load("res://myscene.scn") # cargará la escena cuando el script sea instanciado
 ```
 
-But 'scene' is still not a node containing subnodes. It's packed in a special resource called [PackedScene](class_packedscene). To create the actual node, the function [PackedScene.instance](class_packedscene#instance)() must be called. This will return the tree of nodes that can be added to the active scene:
+Precargándola puede ser más conveniente algunas veces, ya que ocurre en tiempo de parseo (lectura, carga y análisis sintáctico del script).
+
+```python
+var scene = preload("res://myscene.scn") # cargará cuando el script sea parseado
+```
+Pero 'la escena' todavía no es un nodo que contenga subnodos. Es enmpaquetado en un recurso especial llamado [PackedScene](class_packedscene). Para crear el nodo actual, la función [PackedScene.instance](class_packedscene#instance)() debe ser llamada. Este retornará el árbol de nodos que puede ser agregado a la escena activa:
 
 ```python
 var node = scene.instance()
 add_child(node)
 ```
 
-The advantage of this two-step process is that a packed scene may be kept loaded and ready to use, so it can be used to create as many instances as desired. This is specially useful, for example, to instance several enemies, bullets, etc. quickly in the active scene.
-
-
-    
+La ventaja de este proceso dos pasos es que una escena empaquetada podría mantenerse cargada y lista para usarse, así puede ser usada para crear tantas instancias como decidas. Es especialmente útil, por ejemplo, para instanciar muchos enemigos, balas, etc. rápidamente en la escena activa.
