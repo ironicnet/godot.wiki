@@ -141,15 +141,15 @@ func _someaction():
    s.free() # inmediatamente remueve el nodo desde la escena y lo libera
 ```
 
-When a node is freed, it also frees all it's children nodes. Because of this, manually deleting nodes is much simpler than it appears. Just free the base node and everything else in the sub-tree goes away with it.
+Cuando un nodo es liberado, también libera todos sus nodos hijos. Porque de esto, manualmente eliminar nodos es mucho más simple de lo que parece. Solo libera el nodo base y todo lo demás en el sub-arbol se va con él.
 
-However, it might happen very often that we might want to delete a node that is currently "blocked" this means, the node is emitting a signal or calling a function. This will result in crashing the game. Running Godot in the debugger often will catch this case and warn you about it.
+Sin embargo, podría pasar muy a menudo que nosotros podríamos querer eliminar un nodo que actualmente esta "bloqueado", esto significa, que el nodo está emitiendo una señal o llamando a una función. Esto resultara en romper el juego. Corriendo Godot, en el Depurador a menudo capturará este caso y te alertará de él.
 
-The safest way to delete a node is by using [queue_free](class_node#queue_free)() instead. This erases the node during idle, safely.
+La forma segura de eliminar un nodo es usando [queue_free](class_node#queue_free)() en ves. Este borra el nodo durante su inactividad, con seguridad.
 
 ```python
 func _someaction():
-   s.queue_free() # remove the node and delete it while nothing is happening
+   s.queue_free() # remueve el nodo y lo elimina mientras nada este pasando
 ```
 
 ### Instancing Scenes
