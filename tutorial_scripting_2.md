@@ -165,7 +165,7 @@ Precargándola puede ser más conveniente algunas veces, ya que ocurre en tiempo
 ```python
 var scene = preload("res://myscene.scn") # cargará cuando el script sea parseado
 ```
-Pero 'la escena' todavía no es un nodo que contenga subnodos. Es enmpaquetado en un recurso especial llamado [PackedScene](class_packedscene). Para crear el nodo actual, la función [PackedScene.instance](class_packedscene#instance)() debe ser llamada. Este retornará el árbol de nodos que puede ser agregado a la escena activa:
+Pero 'la escena' todavía no es un nodo que contenga subnodos. Es empaquetado en un recurso especial llamado [PackedScene](class_packedscene). Para crear el nodo actual, la función [PackedScene.instance](class_packedscene#instance)() debe ser llamada. Este retornará el árbol de nodos que puede ser agregado a la escena activa:
 
 ```python
 var node = scene.instance()
