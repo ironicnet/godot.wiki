@@ -22,7 +22,7 @@ A diferencia del 2D, donde la carga de imágenes y el dibujado es sencillo, en 3
 
 #### Modelos creados con DCC
 
-Hay dos pipelines para importar modelos 3D en Godot. El primero y más común es a través del [Importador de escena 3D](import_3d), el cual permite importar escenas completas (tal cual se ven en el DCC), incluidas animaciones, skeletal rigs, blend shapes, etc.
+Hay dos pipelines para importar modelos 3D en Godot. El primero y más común es a través del [Importador de escena 3D](import_3d), el cual permite importar escenas completas (tal cual se ven en el DCC), incluidas animaciones, rigs de esqueletos, blend shapes, etc.
 
 The second pipeline is through the [3D Object](import_meshes) importer. This second method allows importing simple .OBJ files as mesh resources, which can be then put inside a [MeshInstance](class_meshinstance) node for display.
 
