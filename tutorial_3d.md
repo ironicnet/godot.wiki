@@ -6,7 +6,7 @@ Desarrollar un juego 3D puede ser un reto. Esa coordenada extra, la Z, hace que 
 
 En 3D, los cálculos matemáticos son un poco más complejos que en 2D, así que también dale un vistazo a los [tutoriales de matemática de vectores](https://github.com/okamstudio/godot/wiki#math) en la wiki (los cuales fueron especialmente creados para desarrolladores de videojuegos, no matemáticos o ingenieros) estos tutoriales te abriran paso para desarrollar de forma eficiente juegos 3D.
 
-### Spatial Node (Nodo espacial)
+### Nodo Spatial
 
 [Node2D](class_node2d) es el nodo base para 2D. [Control](class_control) es el nodo base para toda GUI. Siguiendo este razonamiento, el engine 3D utiliza el nodo [Spatial](class_spatial) para todo lo que sea 3D.
 
@@ -20,9 +20,9 @@ Los nodos Spatial tienen una transformada local, la cual es relativa al nodo pad
 
 A diferencia del 2D, donde la carga de imágenes y el dibujado es sencillo, en 3D es un poco más dificil. El contenido necesita ser creado por una herramienta 3D especial (usualmente conocida como DCCs) y exportado a un formato de archivo de intercambio para poder ser importados en Godot (Los formatos 3D no estan estandarizados como las imágenes).
 
-#### DCC-Created Models
+#### Modelos creados con DCC
 
-There are two pipelines to import 3D models in Godot. The first and most common one is through the [3D Scene](import_3d) importer, which allows to import entire scenes (just as they look in the DCC), including animation, skeletal rigs, blend shapes, etc. 
+Hay dos pipelines para importar modelos 3D en Godot. El primero y más común es a través del [Importador de escena 3D](import_3d), el cual permite importar escenas completas (tal cual se ven en el DCC), incluidas animaciones, skeletal rigs, blend shapes, etc.
 
 The second pipeline is through the [3D Object](import_meshes) importer. This second method allows importing simple .OBJ files as mesh resources, which can be then put inside a [MeshInstance](class_meshinstance) node for display.
 
