@@ -22,15 +22,15 @@ A diferencia del 2D, donde la carga de imágenes y el dibujado es sencillo, en 3
 
 #### Modelos creados con DCC
 
-Hay dos pipelines para importar modelos 3D en Godot. El primero y más común es a través del [Importador de escena 3D](import_3d), el cual permite importar escenas completas (tal cual se ven en el DCC), incluidas animaciones, rigs de esqueletos, blend shapes, etc.
+Hay dos formas de importar modelos 3D en Godot. La primera y más común es a través del [Importador de escena 3D](import_3d), el cual permite importar escenas completas (tal cual se ven en el DCC), incluidas animaciones, rigs de esqueletos, blend shapes, etc.
 
-The second pipeline is through the [3D Object](import_meshes) importer. This second method allows importing simple .OBJ files as mesh resources, which can be then put inside a [MeshInstance](class_meshinstance) node for display.
+La segunda forma es a través del importador de [Objeto 3D](import_meshes). Este segundo método permite imoprtar un archivo .OBJ simple como un recurso de malla, el cual puede ser puesto dentro de un nodo [Instancia de Malla](class_meshinstance) para mostrar.
 
-#### Generated Geometry
+#### Geometría generada
 
-It is possible to create custom geometry by using the [Mesh](class_mesh) resource directly, simply create your arrays and use the [Mesh.add_surface](class_mesh#add_surface) function. A helper class is also available, [SurfaceTool](class_surfacetool), which provides a more straightforward API and helpers for indexing, generating normals, tangents, etc.
+Es posible crear una geometría personalizada usando directamente el recurso [Mesh](class_mesh), basta con crear sus arrays y usar la función [Mesh.add_surface](class_mesh#add_surface). También esta disponible una clase de ayuda, [SurfaceTool](class_surfacetool), la cual proporciona una API más sencilla y ayudas para el indexado, generación de normales, tangentes, etc.
 
-In any case, this method is meant for generating static geometry (models that will not be updated often), as creating vertex arrays and submitting them to the 3D API has a significant performance cost.
+En cualquier caso, este método esta destinado a la generación de geometría estática (modelos que no se actualizarán constantemente), tal como la creación de arrays de vértices y pasarlos al API 3D tiene un costo de rendimiento significativo.
 
 #### Immediate Geometry
 
