@@ -117,7 +117,7 @@ Si la bola sale fuera de la pantalla, finaliza el juego. El juego se reinicia:
 
 ```python
 	if (ball_pos.x<0 or ball_pos.x>screen_size.x):
-		ball_pos=screen_size*0.5 #ball goes to screen center
+		ball_pos=screen_size*0.5 #la bola se va al centro de la pantalla
 		ball_speed=80
 		direction=Vector2(-1,0)
 ```
