@@ -36,7 +36,7 @@ En ella, agrega 4 acciones: left_move_up","left_move_down","right_move_up","righ
 
 ### Script
 
-Create a script for the root node of the scene and open it (should have been explained in the previous tutorial!). The script will inherit Node2D:
+Crea un script para el nodo raíz de la escena y abrelo (debería haber sido explicado en el anterior tutorial!). El script heredará de Nodo2D:
 
 ```python
 extends Node2D
@@ -45,8 +45,7 @@ func _ready():
 	pass
 
 ```
-
-In the constructor, two things will be done. The first is to enable processing, and the second to store some useful values. Such values are the dimensions of the screen and the pad:
+Dentro de _ready(), dos cosas se harán. La primera es activar "process" y lo segundo almacenar algunos valores útiles. Tales valores son la dimensión de la pantalla y el pad:
 
 ```python
 
@@ -61,31 +60,27 @@ func _ready():
 	set_process(true)
 
 ```
-
-
-Then, some variables used for in-game will be added:
+Entonces, algunas variables osadas en el juego serán agregadas a continuación de *var pad_size*:
 
 ```python
 
-#speed of the ball (in pixels/second0
-
+#velocidad de la bola (en píxeles/segundos)
 var ball_speed = 80
-#direction of the ball (normal vector)
 
+#dirección de la bola (un vector normal)
 var direction = Vector2(-1,0)
-#constant for pad speed (also in pixels/second)
 
+#constante para la velocidad del pad (también en píxeles/segundos)
 const PAD_SPEED = 150
 
 ```
 
-Finally, the process function:
+Finalmente, la función process:
 
 ```python
 func _process(delta):
 ```
-
-Get some useful values for computation. The first is the ball position (from the node), the second is the rectangles (Rect2) of the pads. Sprites by defaut center the textures, so a small adjustment of size/2 must be added.
+Obtén algunos valores útiles para los cómputos.  Lo primero es la posición de la bola (del nodo), lo segundo es los rectángulos (Rect2) de los pads. Los Sprites por defecto centran las texturas, así que un pequeño ajuste, size/2, debe ser agregado dentro de _process(delta).
 
 ```python
 
@@ -94,13 +89,12 @@ Get some useful values for computation. The first is the ball position (from the
 	var right_rect = Rect2( get_node("right").get_pos() - pad_size/2, pad_size )
 ```
 
-Since the ball pos was obtained, integrating it should be simple:
+ya que la posición de la bola fue obtenida, integrarla debería ser simple:
 
 ```python
 	ball_pos+=direction*ball_speed*delta
 ```
-
-Then, now that the ball has a new position, it should be tested against everything. First, the floor and the roof:
+Entonces, ahora que la bola tiene una nueva posición, debería ser revisado en contra de todo. Primero, el piso y el techo:
 
 ```python
 
@@ -108,7 +102,7 @@ Then, now that the ball has a new position, it should be tested against everythi
 		direction.y = -direction.y
 ```
 
-If one of the pads was touched, change direction and increase speed a little.
+Si uno de los pad la tocó, le cambia la dirección e incrementa su velocidad un poco.
 
 ```python
 	if ( (left_rect.has_point(ball_pos) and direction.x < 0) or (right_rect.has_point(ball_pos) and direction.x > 0)):
@@ -119,7 +113,7 @@ If one of the pads was touched, change direction and increase speed a little.
 
 ```
 
-If the ball went out of the screen, it's game over. Game restarts:
+Si la bola sale fuera de la pantalla, finaliza el juego. El juego se reinicia:
 
 ```python
 	if (ball_pos.x<0 or ball_pos.x>screen_size.x):
@@ -128,17 +122,17 @@ If the ball went out of the screen, it's game over. Game restarts:
 		direction=Vector2(-1,0)
 ```
 
-Once everything was done with the ball, the node is updated with the new position:
+Una vez que todo se hizo con la bola, el nodo es actualizado con la nueva posición:
 
 ```python
 	get_node("ball").set_pos(ball_pos)
 ```
 
-Only updating the pads according to player input. the Input class is really useful here:
+Solo actualiza los pads de acuerdo a la entrada del jugador. La clase Input es realmente útil acá:
 
 ```python
 
-	#move left pad	
+	#mover pad izquierdo
 	var left_pos = get_node("left").get_pos()
 	
 	if (left_pos.y > 0 and Input.is_action_pressed("left_move_up")):
@@ -148,7 +142,7 @@ Only updating the pads according to player input. the Input class is really usef
 		
 	get_node("left").set_pos(left_pos)
 		
-	#move right pad	
+	#mover pad derecho
 	var right_pos = get_node("right").get_pos()
 	
 	if (right_pos.y > 0 and Input.is_action_pressed("right_move_up")):
@@ -160,8 +154,4 @@ Only updating the pads according to player input. the Input class is really usef
 	
 ```	 
 
-
-And that's it! a simple Pong was written with a few lines of code.
-
-
-
+Y eso es todo, un simple Pong fue escrito con algunas lineas de código.
