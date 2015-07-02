@@ -4,23 +4,23 @@
 En este simple tutorial, se creará un juego básico de Pong. Hay muchos ejemplos más complejos en los demos incluidos con el motor, pero este debería introducirte a la funcionalidad básica de un juego 2D.
 
 ### Assets
+
 Algunos assets son incluidos en este tutorial, [la barra, la bola y la división](media/pong_assets.zip)
 
 ### Configurar la Escena
 
-For the sake of the old times, the game will be in 640x400 pixels resolution. This can be configured in the Project Settings (see previous tutorials). The default background color should be set to black:
-
+Por el motivo de los viejos tiempos, el juego estará en 640x400 píxeles de resolución. Esto puede ser configurado en las Configuraciones del Proyecto (ver tutorial anterior). El color de fondo por defecto debe ser ajustado a negro:
 
 <p align="center"><img src="images/clearcolor.png"></p>
 
-Create a [Node2D](class_node2d) node for the project root. Node2D is the base type for the 2D engine. After this, add some sprites ([Sprite](class_sprite) node) and set each to the corresponding texture. The final scene layour should look similar to this (note: the ball is in the middle!):
+Crea un nodo [Node2D](class_node2d) como la raíz del proyecto. Node2D es tipo base para el motor 2D. Después de esto, agrega unlunos Sprites (nodo [Sprite](class_sprite)) y ajusta cada uno a su textura correspondiente. El diseño de la escena final deberia verse similar a esto (nota: la bola esta en el medio!): 
 
 <p align="center"><img src="images/pong_layout.png"></p>
 
-The scene tree should, then look similar to this:
+El árbol de la escena, debería entonces verse similar a esto:
 <p align="center"><img src="images/pong_nodes.png"></p>
 
-Save the scene as "pong.scn" and set it as the main scene in the project properties. 
+Guarda la escena como "pong.scn" y déjala como la escena principal en las propiedades del proyecto.
 
 ### Input Actions Setup
 
