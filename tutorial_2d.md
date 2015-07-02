@@ -9,7 +9,7 @@ Algunos assets son incluidos en este tutorial, [la barra, la bola y la división
 
 ### Configurar la Escena
 
-Por el motivo de los viejos tiempos, el juego estará en 640x400 píxeles de resolución. Esto puede ser configurado en las Configuraciones del Proyecto (ver tutorial anterior). El color de fondo por defecto debe ser ajustado a negro:
+Por motivo de los viejos tiempos, el juego estará en 640x400 píxeles de resolución. Esto puede ser configurado en las Configuraciones del Proyecto (ver tutorial anterior). El color de fondo por defecto debe ser ajustado a negro:
 
 <p align="center"><img src="images/clearcolor.png"></p>
 
