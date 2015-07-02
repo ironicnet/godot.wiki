@@ -154,4 +154,4 @@ Solo actualiza los pads de acuerdo a la entrada del jugador. La clase Input es r
 	
 ```	 
 
-Y eso es todo, un simple Pong fue escrito con algunas lineas de código.
+Y eso es todo, un simple Pong fue escrito con algunas líneas de código.
