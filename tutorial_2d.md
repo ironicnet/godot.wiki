@@ -24,9 +24,9 @@ Guarda la escena como "pong.scn" y déjala como la escena principal en las propi
 
 ### Configurar los Input Actions
 
-Hay varios metodos de entrada para juegos de video... Teclado, Joypad, Mouse, Touchscreen (Multitouch). sin embargo este es un pong. Solo la entrada que importa es para que los pads vallan de arriba hacia abajo.
+Hay varios métodos de entrada para los juegos de vídeo... Teclado, Joypad, Mouse, Touchscreen (Multitouch). sin embargo este es un pong. Solo la entrada que importa es para que los pads vallan de arriba hacia abajo.
 
-manejar todos los posibles métodos de entrada puede ser muy frustrante y toma un montón de código. El echo que muchos juego permitan la personalización del contol es peor. Para esto, Godot creó el "Input Actions". Una acción es definida, entonces, se añaden los métodos de entrada que la gatilla.
+manejar todos los posibles métodos de entrada puede ser muy frustrante y toma un montón de código. El echo que muchos juego permitan la personalización del control es peor. Para esto, Godot creó el "Input Actions". Una acción es definida, entonces, se añaden los métodos de entrada que la gatilla.
 
 Abre el dialogo de las propiedades del proyecto, de nuevo, pero esta vez cámbiate a la pestaña "Input Map".
 En ella, agrega 4 acciones: left_move_up","left_move_down","right_move_up","right_move_down". Asigna las teclas que tu desees. A/Z para los left y Up/Down para los right, así las teclas deberían funcionar en varios casos.
@@ -36,7 +36,7 @@ En ella, agrega 4 acciones: left_move_up","left_move_down","right_move_up","righ
 
 ### Script
 
-Crea un script para el nodo raíz de la escena y abrelo (debería haber sido explicado en el anterior tutorial!). El script heredará de Nodo2D:
+Crea un script para el nodo raíz de la escena y ábrelo (debería haber sido explicado en el anterior tutorial!). El script heredará de Nodo2D:
 
 ```python
 extends Node2D
@@ -75,7 +75,7 @@ const PAD_SPEED = 150
 
 ```
 
-Finalmente, la función process:
+Finalmente, la función _process:
 
 ```python
 func _process(delta):
