@@ -24,12 +24,12 @@ Guarda la escena como "pong.scn" y déjala como la escena principal en las propi
 
 ### Configurar los Input Actions
 
-There are so many input methods for video games... Keyboard, Joypad, Mouse, Touchscreen (Multitouch). Yet this is pong. The only input that matters is for the pads going up and down.
+Hay varios metodos de entrada para juegos de video... Teclado, Joypad, Mouse, Touchscreen (Multitouch). sin embargo este es un pong. Solo la entrada que importa es para que los pads vallan de arriba hacia abajo.
 
-Handling all possible input methods can be very frustrating and take a lot of code. The fact that most games allow controller customization makes this worse. For this, Godot created the "Input Actions". An action is defined, then input methods that trigger it are added.
+manejar todos los posibles métodos de entrada puede ser muy frustrante y toma un montón de código. El echo que muchos juego permitan la personalización del contol es peor. Para esto, Godot creó el "Input Actions". Una acción es definida, entonces, se añaden los métodos de entrada que la gatilla.
 
-Open the project properties dialog again, but this time move to the "Input Map" tab. 
-On it, add 4 actions: "left_move_up","left_move_down","right_move_up","right_move_down". Assign the keys that you desire. A/Z for left and Up/Down as keys should work in most cases.
+Abre el dialogo de las propiedades del proyecto, de nuevo, pero esta vez cámbiate a la pestaña "Input Map".
+En ella, agrega 4 acciones: left_move_up","left_move_down","right_move_up","right_move_down". Asigna las teclas que tu desees. A/Z para los left y Up/Down para los right, así las teclas deberían funcionar en varios casos.
 
 <p align="center"><img src="images/inputmap.png"></p>
 
