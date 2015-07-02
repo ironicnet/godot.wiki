@@ -4,10 +4,9 @@
 En este simple tutorial, se creará un juego básico de Pong. Hay muchos ejemplos más complejos en los demos incluidos con el motor, pero este debería introducirte a la funcionalidad básica de un juego 2D.
 
 ### Assets
+Algunos assets son incluidos en este tutorial, [la barra, la bola y la división](media/pong_assets.zip)
 
-Some assets are included for this tutorial, the [pong pads, the ball and the divisor](media/pong_assets.zip).
-
-### Scene Setup
+### Configurar la Escena
 
 For the sake of the old times, the game will be in 640x400 pixels resolution. This can be configured in the Project Settings (see previous tutorials). The default background color should be set to black:
 
