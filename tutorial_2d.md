@@ -45,7 +45,7 @@ func _ready():
 	pass
 
 ```
-Dentro de _ready(), dos cosas se harán. La primera es activar "_process(delta)" y lo segundo almacenar algunos valores útiles. Tales valores son la dimensión de la pantalla y el pad:
+Dentro de _ready(), dos cosas se harán. La primera es activar "_process(delta)" y lo segundo almacenar algunos valores útiles. Tales valores son la dimensión de la pantalla (screen_size) y el pad (pad_size):
 
 ```python
 
@@ -57,10 +57,10 @@ var pad_size
 func _ready():
 	screen_size = get_viewport_rect().size
 	pad_size = get_node("left").get_texture().get_size()
-	set_process(true)
+	set_process(true) #activa la ejecución de _process(delta)
 
 ```
-Entonces, algunas variables osadas en el juego serán agregadas a continuación de *var pad_size*:
+Entonces, algunas variables usadas en el juego serán agregadas a continuación de *var pad_size*:
 
 ```python
 
