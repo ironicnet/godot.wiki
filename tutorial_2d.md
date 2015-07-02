@@ -1,7 +1,7 @@
 # Un Simple Juego 2D (Pong!)
 
 ### Pong
-En este simple tutorial, se creará un juego básico de Pong. Hay muchos ejemplos más complejos en los demos incluidos con el motor, pero este debería introducirte a la funcionalidad básica de un juego 2D.
+En este simple tutorial, se creará un juego básico de Pong. Hay muchos ejemplos más complejos en los demos incluidos con el motor, pero este debería introducirte en la funcionalidad básica de un juego 2D.
 
 ### Assets
 
