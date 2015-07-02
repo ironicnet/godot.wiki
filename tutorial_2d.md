@@ -45,7 +45,7 @@ func _ready():
 	pass
 
 ```
-Dentro de _ready(), dos cosas se harán. La primera es activar "process" y lo segundo almacenar algunos valores útiles. Tales valores son la dimensión de la pantalla y el pad:
+Dentro de _ready(), dos cosas se harán. La primera es activar "_process(delta)" y lo segundo almacenar algunos valores útiles. Tales valores son la dimensión de la pantalla y el pad:
 
 ```python
 
