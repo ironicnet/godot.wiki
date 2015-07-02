@@ -13,7 +13,7 @@ Por el motivo de los viejos tiempos, el juego estará en 640x400 píxeles de res
 
 <p align="center"><img src="images/clearcolor.png"></p>
 
-Crea un nodo [Node2D](class_node2d) como la raíz del proyecto. Node2D es tipo base para el motor 2D. Después de esto, agrega unlunos Sprites (nodo [Sprite](class_sprite)) y ajusta cada uno a su textura correspondiente. El diseño de la escena final deberia verse similar a esto (nota: la bola esta en el medio!): 
+Crea un nodo [Node2D](class_node2d) como la raíz del proyecto. Node2D es el tipo base para el motor 2D. Después de esto, agrega algunos Sprites (nodo [Sprite](class_sprite)) y ajusta cada uno a su textura correspondiente. El diseño de la escena final debería verse similar a esto (nota: la bola esta en el medio!): 
 
 <p align="center"><img src="images/pong_layout.png"></p>
 
@@ -22,7 +22,7 @@ El árbol de la escena, debería entonces verse similar a esto:
 
 Guarda la escena como "pong.scn" y déjala como la escena principal en las propiedades del proyecto.
 
-### Input Actions Setup
+### Configurar los Input Actions
 
 There are so many input methods for video games... Keyboard, Joypad, Mouse, Touchscreen (Multitouch). Yet this is pong. The only input that matters is for the pads going up and down.
 
