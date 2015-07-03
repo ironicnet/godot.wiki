@@ -38,9 +38,9 @@ Si en cambio, es requisito generar una geometría simple que será actualizada f
 
 #### 2D in 3D
 
-While Godot packs a powerful 2D engine, many types of games use 2D in a 3D environment. By using a fixed camera (either orthogonal or perspective) that does not rotate, nodes such as [Sprite3D](class_sprite3d) and [AnimatedSprite3D](class_animatedsprite3d) can be used to create 2D games that take advantage of mixing with 3D backgrounds, more realistic parallax, lighting/shadow effects, etc.
+Mientras Godot posee un potente motor 2D, muchos tipos de juegos utilizan 2D en un entorno 3D. Mediante el uso de una cámara fija sin rotación (sea ortogonal o en perspectiva), nodos como [Sprite3D](class_sprite3d) y [AnimatedSprite3D](class_animatedsprite3d) pueden ser usados para crear juegos 2D con la ventaja de mezclarlos con fondos 3D, parallax más realista, efectos de iluminación y sombras, etc.
 
-The disadvantage is, of course, that added complexity and reduced performance in comparison to plain 2D, as well as the lack of reference of working in pixels.
+La desventaja, por supuesto, es que agrega complejidad y reduce el rendimiento en comparación a 2D plano, así también la falta de referencia de trabajar en pixeles.
 
 ### Environment
 
