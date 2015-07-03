@@ -40,11 +40,11 @@ Si en cambio, es requisito generar una geometría simple que será actualizada f
 
 Mientras Godot posee un potente motor 2D, muchos tipos de juegos utilizan 2D en un entorno 3D. Mediante el uso de una cámara fija sin rotación (sea ortogonal o en perspectiva), nodos como [Sprite3D](class_sprite3d) y [AnimatedSprite3D](class_animatedsprite3d) pueden ser usados para crear juegos 2D con la ventaja de mezclarlos con fondos 3D, parallax más realista, efectos de iluminación y sombras, etc.
 
-La desventaja, por supuesto, es que agrega complejidad y reduce el rendimiento en comparación a 2D plano, así también la falta de referencia de trabajar en pixeles.
+La desventaja, por supuesto, es que agrega complejidad y reduce el rendimiento en comparación al 2D plano, como así también la falta de referencia de trabajar en pixeles.
 
-### Environment
+### Entorno
 
-Besides editing a scene, it is often common to edit the environment. Godot provides a [WorldEnvironment](class_worldenvironment) node that allows changing the background color, mode (as in, put a skybox), and applying several types of built-in post-processing effects. Environments can also be overriden in the Camera.
+Además de editar una escena, es frecuentemente común editar el entorno. Godot provee el nodo [WorldEnvironment](class_worldenvironment) el cual permite cambiar el color de fondo, el modo (poner un skybox), y la aplicación de varios tipos de efectos de post procesamiento incluidos. Los entornos pueden ser sobreescritos en la cámara.
 
 ### 3D Viewport
 
