@@ -32,9 +32,9 @@ Es posible crear una geometría personalizada usando directamente el recurso [Me
 
 En cualquier caso, este método esta destinado a la generación de geometría estática (modelos que no se actualizarán constantemente), tal como la creación de arrays de vértices y pasarlos al API 3D tiene un costo de rendimiento significativo.
 
-#### Immediate Geometry
+#### Geometría Inmediata
 
-If, instead, there is a requirement to generate simple geometry that will be updated often, Godot provides a special node, [ImmediateGeometry](class_immediategeometry) which provides an OpenGL 1.x style immediate-mode API to create points, lines, triangles, etc.
+Si en cambio, es requisito generar una geometría simple que será actualizada frecuentemente, Godot provee un nodo especial, [ImmediateGeometry](class_immediategeometry), el cual provee una API OpenGL 1.x de modo inmediato para crear puntos, líneas, triangulos, etc.
 
 #### 2D in 3D
 
