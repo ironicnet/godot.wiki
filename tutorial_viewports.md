@@ -6,11 +6,11 @@ Godot posee una pequeña pero muy útil característica llamada viewports. Los V
 
 <p align="center"><img src="images/viewportnode.png"></p>
 
-The main uses in question are:
+Los usos principales en cuestión son:
 
-* **Scene Root**: The root of the active scene is always a Viewport. This is what displays the scenes created by the user. (You should know this by having read previous tutorials!)
-* **Sub-Viewports**: These can be created when a Viewport is a child of a [Control](class_control).
-* **Render Targets**: Viewports can be set to "RenderTarget" mode. This means that the viewport is not directly visible, but it's contents can be accessed via a [Texture](class_texture).
+* **Scene Root**: El root (la raíz o nodo principal) de una escena activa es siempre un Viewport. Este será el que mostrará las escenas creadas por el usuario. (Deberías saber esto si has leído los tutoriales anteriores!)
+* **Sub-Viewports**: Estos pueden ser creados cuando un Viewport es hijo de un [Control](class_control).
+* **Render Targets**: Los Viewports pueden ser configurados en modo "RenderTarget". Esto significa que el viewport no es directamente visible, pero su contenido puede ser accedido mediante una [Textura](class_texture).
 
 ###Input
 
