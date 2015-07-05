@@ -12,9 +12,9 @@ Los usos principales en cuestión son:
 * **Sub-Viewports**: Estos pueden ser creados cuando un Viewport es hijo de un [Control](class_control).
 * **Render Targets**: Los Viewports pueden ser configurados en modo "RenderTarget". Esto significa que el viewport no es directamente visible, pero su contenido puede ser accedido mediante una [Textura](class_texture).
 
-###Input
+###Entradas
 
-Viewports are also responsible of delivering properly adjusted and scaled input events to all it's children nodes. Both the root viewport and sub-viewports do this automatically, but render targets do not. Because of this, the user must do it manually via the [Viewport.input](class_viewport#input) function if needed.
+Viewports también son responsables de distribuir eventos de entrada de forma ajustada y escalada apropiadamente a todos sus nodos hijos. Tanto el viewport principal (root) y los sub-viewports hacen esto de forma automática, pero no así los receptores del render. Por tal motivo, de ser necesario, el usuario debe hacer esto de forma manual mediante la función [Viewport.input](class_viewport#input).
 
 ###Listener 
 
