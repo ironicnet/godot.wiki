@@ -1,8 +1,8 @@
-# Viewports
+# Viewports (Visores)
 
 ###Introduction
 
-Godot has a small but very useful feature called viewports. Viewports are, as they name implies, rectangles where the world is drawn. They have three main uses, but can flexibly adapted to a lot more. All this is done via the [Viewport](class_viewport) node.
+Godot posee una pequeña pero muy útil característica llamada viewports. Los Viewports son, como su nombre lo indica, rectangulos donde el mundo es dibujado. Estos tienen tres usos principales, pero pueden ser adaptados con flexibilidad para muchos más. Todo esto puede ser realizado mediante el nodo [Viewport](class_viewport).
 
 <p align="center"><img src="images/viewportnode.png"></p>
 
