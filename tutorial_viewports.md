@@ -1,6 +1,6 @@
 # Viewports (Visores)
 
-###Introduction
+###Introducción
 
 Godot posee una pequeña pero muy útil característica llamada viewports. Los Viewports son, como su nombre lo indica, rectangulos donde el mundo es dibujado. Estos tienen tres usos principales, pero pueden ser adaptados con flexibilidad para muchos más. Todo esto puede ser realizado mediante el nodo [Viewport](class_viewport).
 
