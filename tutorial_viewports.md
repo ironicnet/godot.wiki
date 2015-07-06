@@ -12,29 +12,29 @@ Los usos principales en cuestión son:
 * **Sub-Viewports**: Estos pueden ser creados cuando un Viewport es hijo de un [Control](class_control).
 * **Render Targets**: Los Viewports pueden ser configurados en modo "RenderTarget". Esto significa que el viewport no es directamente visible, pero su contenido puede ser accedido mediante una [Textura](class_texture).
 
-###Entradas
+###Input()
 
 Viewports también son responsables de distribuir eventos de entrada de forma ajustada y escalada apropiadamente a todos sus nodos hijos. Tanto el viewport principal (root) y los sub-viewports hacen esto de forma automática, pero no así los receptores del render. Por tal motivo, de ser necesario, el usuario debe hacer esto de forma manual mediante la función [Viewport.input](class_viewport#input).
 
 ###Listener 
 
-Godot supports 3D sound (in both 2D and 3D nodes), more on this can be found in another tutorial (one day..). For this type of sound to be audible, the viewport needs to be enabled as a listener (for 2D or 3D). If you are using a custom viewport to display your world, don't forget to enable this!
+Godot soporta sonido 3D (Tanto en nodos 2D como 3D), más de esto en otro tutorial (algún día). Para que este tipo de sonido sea audible, el viewport necesita estar habilitado como listener (para 2D o 3D). Si estas usando un un viewport personalizado para mostrar tu mundo, no olvides habilitar esto!
 
-### Cameras (2D & 3D)
+### Cámaras (2D & 3D)
 
-When using a 2D or 3D [Camera](class_camera) / [Camera2D](class_camera2d), cameras will always display on the closest parent viewport (going towards the root). For example, in the following hierarchy:
+Cuando se usa una [Cámara 3D](class_camera) ó [Cámara 2D](class_camera2d), las cámaras siempre se mostrarán en el viewport padre más cercano (en dirección al root o principal). La siguiente jerarquía servirá como ejemplo:
 
 - Viewport
   - Camera
 
-Camera will display on the parent viewport, but in the following one:
+La cámara se mostrará en el viewport padre, but in the following one:
 
 - Camera
   - Viewport
 
 It will not (or may display in the root viewport if this is a subscene).
 
-There can be only one active camera per viewport, so if there is more than one, make sure that the desired one has the "current" property set, or make it the current camera by calling:
+Puede haber solo una cámara activa por viewport, por lo que si hay más de una, aseguresé que la realmente deseada tiene activada la propiedad "current", o hagalá la cámara activa llamando a:
 
 ```python
 camera.make_current()
@@ -105,4 +105,4 @@ A few classes are created to make this easier in most common cases inside the ed
 * [ViewportQuad](class_viewportquad) (for 3D).
 * [ViewportFrame](class_viewportframe) (for GUI).
 
-Make sure to check the viewport demos! (viewport folder in the demo.zip available to download, or [here](https://github.com/okamstudio/godot/tree/master/demos/viewport).
+Asegurate de hecharle un vistazo a los demos de viewport! (carpeta viewport en demo.zip disponible para la descarga, ó [aquí](https://github.com/okamstudio/godot/tree/master/demos/viewport).
