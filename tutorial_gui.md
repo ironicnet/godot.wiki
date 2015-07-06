@@ -1,23 +1,25 @@
-# GUI Tutorial
+# Tutorial GUI 
 
-### Introduction
+### Introducción
 
-If there is something that most programmers hate with passion, that is programming graphical user interfaces (GUIs). It's boring, tedious and unchallenging. Several aspects make matters worse such as:
+Si hay algo que mas odian los programadores con pasión es programar interfaces gráficas para usuarios (GUI). Es aburrido, tedioso y no desafiante. Muchos aspectos empeoran las cosas tales como:
 
-*  Pixel alignment of UI elements is difficult (so it looks just like the designer intends).
-*  UIs are changed constantly due to design and usability issues that appear during testing.
-*  Handling proper screen re-sizing for different display resolutions.
-*  Animating several screen components, to make it look less static.
+* La alineación de píxeles de los elementos de UI es dificultoso (para que se vea tal como el diseñador intenta).
+* las UI cambian constantemente dado que problemas de diseño y usabilidad aparecen durante las pruebas.
+* Manejar apropiadamente el dimensionado de la pantalla para diferentes resoluciones de pantalla.
+* Animar muchos componentes de pantalla, lo hace ver menos estático.
 
-GUI programming is one of the leading causes of programmer burnout. During the development of Godot (and previous engine iterations), several techniques and philosophies for UI development were put in practice, such as immediate mode, containers, anchors, scripting, etc. This was always done with the main goal of reducing the stress programmers had to face while putting together user interfaces.
+Programar GUI es una de las principales causas de frustración del programador. Durante el desarrollo de Godot (y previas iteraciones del motor), muchas técnicas y filosofías para el desarrollo de UI fueron puestas en practica inmediatamente como, contenedores, anclas, código, etc. Esto siempre fue echo como la meta principal de reducir el estrés que los programadores encaraban mientras juntaban las interfaces de usuario.
 
-In the end, the resulting UI subsystem in Godot is an efficient solution to this problem, and works by mixing together a few different approaches. While the learning curve is a little steeper than in other toolkits, developers can put together complex user interfaces in very little time, by sharing the same set of tools with designers and animators.
+Al final, El subsistema UI resultante en Godot es una solución eficiente a este problema, y trabaja mezclando algunos enfoques diferentes. Mientras la curva de aprendizaje es un poco mas rápida que en otros kit de herramientas, los desarrolladores pueden juntar interfaces de usuario complejas en muy poco tiempo, compartiendo el mismo conjunto de herramientas con diseñadores y animadores.
+
 
 ### Control
 
-The basic node for UI elements is [Control](class_control) (sometimes called "Widget" or "Box" in other toolkits). Every node that provides user interface functionality descends from it.
+El nodo básico para los elementos de UI es [Control](class_control) (aveces llamado "Widget" o "Box" en otras colecciones de herramientas). Cada nodo que provee la interfaz de usuario, funcionalmente desciende de él.
 
-When controls are put in a scene tree as a child of another control, it's coordinates (position, size) are always relative to the parent. This sets the basis for editing complex user interface quickly and visually.
+Cunado los controles son puestos en un árbol de escena como un hijo de otro control, coordina que (la posición y tamaño) estén siempre relativas al padre. Esto sienta las bases para la edición de interfaces de usuario complejas de forma rápida y visual.
+
 
 ### Input and Drawing
 
