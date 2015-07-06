@@ -14,7 +14,7 @@ Los usos principales en cuestión son:
 
 ###Input()
 
-Viewports también son responsables de distribuir eventos de entrada de forma ajustada y escalada apropiadamente a todos sus nodos hijos. Tanto el viewport principal (root) y los sub-viewports hacen esto de forma automática, pero no así los receptores del render. Por tal motivo, de ser necesario, el usuario debe hacer esto de forma manual mediante la función [Viewport.input](class_viewport#input).
+Viewports también son responsables de distribuir eventos de entrada de forma ajustada y escalada apropiadamente a todos sus nodos hijos. Tanto el viewport principal (root) y los sub-viewports hacen esto de forma automática, pero no así los Render Targets. Por tal motivo, de ser necesario, el usuario debe hacer esto de forma manual mediante la función [Viewport.input](class_viewport#input).
 
 ###Listener 
 
