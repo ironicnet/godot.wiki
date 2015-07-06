@@ -9,7 +9,7 @@ Si hay algo que más odian los programadores con pasión es programar interfaces
 * Manejar apropiadamente el dimensionado de la pantalla para diferentes resoluciones de pantalla.
 * Animar muchos componentes de pantalla, lo hace ver menos estático.
 
-Programar GUI es una de las principales causas de frustración del programador. Durante el desarrollo de Godot (y previas iteraciones del motor), muchas técnicas y filosofías para el desarrollo de UI fueron puestas en practica inmediatamente como, contenedores, anclas, código, etc. Esto siempre fue echo como la meta principal de reducir el estrés que los programadores encaraban mientras juntaban las interfaces de usuario.
+Programar GUI es una de las principales causas de frustración del programador. Durante el desarrollo de Godot (y previas iteraciones del motor), muchas técnicas y filosofías para el desarrollo de UI fueron puestas en practica inmediatamente como, contenedores, anclas, código, etc. Esto siempre fue hecho como la meta principal de reducir el estrés que los programadores encaraban mientras juntaban las interfaces de usuario.
 
 Al final, El subsistema UI resultante en Godot es una solución eficiente a este problema, y trabaja mezclando algunos enfoques diferentes. Mientras la curva de aprendizaje es un poco mas rápida que en otros kit de herramientas, los desarrolladores pueden juntar interfaces de usuario complejas en muy poco tiempo, compartiendo el mismo conjunto de herramientas con diseñadores y animadores.
 
