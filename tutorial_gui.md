@@ -2,7 +2,7 @@
 
 ### Introducción
 
-Si hay algo que mas odian los programadores con pasión es programar interfaces gráficas para usuarios (GUI). Es aburrido, tedioso y no desafiante. Muchos aspectos empeoran las cosas tales como:
+Si hay algo que más odian los programadores con pasión es programar interfaces gráficas para usuarios (GUI). Es aburrido, tedioso y no desafiante. Muchos aspectos empeoran las cosas tales como:
 
 * La alineación de píxeles de los elementos de UI es dificultoso (para que se vea tal como el diseñador intenta).
 * las UI cambian constantemente dado que problemas de diseño y usabilidad aparecen durante las pruebas.
