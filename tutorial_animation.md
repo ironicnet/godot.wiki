@@ -1,10 +1,10 @@
-# Animation Tutorial
+# Tutorial de Animación 
 
-### Introduction
+### Introducción
 
-This tutorial will explain how everything is animated in Godot. Godot animation system is extremely powerful and flexible. 
+Este tutorial explicará como todo es animado en Godot. El sistema de animación de Godot es extremadamente poderoso y flexible. 
 
-To begin, let's just use the scene from the previous tutorial (splash screen). The goal will be to add a simple animation to it. Here's a copy just in case: [robisplash.zip](media/robisplash.zip)
+Para iniciar, vamos a simplemente usar la escena del anterior tutorial (Pantalla de presentación). La meta será agregar una simple animación a esta. Aquí esta la copia por si acaso: [robisplash.zip](media/robisplash.zip)
 
 
 ### Creating the Animation
