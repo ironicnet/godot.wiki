@@ -32,16 +32,16 @@ Como cualquier clase que hereda de [CanvasItem](class_canvasitem) (Control), un 
 Pero en general, el programador no necesita tratar directamente con los eventos de dibujado y entrada cuando construye la UI, (Esto es más útil cuando crea controles personalizados). en lugar de esto, los controles emiten distintos tipos de senales con información contextualizada para cuando la acción ocurre. Por Ejemplo, un [Button](class_button) emite una señal "pressed" cuando es presionado, un [Slider](class_slider) emitirá un "value_changed" cuando sea arrastrado, etc.
 
 
-### Custom Control Mini Tutorial
+### Mini tutorial de Controles personalizados
 
-Before going into more depth, creating a custom control will be a good way to get the picture on how controls works, as they are not as complex as it might seem.
-Additionally, even though Godot comes with dozens of controls for different purposes, it happens often that it's just easier to attain a specific functionality by creating a new one.
+Antes de entrar a lo más profundo, crear un control personalizado puede ser una buena forma para hacerse una idea de como los controles funcionan. ya que ellos no son tan complejos como parecen.
+Adicionalmente, incuso aunque Godot viene con una docena de controles para diferentes propósitos, pasa a menudo que es simplemente más fácil de alcanzar una funcionalidad específica mediante la creación de uno nuevo.
 
-To begin, create a single-node scene. The node is of type "Control" and has a certain area of the screen in the 2D editor, like this:
+Para comenzar, crea un solo nodo en la escena. El nodo es de tipo "Control" y tiene una cierta área de la pantalla en el editor 2D, como este:
 
 <p align="center"><img src="images/singlecontrol.png"></p>
 
-Add a script to that node, with the following code:
+Agrégale un script al nodo, con el siguiente código:
 
 ```python
 
@@ -65,12 +65,12 @@ func _input_event(ev):
 
 ```
 
-Then run the scene. When the rectangle is clicked/taped, it will go from blue to red. That synnergy between the events and drawing is pretty much how most controls work internally. 
+Entonces corre la escena. Cuando el rectángulo es presionado/tocado, este ira de azul a rojo. La sinergia entre el evento y el dibujado es más o menos como la mayoría de los controles trabajan internamente.
 
 <p align="center"><img src="images/ctrl_normal.png"></p>
 <p align="center"><img src="images/ctrl_tapped.png"></p>
 
-### UI Complexity
+### Complejidad de la UI
 
 As mentioned before, Godot includes dozens of controls ready for using in a user interface. Such controls are divided in two categories. The first is a small set of controls that work well for creating most game user interfaces. The second (and most controls are of this type) are meant for complex user interfaces and uniform skinning trough styles. A description is presented as follows to help understand which one should be used in which case.
 
