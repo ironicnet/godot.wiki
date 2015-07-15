@@ -27,7 +27,7 @@ Los controles reciben entradas de eventos por medio del callback [_input_event](
 
 Los eventos del movimiento del mouse son recibidos por el control que está debajo del puntero del mouse. Cuando un control recibe un evento de un botón presionado, toda la secuencia de eventos de movimiento son recibidos por el control presionado hasta que el botón es soltado, incluso si el puntero se mueve fuera del limite del control.
 
-Como cualquier clase que hereda de [CanvasItem](class_canvasitem) (Control), un callback [_draw](class_canvasitem#draw)() estará recibiendo al principio y cada vez que el control necesite ser redibujado (los programadores necesitan llamar a [update](class_canvasitem#update)() para encolar el CanvasItem para redibujarlo). Si el control no es visible (otra propiedad de CanvasItem), el control no recibe ninguna entrada.
+Como cualquier clase que hereda de [CanvasItem](class_canvasitem) (Control), un callback [_draw](class_canvasitem#draw)() estará recibiendo al inicio y cada vez que el control necesite ser redibujado (los programadores necesitan llamar a [update](class_canvasitem#update)() para encolar el CanvasItem para redibujarlo). Si el control no es visible (otra propiedad de CanvasItem), el control no recibe ninguna entrada.
 
 Pero en general, el programador no necesite tratar directamente con los eventos de dibujado y entrada cuando construye la UI, (Esto es mas útil cuando crea controles personalizados).  en lugar de esto, los controles emiten distintos tipos de senales con información contextualizada para cuando la acción ocurre. Por Ejemplo, un [Button](class_button) emite una señal "pressed" cuando es presionado, un [Slider](class_slider) emitirá un "value_changed" cuando sea arrastrado, etc.
 
