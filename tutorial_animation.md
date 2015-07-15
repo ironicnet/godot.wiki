@@ -7,21 +7,21 @@ Este tutorial explicará como todo es animado en Godot. El sistema de animación
 Para iniciar, vamos a simplemente usar la escena del anterior tutorial (Pantalla de presentación). La meta será agregar una simple animación a esta. Aquí esta la copia por si acaso: [robisplash.zip](media/robisplash.zip)
 
 
-### Creating the Animation
+### Creando la Animación
 
-First of all, add an [AnimationPlayer](class_animationplayer) node to the scene, make it a child of bg (the root node):
+Primero que todo, agrega un nodo [AnimationPlayer](class_animationplayer) a la escena, hazla un hijo de "bg" (el nodo raíz):
 
 <p align="center"><img src="images/animplayer.png"></p>
 
-When a node of this type is selected, the animation editor panel will appear:
+Cuando un nodo de este tipo es seleccionado, el panel editor de animación aparecerá:
 
 <p align="center"><img src="images/animpanel.png"></p>
 
-So, it's time to create a new animation! Press the new animation button and name the animation "intro".
+Entonces, Es momento de crear una nueva animación!. Presiona el botón nueva animación y nombre la animación como "intro".
 
 <p align="center"><img src="images/animnew.png"></p>
 
-After the animation has been created, then it's time to edit it, by pressing the "edit" button:
+Después de que la animación  ha sido creada, entonces es momento de editarla, presionando el botón "edit":
 
 <p align="center"><img src="images/animedit.png"></p>
 
