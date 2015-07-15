@@ -25,7 +25,7 @@ Cunado los controles son puestos en un árbol de escena como un hijo de otro con
 
 Los controles reciben entradas de eventos por medio del callback [_input_event](class_control#_input_event)(). solo un control, el que está en foco, recibirá eventos de Teclado/joypad (ver [set_focus_mode](class_control#set_focus_mode)() y [grab_focus](class_control#grab_focus)()).
 
-Los eventos del movimiento del mouse son recibidos por el control que está debajo del puntero del mouse. Cuando un control recibe un evento de un botón presionado , todas la secuencia de eventos de movimientos son recibidos por el control presionado hasta que el botón es soltado, incluso si el puntero se mueve fuera del limite del control.
+Los eventos del movimiento del mouse son recibidos por el control que está debajo del puntero del mouse. Cuando un control recibe un evento de un botón presionado, toda la secuencia de eventos de movimiento son recibidos por el control presionado hasta que el botón es soltado, incluso si el puntero se mueve fuera del limite del control.
 
 Como cualquier clase que hereda de [CanvasItem](class_canvasitem) (Control), un callback [_draw](class_canvasitem#draw)() estará recibiendo al principio y cada vez que el control necesite ser redibujado (los programadores necesitan llamar a [update](class_canvasitem#update)() para encolar el CanvasItem para redibujarlo). Si el control no es visible (otra propiedad de CanvasItem), el control no recibe ninguna entrada.
 
