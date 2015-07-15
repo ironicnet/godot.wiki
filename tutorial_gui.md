@@ -21,15 +21,16 @@ El nodo básico para los elementos de UI es [Control](class_control) (aveces lla
 Cunado los controles son puestos en un árbol de escena como un hijo de otro control, coordina que (la posición y tamaño) estén siempre relativas al padre. Esto sienta las bases para la edición de interfaces de usuario complejas de forma rápida y visual.
 
 
-### Input and Drawing
+### Entrada y Dibujo
 
-Controls receive input events by means of the [_input_event](class_control#_input_event)() callback. Only one control, the one in focus, will receive keyboard/joypad events (see [set_focus_mode](class_control#set_focus_mode)() and [grab_focus](class_control#grab_focus)().
+Los controles reciben entradas de eventos por medio de el callback [_input_event](class_control#_input_event)(). solo un control, el que esta en foco, recibirá eventos de Teclado/joypad (ver [set_focus_mode](class_control#set_focus_mode)() and [grab_focus](class_control#grab_focus)()).
 
-Mouse Motion events are received by the control directly below the mouse pointer. When a control receives a mouse button pressed event, all subsequent motion events are received by the pressed control until that button is released, even if the pointer moves outside the control boundary.
+Los eventos del movimiento del mouse son recibidos por el control que está debajo del puntero del mouse. Cuando un control recibe un evento de un botón presionado , todas la secuencia de eventos de movimientos son recibidos por el control presionado hasta que el botón es soltado, incluso si el puntero se mueve fuera del limite del control.
 
-Like any class that inherits from [CanvasItem](class_canvasitem) (Control does), a [_draw](class_canvasitem#draw)() callback will be received at the begining and every time the control needs to be redrawn (programmer needs to call [update](class_canvasitem#update)() to enqueue the CanvasItem for redraw). If the control is not visible (yet aother CanvasItem property), the control does not receive any input.
+Como cualquier clase que hereda de [CanvasItem](class_canvasitem) (Control), un callback [_draw](class_canvasitem#draw)() estará recibiendo al principio y cada vez que el control necesite ser redibujado (los programadores necesitan llamar a [update](class_canvasitem#update)() para encolar el CanvasItem para redibujarlo). Si el control no es visible (otra propiedad de CanvasItem), el control no recibe ninguna entrada.
 
-In general though, the programmer does not need to deal with drawing and input events directly when building UIs, (that is more useful when creating custom controls). Instead, controls emit different kinds of signals with contextural information for when action occurs. For example, a [Button](class_button) emits a "pressed" signal when pressed, a [Slider](class_slider) will emit a "value_changed" when dragged, etc.
+Pero en general, el programador no necesite tratar directamente con los eventos de dibujado y entrada cuando construye la UI, (Esto es mas útil cuando crea controles personalizados).  en lugar de esto, los controles emiten distintos tipos de senales con información contextualizada para cuando la acción ocurre. Por Ejemplo, un [Button](class_button) emite una señal "pressed" cuando es presionado, un [Slider](class_slider) emitirá un "value_changed" cuando sea arrastrado, etc.
+
 
 ### Custom Control Mini Tutorial
 
