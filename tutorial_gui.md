@@ -74,26 +74,26 @@ Entonces corre la escena. Cuando el rectángulo es presionado/tocado, este irá 
 
 As mentioned before, Godot includes dozens of controls ready for using in a user interface. Such controls are divided in two categories. The first is a small set of controls that work well for creating most game user interfaces. The second (and most controls are of this type) are meant for complex user interfaces and uniform skinning trough styles. A description is presented as follows to help understand which one should be used in which case.
 
-#### Simplified UI Controls
+#### Controles de UI Simplificados
 
-This set of controls is enough for most games, where complex interactions or ways to present information are not necessary. The can be skinned easily with regular textures.
+Este conjunto de controles es suficiente para muchos juegos, cuando interacciones complejas o formas de presentar la información no son necesarias. Poder ser skineado fácilmente con una textura regular.
 
-*  [Label](class_label) : Node used for showing text.
-*  [TextureFrame](class_textureframe) : Displays a single texture, which can be scaled or kept fixed.
-*  [TextureButton](class_texturebutton) : Displays a simple texture buttons, states such as pressed, hover, disabled, etc can be set.
-*  [TextureProgress](class_textureprogress) : Displays a single textured progress bar.
+*  [Label](class_label) : Nodo usado para mostrar texto.
+*  [TextureFrame](class_textureframe) : Muestra una sola textura, cual puede ser escalada o mantenerla fija.
+*  [TextureButton](class_texturebutton) : Muestra un simple botón con texturas para los estados como pressed, hover, disabled, etc, pueden ser cambiados.
+*  [TextureProgress](class_textureprogress) : Muestra una sola barra de progreso con textura.
+
+Adicionalmente, el reposicionamiento de los controles es mas eficiente ha hacerlo con anclas en este caso (ver el tutorial de [Tamaños y Anclas](tutorial_gui_repositioning) para mas información).  
+
+En cualquier caso, pasará a menudo que incluso para un simple juego, más comportamientos de UI complejas serán requeridas. Un ejemplo de esto es un lista desplazable de elementos (para una tabla de altos puntajes, por ejemplo), cual necesita un [ScrollContainer](class_scrollcontainer) y un [VBoxContainer](class_vboxcontainer). Ese tipo de controles mas avanzados puede ser mesclado con los regulares sin problemas (son todos los controles de todos modos).
+
+#### Controles de UI Compleja
+
+El resto de los controles (y hay docenas de ellos!) estan pensados para otro conjunto de escenarios, los mas comunes: 
 
 
-Additionally, re-positioning of controls is most efficiently done with anchors in this case (see the [Size and Anchors](tutorial_gui_repositioning) tutorial for more info).
+*  Juegos que requieren un UI complejo, como los PC RPGs, MMOs, estrategia, simuladores, etc.
+*  Crear herramientas personalizadas de desarrollo para acelerar la creación de contenido
+*  Crear un Plugin para el editor de Godot, para extender la funcionalidad del motor.
 
-In any case, it will happen often that even for simple games, more complex UI behaviors will be required. An example of this is a scrolling list of elements (for a high score table, for example), which needs a [ScrollContainer](class_scrollcontainer) and a [VBoxContainer](class_vboxcontainer). These kind of more advanced controls can be mixed with the regular ones seamlessly (they are all controls anyway).
-
-#### Complex UI Controls
-
-The rest of the controls (and there are dozens of them!) are meant for another set of scenarios, most commonly:
-
-*  Games that require complex UIs, such as PC RPGs, MMOs, strategy, sims, etc.
-*  Creating custom development tools to speed up content creation.
-*  Creating Godot Editor Plugins, to extend the engine functionality.
-
-Re-positioning controls for these kind of interfaces is more commonly done with containers (see the [Size and Anchors](tutorial_gui_repositioning) tutorial for more info).
+Reposicionar los controles de ese tipo de interfaces es mas comunmente echo con contenedores (ver el tutorial [Tamaños y Anclas](tutorial_gui_repositioning) para mas información)
