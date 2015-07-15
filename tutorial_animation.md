@@ -25,45 +25,45 @@ Después de que la animación  ha sido creada, entonces es momento de editarla, 
 
 <p align="center"><img src="images/animedit.png"></p>
 
-### Editing the Animation
+### Editando la Animación
 
-Now this is when the magic happens! Several things happen when the "edit" button is pressed, the first one is that the animation editor appears above the animation panel. 
+Ahora es cuando la magia aparece!. Muchas cosas pasan cuando el botón "edit" es presionado, lo primero es que el editor de animación aparece arriba del panel de animación.
+
 
 <p align="center"><img src="images/animeditor.png"></p>
 
-But the second, and most important, is that the property editor enters into "animation editing" mode. In this mode, a key icon appears next to every property of the property editor. This means that, in Godot, *any property of any object* can be animated:
+Pero lo segundo, y mas importante, es que el editor de propiedades entra en el modo "editando animación". En este modo, un icono de llave aparece al lado de cada propiedad en el editor de propiedades. Esto permite que, en Godot, *cualquier propiedad de un objeto* pueda ser animado:
 
 <p align="center"><img src="images/propertykeys.png"></p>
 
 
-### Making the Logo Appear
+### haciendo que el Logo aparezca
 
-Next, the logo will appear from the top of the screen. After selecting the animation player, the editor panel will stay visible until manually hidden (or the animation node is erased). Taking advantage of this, select the "logo" node and go to the "pos" property, move it up, to position: 114,-400.
-Once in this position, press the key button next to the property:
+Lo siguiente, el logo aparece desde arriba de la pantalla. luego seleccionando el "animation player", el panel editor se quedará visible hasta que manualmente se esconda (o el nodo de animación sea borrado). Tomando la ventaja de esto, selecciona el nodo "logo" y ve a la propiedad "Pos", Muevelo hacia arriba, a la posicion 114, -400. una vez en esta posición, presiona el botón de la llave junto a la propiedad:
 
 <p align="center"><img src="images/keypress.png"></p>
 
-As the track is new, a dialog will appear asking to create it. Confirm it!
+Como el rastro es nuevo, un dialogo aparecerá preguntando para crearlo. Confírmalo!
 
 <p align="center"><img src="images/addtrack.png?nolink |}
 
-And the keyframe will be added in the animation player editor:
+Y el keyframe será agregado en el editor de "animation player":
 
 <p align="center"><img src="images/keyadded.png"></p>
 
-Second, move the editor cursor to the end, by clicking here:
+Segundo, mueve el cursor del editor al final, cliqueando aquí:
 
 <p align="center"><img src="images/move_cursor.png"></p>
 
-Change the logo position to 114,0 and a keyframe again. With two keyframes, the animation happens.
+Cambia la posicion del logo a 114,0 y un click en keyframe denuevo. con dos keyframes, la animación sucede. 
 
 <p align="center"><img src="images/animation.png"></p>
 
-Pressing Play on the animation panel will make the logo descend. To test it by running the scene, the autoplay button can tag the animation to start automatically when the scene starts:
+Presionando Play en el panel de animación hará que el logo descienda. Para probar esto ejecutando la escena, el botón autoplay puede tirar la animación automáticamente al inicio cuando la escena comience:
 
 <p align="center"><img src="images/autoplay.png"></p>
 
-And finally, when running the scene, the animation should look like this:
+Y finalmente, cuando corra la escena, la animación debería verse como esto:
 
 <p align="center"><img src="images/out.gif"></p>
 
