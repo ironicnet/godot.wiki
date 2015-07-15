@@ -23,7 +23,7 @@ Cunado los controles son puestos en un árbol de escena como un hijo de otro con
 
 ### Entrada y Dibujo
 
-Los controles reciben entradas de eventos por medio de el callback [_input_event](class_control#_input_event)(). solo un control, el que esta en foco, recibirá eventos de Teclado/joypad (ver [set_focus_mode](class_control#set_focus_mode)() and [grab_focus](class_control#grab_focus)()).
+Los controles reciben entradas de eventos por medio del callback [_input_event](class_control#_input_event)(). solo un control, el que está en foco, recibirá eventos de Teclado/joypad (ver [set_focus_mode](class_control#set_focus_mode)() y [grab_focus](class_control#grab_focus)()).
 
 Los eventos del movimiento del mouse son recibidos por el control que está debajo del puntero del mouse. Cuando un control recibe un evento de un botón presionado , todas la secuencia de eventos de movimientos son recibidos por el control presionado hasta que el botón es soltado, incluso si el puntero se mueve fuera del limite del control.
 
