@@ -65,7 +65,7 @@ func _input_event(ev):
 
 ```
 
-Entonces corre la escena. Cuando el rectángulo es presionado/tocado, este ira de azul a rojo. La sinergia entre el evento y el dibujado es más o menos como la mayoría de los controles trabajan internamente.
+Entonces corre la escena. Cuando el rectángulo es presionado/tocado, este irá de azul a rojo. La sinergia entre el evento y el dibujado es más o menos como la mayoría de los controles trabajan internamente.
 
 <p align="center"><img src="images/ctrl_normal.png"></p>
 <p align="center"><img src="images/ctrl_tapped.png"></p>
