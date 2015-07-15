@@ -1,33 +1,31 @@
-# Splash Screen
+# Pantalla de presentación
 
 ### Tutorial
 
-This will be a simple tutorial to cement the basic idea of how the GUI subsystem works. The goal will be to create a really simple, static, splash screen. 
+Este será un simple tutorial para cementar la idea básica de como el subsistema GUI trabaja. La meta será crear un realmente simple, estática, pantalla de presentación.
 
-Following is a file with the assets that will be used:
+Lo siguiente es un archivo con los assets que seran usados:
 
 [robisplash_assets.zip](media/robisplash_assets.zip)
 
 
-### Setting Up
+### Configuración
 
-Create a scene with screen resolution 800x450, and set it up like this:
+Crea una escena con una resolución de pantalla de 800x450, y que se vea como esta:
 
 <p align="center"><img src="images/robisplashscene.png"></p>
 <p align="center"><img src="images/robisplashpreview.png"></p>
 
-The nodes 'background" and "logo" are of [TextureFrame](class_textureframe) type. These have a special property for setting the texture to be displayed, just load the corresponding file.
+El nodo "background" y "logo" son del tipo [TextureFrame](class_textureframe). Estos tienen una propiedad especial para configurar la textura a ser mostrada, solo carga el archivo correspondiente.
 
 <p align="center"><img src="images/texframe.png"></p>
 
-The node "start" is a [TextureButton](class_texturebutton), it takes several images for different states, but only the normal and pressed will be supplied in this example:
+El nodo "start" es un [TextureButton](class_texturebutton), toma muchas imágenes para diferentes estados, pero solo el "normal" y "pressed" serán usados en este ejemplo:
 
 <p align="center"><img src="images/texbutton.png"></p>
 
-Finally, the node "copyright" is a [Label](class_label). Labels can be set a custom font by editing the following property:
+Finalmente, el nodo "copyright" es un [Label](class_label). Los Label se les puede asignar una fuente personalizada editando la siguiente propiedad:
 
 <p align="center"><img src="images/label.png"></p>
 
-As a side note, the font was imported from a TTF, there is a [specific tutorial](import_fonts) for importing fonts.
-
-
+Como nota al margen, la fuente fue importada desde un TTF, hay un [tutorial especifico](import_fonts) para fuentes.
