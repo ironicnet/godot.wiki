@@ -20,7 +20,7 @@ El nodo "background" y "logo" son del tipo [TextureFrame](class_textureframe). E
 
 <p align="center"><img src="images/texframe.png"></p>
 
-El nodo "start" es un [TextureButton](class_texturebutton), toma muchas imágenes para diferentes estados, pero solo el "normal" y "pressed" serán usados en este ejemplo:
+El nodo "start" es un [TextureButton](class_texturebutton), toma varias imágenes para diferentes estados, pero solo el "normal" y "pressed" serán usados en este ejemplo:
 
 <p align="center"><img src="images/texbutton.png"></p>
 
