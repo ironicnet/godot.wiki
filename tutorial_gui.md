@@ -70,9 +70,9 @@ Entonces corre la escena. Cuando el rectángulo es presionado/tocado, este irá 
 <p align="center"><img src="images/ctrl_normal.png"></p>
 <p align="center"><img src="images/ctrl_tapped.png"></p>
 
-### Complejidad de la UI
+### UI Compleja
 
-As mentioned before, Godot includes dozens of controls ready for using in a user interface. Such controls are divided in two categories. The first is a small set of controls that work well for creating most game user interfaces. The second (and most controls are of this type) are meant for complex user interfaces and uniform skinning trough styles. A description is presented as follows to help understand which one should be used in which case.
+Como mencioné antes, Godot incluye docenas de controles listos para usar en una interfaz de usuario. tales controles están divididos en dos categorías. La primera es un pequeño conjunto de controles que trabajan bien para crear interfaces de usuarios de mucho juegos. La segunda (y muchos controles de este tipo) están pensados para interfaces de usuario complejas y estilos mínimos de piel uniforme. Una descripción se presenta de la siguiente manera para ayudar a entender cuál debe ser usado en este caso.
 
 #### Controles de UI Simplificados
 
