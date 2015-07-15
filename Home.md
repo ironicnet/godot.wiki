@@ -29,7 +29,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
  5.  [Scripting (Continuación)](tutorial_scripting_2)
  6.  [Creando un juego 2D](tutorial_2d)
  7.  [Introducción a la GUI](tutorial_gui)
- 8.  [Creating a Splash Screen](tutorial_splash)
+ 8.  [Creando una Pantalla de presentación](tutorial_splash)
  9.  [Animation](tutorial_animation)
  10.  [Resources](tutorial_resources)
  11.  [File System](tutorial_fs)
