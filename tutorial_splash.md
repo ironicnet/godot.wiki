@@ -2,7 +2,7 @@
 
 ### Tutorial
 
-Este será un simple tutorial para cementar la idea básica de como el subsistema GUI trabaja. La meta será crear un realmente simple, estática, pantalla de presentación.
+Este será un simple tutorial para cementar la idea básica de como el subsistema GUI trabaja. La meta será crear una realmente simple, estática, pantalla de presentación.
 
 Lo siguiente es un archivo con los assets que seran usados:
 
