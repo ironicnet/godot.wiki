@@ -1,65 +1,64 @@
-# Resources
+# Recursos
 
-### Nodes AND Resources
+### Nodos y Recursos
 
-So far, [Node](class_node) have been the most important datatype in Godot, as most of the behaviors and features of the engine are implemented through them. There is, though, another datatype that is equally as important. That is [Resource](class_resource)..
+Hasta aquí, [Node](class_node) ha sido el mas importante tipo de dato en Godot, como la mayoría de los comportamientos y características del motor son implementados a través de ellos. hay, sin embargo, otros tipo de dato que es igualmente de importante. Este es [Resource](class_resource).
 
-Where *Nodes* focus on behaviors, such as drawing a sprite, drawing a 3D model, physics, GUI controls, etc, 
-*Resources* are mere *data containers*. This means that they don't do any action nor process any information. Resources just contain data.
+Si bien los *Nodos* se enfocan en comportamientos, como dibujar un Sprite, dibujar un modelo 3D, las físicas, Controles de GUI, etc, los *Recursos* son meros *contenedores de datos*. Esto quiere decir que ellos no hacen ninguna acción ni procesan ninguna información. Los Recursos solo contienen datos.
 
-Examples of resources are [Texture](class_texture), [Script](class_script), [Mesh](class_mesh), [Animation](class_animation), [Sample](class_sample), [AudioStream](class_audiostream), [Font](class_font), [Translation](class_translation), etc.
+Ejemplos de recursos son [Texture](class_texture), [Script](class_script), [Mesh](class_mesh), [Animation](class_animation), [Sample](class_sample), [AudioStream](class_audiostream), [Font](class_font), [Translation](class_translation), etc. 
 
-When Godot saves or loads (from disk) a scene (.scn or .xml), an image (png, jpg), a scrit (.gd) or pretty much anything, that file is considered a resource.
+Cuando Godot graba o carga (desde disco) una escena (.scn or .xml), una imagen (png, jpg), un script (.gd) o casi cualquier cosa, tal archivo es considerado un recurso.
 
-When a resource is loaded from disk, **it is always loaded once**. That means, if there is a copy of that resource already loaded in memory, trying to load the resource again will just return the same copy again and again. This corresponds with the fact that resources are just data containers, so there is no need to have them duplicated.
+Cuando un recurso es cargado desde disco, **es siempre cargado una vez**. Es decir, si hay una copia de ese recurso ya cargado en memoria, intenta cargar el recurso de nuevo y acaba devolviendo la misma copia una y otra vez. Esto corresponde con el acto que los recursos son solo contenedores de datos, entonces no hay necesidad de tenerlos duplicados.
 
-Typically, every object in Godot (Node, Resource, or anything else) can export properties, properties can be of many types (like a string, integer, Vector2, etc) and one of those types can be a resource. This means that both nodes and resources can contain resources as properties. To make it a litle more visual:
+Típicamente, todo objeto en Godot (Node, Recurso, o algo más) puede exportar propiedades, las propiedades pueden ser de mucho tipos (como un string, entero, Vector2, etc) y uno de esos tipos puede ser un recurso. Es decir, que ambos, nodos y recursos pueden contener recursos como propiedades. Para hacer esto un poco más visual:
 
 <p align="center"><img src="images/nodes_resources.png"></p>
 
-### External vs Built-In
+### Externo vs Empotrado
 
-The resource properties can reference resources in two ways, *external* (on disk) or *built-in*. 
-To be more specific, here's a [Texture](class_texture) in a [Sprite](class_sprite) node:
+Propiedades de Recurso, puede hacer referencia a los recursos de dos maneras, *externo* (en disco) o "empotrados". Para ser mas especifico, aquí está un [Texture](class_texture) en un nodo [Sprite](class_sprite):
 
 <p align="center"><img src="images/spriteprop.png"></p>
 
-Pressing the the ">" button the right side of the preview, allows to view and edit the resources properties. One of the properties (path) shows where did it come from. In this case, it came from a png image.
+Presionando el botón ">" al lado derecho de la vista previa, permite ver y editar las propiedades de los recursos. Una de las propiedades (path) muestra desde donde vino. En este caso, vino desde una imagen png.
 
 <p align="center"><img src="images/resourcerobi.png"></p>
 
-When the resource comes from a file, it is considered an *external* resource. If the path property is erased (or never had a path o begin with), it is then considered a built-in resource. 
+Cuando el recurso viene desde un archivo, este es considerado un recurso *externo*. Si la propiedad path es borrada (o si no tenía una ruta inicialmente), este es considerado un recurso "empotrado".
 
-For example, if the path `"res://robi.png"` is erased from the "path" property in the above example, and then the scene is saved, the resource will be saved inside the .scn scene file, no longer referencing the external "robi.png". However, even if saved as built-in, and even though the scene can be instanced multiple times, the resource will still always be loaded once. That means, different Robi robot scenes instanced at the same time will still share the same image.
-
-### Loading Resources from Code
+Por ejemplo si la ruta `"res://robi.png"` es borrado desde la propiedad "path" como en el ejemplo anterior, y luego la escena es grabada, el recurso sera grabado dentro del archivo de escena .scn, no hará más referencia al "robi.png" externo. Sin embargo, incluso si es guardado como empotrado, y la escena es instanciada varias veces, el recurso siempre será cargado una sola vez. Es decir, las diferentes escenas del Robot Robi instancidas a la vez, seguirán compartiendo la misma imagen.
 
 
-Loading resources from code is easy, there are two ways to do it. The first is to use load(), like this:
+### Cargando recursos desde código
 
-```python
-
-func _ready():
-
-        var res = load("res://robi.png") # resource is loaded when line is executed
-        get_node("sprite").set_texture(res)
-```
-
-The second way is more optimal, but only works with a string constant parameter, because it loads the resource at compile-time.
+Cargar recursos desde código es fácil, hay dos formas de hacerlo. La primera es usar load(), como esto:
 
 ```python
 
 func _ready():
 
-        var res = preload("res://robi.png") # resource is loaded at compile time
+        var res = load("res://robi.png") # el recurso es cargado cuando se ejecuta la línea
         get_node("sprite").set_texture(res)
 ```
 
-### Loading Scenes
+La segunda forma es más óptima, pero solo trabaja con un parámetro string fijo, porque este carga el recurso en tiempo de compilación.
 
-Scenes are also resources, but there is a catch. Scenes saved to disk are resources of type [PackedScene](class_packedscene), this means that the scene is packed inside a resource.
+```python
 
-To obtain an instance of the scene, the method  [instance](class_packedscene#instance)() must be used. 
+func _ready():
+
+        var res = preload("res://robi.png") # recurso es cargado al compilar
+        get_node("sprite").set_texture(res)
+```
+
+### Cargando Escenas
+
+Las escenas también son recursos, pero hay una excepción. Las escenas con guardadas en disco son recursos de tipo [PackedScene](class_packedscene), es decir que, la escena es empaquetada dentro de un recurso.
+
+Para obtener una unstancia de la escena, el método [instance](class_packedscene#instance)() debe ser usado.
+
 ```python
 func _on_shoot():
 
@@ -67,17 +66,15 @@ func _on_shoot():
         add_child(bullet)                  
 ```
 
-This method creates the nodes in hierarchy, configures them (sets all the properties) and returns the root node of the scene, which can be added to any other node.
-The approach has several advantages. As the [instance](class_packedscene#instance)() function is pretty fast, adding extra content to the scene can be done efficiently. New enemies, bullets, effects, etc can be added or removed quickly, without having to load them again from disk each time. It is important to remember that, as always, images, meshes, etc are all shared between the scene instances.
+Este método crea un nodo en la jerarquía, lo configura (define todas las propiedades) y retorna el nodo raiz de la escena, que puede ser agregado a cualquier otro nodo.
 
-### Freeing Resources
+La manera tiene muchas ventajas, Como la función [instance](class_packedscene#instance)() es tan rápida, agragar un contenido extra a la escena puede hacerse eficientemente. Nuevo enemigos, balas, efectos, etc., pueden ser agregados o removidos rápidamente, sin tener que cargarlos de nuevo desde el disco cada vez. Es importante recordar que, como siempre las, imágenes, meshes, etc, son todos compartidos entre las instancias de escenas.
 
-Resource extends from [Reference](class_reference). As such, when a resource is no longer in use, it will automatically free itelf. Since, in most cases, Resources are contained in Nodes, scripts or other resources, when a node is removed or freed, all the children resources are freed too.
+### Liberando Recursos
+
+Los recurso se extienden de [Reference](class_reference). Por lo tanto, cuando un recurso no esta más en uso, él automáticamente se liberará a sí mismo, ya que, en mucho casos, los recursos están contenidos en nodos, script u otros recursos, cuando un nodo es removido o liberado, todos los recursos hijos también son liberados.
+
 
 ### Scripting
 
-Like any object in Godot, not just nodes, Resources can be scripted too. However, there isn't generally much of a win, as resources are just data containers.
-
-
-
-
+Como cualquier objeto en Godot, no solo nodos, los recursos pueden también ser definidos por medio de código, Pero generalmente no hay mucha ganancia, ya qué los recursos solo son contenedores de datos.
