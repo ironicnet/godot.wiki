@@ -2,7 +2,7 @@
 
 ### Nodos y Recursos
 
-Hasta aquí, [Node](class_node) ha sido el mas importante tipo de dato en Godot, como la mayoría de los comportamientos y características del motor son implementados a través de ellos. hay, sin embargo, otros tipo de dato que es igualmente de importante. Este es [Resource](class_resource).
+Hasta aquí, [Node](class_node) ha sido el más importante tipo de dato en Godot, como la mayoría de los comportamientos y características del motor son implementados a través de ellos. Sin embargo, hay otro tipo de dato que es igualmente importante. Este es [Resource](class_resource).
 
 Si bien los *Nodos* se enfocan en comportamientos, como dibujar un Sprite, dibujar un modelo 3D, las físicas, Controles de GUI, etc, los *Recursos* son meros *contenedores de datos*. Esto quiere decir que ellos no hacen ninguna acción ni procesan ninguna información. Los Recursos solo contienen datos.
 
@@ -18,7 +18,7 @@ Típicamente, todo objeto en Godot (Node, Recurso, o algo más) puede exportar p
 
 ### Externo vs Empotrado
 
-Propiedades de Recurso, puede hacer referencia a los recursos de dos maneras, *externo* (en disco) o "empotrados". Para ser mas especifico, aquí está un [Texture](class_texture) en un nodo [Sprite](class_sprite):
+Propiedades de Recurso, puede hacer referencia a los recursos de dos maneras, *externo* (en disco) o "empotrados". Para ser más especifico, aquí está un [Texture](class_texture) en un nodo [Sprite](class_sprite):
 
 <p align="center"><img src="images/spriteprop.png"></p>
 
@@ -28,7 +28,7 @@ Presionando el botón ">" al lado derecho de la vista previa, permite ver y edit
 
 Cuando el recurso viene desde un archivo, este es considerado un recurso *externo*. Si la propiedad path es borrada (o si no tenía una ruta inicialmente), este es considerado un recurso "empotrado".
 
-Por ejemplo si la ruta `"res://robi.png"` es borrado desde la propiedad "path" como en el ejemplo anterior, y luego la escena es grabada, el recurso sera grabado dentro del archivo de escena .scn, no hará más referencia al "robi.png" externo. Sin embargo, incluso si es guardado como empotrado, y la escena es instanciada varias veces, el recurso siempre será cargado una sola vez. Es decir, las diferentes escenas del Robot Robi instancidas a la vez, seguirán compartiendo la misma imagen.
+Por ejemplo si la ruta `"res://robi.png"` es borrada desde la propiedad "path" como en el ejemplo anterior, y luego la escena es guardada, el recurso sera grabado dentro del archivo de escena .scn, no hará más referencia al "robi.png" externo. Sin embargo, incluso si es guardado como empotrado, y la escena es instanciada varias veces, el recurso siempre será cargado una sola vez. Es decir, las diferentes escenas del Robot Robi instancidas a la vez, seguirán compartiendo la misma imagen.
 
 
 ### Cargando recursos desde código
@@ -55,9 +55,9 @@ func _ready():
 
 ### Cargando Escenas
 
-Las escenas también son recursos, pero hay una excepción. Las escenas con guardadas en disco son recursos de tipo [PackedScene](class_packedscene), es decir que, la escena es empaquetada dentro de un recurso.
+Las escenas también son recursos, pero hay una excepción. Las escenas guardadas en disco son recursos de tipo [PackedScene](class_packedscene), es decir que, la escena es empaquetada dentro de un recurso.
 
-Para obtener una unstancia de la escena, el método [instance](class_packedscene#instance)() debe ser usado.
+Para obtener una instancia de la escena, el método [instance](class_packedscene#instance)() debe ser usado.
 
 ```python
 func _on_shoot():
@@ -66,9 +66,9 @@ func _on_shoot():
         add_child(bullet)                  
 ```
 
-Este método crea un nodo en la jerarquía, lo configura (define todas las propiedades) y retorna el nodo raiz de la escena, que puede ser agregado a cualquier otro nodo.
+Este método crea un nodo en la jerarquía, lo configura (define todas las propiedades) y retorna el nodo raíz de la escena, que puede ser agregado a cualquier otro nodo.
 
-La manera tiene muchas ventajas, Como la función [instance](class_packedscene#instance)() es tan rápida, agragar un contenido extra a la escena puede hacerse eficientemente. Nuevo enemigos, balas, efectos, etc., pueden ser agregados o removidos rápidamente, sin tener que cargarlos de nuevo desde el disco cada vez. Es importante recordar que, como siempre las, imágenes, meshes, etc, son todos compartidos entre las instancias de escenas.
+Esta manera tiene muchas ventajas, Como la función [instance](class_packedscene#instance)() es tan rápida, agregar un contenido extra a la escena puede hacerse eficientemente. Nuevos enemigos, balas, efectos, etc., pueden ser agregados o removidos rápidamente, sin tener que cargarlos de nuevo desde el disco cada vez. Es importante recordar que, como siempre, las imágenes, meshes, etc, son todos compartidos entre las instancias de escenas.
 
 ### Liberando Recursos
 
@@ -77,4 +77,4 @@ Los recurso se extienden de [Reference](class_reference). Por lo tanto, cuando u
 
 ### Scripting
 
-Como cualquier objeto en Godot, no solo nodos, los recursos pueden también ser definidos por medio de código, Pero generalmente no hay mucha ganancia, ya qué los recursos solo son contenedores de datos.
+Como cualquier objeto en Godot, no solo nodos, los recursos pueden también ser definidos por medio de código, pero generalmente no hay mucha ganancia, ya qué los recursos solo son contenedores de datos.
