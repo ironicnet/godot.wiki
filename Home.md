@@ -32,7 +32,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
  8.  [Creando una pantalla de presentación](tutorial_splash)
  9.  [Animación](tutorial_animation)
  10. [Recursos](tutorial_resources)
- 11.  [File System](tutorial_fs)(Editando)
+ 11.  [File System](tutorial_fs)
  12.  [SceneTree](tutorial_scene_main_loop)
  13.  [Singletons (Autoload)](tutorial_singletons)
 
