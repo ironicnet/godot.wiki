@@ -50,12 +50,12 @@ Escirbir a disco es aun necesario con frecuencia, desde hacer un registro de gua
 
 ### Sistema de archivo anfitrión
 
-Por supuesto, abrir el sistema de archivos anfitrión siempre funciona, como esto es siempre útil cuando Godot es usado para escribir herramientas, pero para los proyectos lanzados esto se descontinuó y puede incluso no ser soportado en algunas plataformas.
+Por supuesto, abrir el sistema de archivos anfitrión siempre funciona, esto es siempre útil cuando Godot es usado para escribir herramientas, pero para los proyectos lanzados esto se descontinuó y puede incluso no ser soportado en algunas plataformas.
 
 ### Inconvenientes
 
-No todo es rosa, Usar recursos y archivos y el sistema de archivos en plano tiene dos principales desventajas, La primera es que mover lo assets por allí (renombrarlos o moverlos desde un directorio a otro dentro del proyecto) una ves ellos son referenciados eso no es fácil. Si esto está hecho, entonces las dependencias necesitarán ser re-satifechas al cargarlas.
+No todo es rosa, Usar recursos y archivos y el sistema de archivos en plano tiene dos principales desventajas, La primera es que mover lo assets por allí (renombrarlos o moverlos desde un directorio a otro dentro del proyecto) una ves referenciados, eso no es fácil. Si esto está hecho, entonces las dependencias necesitarán ser re-satifechas al cargarlas.
 
-Lo segundo es que bajo Windows u OSX, el acceso a los archivos es insensible a mayúsculas. Si un desarrollador trabaja in este sistema operativo y guarda un archivo como "myfile.PNG", entonces la referencia es a "myfile.png", esto podrá funcionar allí, pero no en cualquier otra plataforma, como un Linux, Android, etc. podría también no funcionar en binarios exportados, como usar un paquete comprimido para archivos.
+Lo segundo es que bajo Windows u OSX, el acceso a los archivos es insensible a mayúsculas. Si un desarrollador trabaja en este sistema operativo y guarda un archivo como "myfile.PNG", entonces la referencia es a "myfile.png", esto podrá funcionar allí, pero no en cualquier otra plataforma, como un Linux, Android, etc. podría también no funcionar en binarios exportados, como usar un paquete comprimido para archivos.
 
 Porque de esto, por favor instruye a tu equipo para usar una convención específica de nombrado para los archivos cuando trabajes con Godot!
