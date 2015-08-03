@@ -1,26 +1,26 @@
-# File System
+# Sistema de Archivos
 
-### Introduction
+### Introducción
 
-Filesystem usage is yet another hot topic in engine development. This means, where are assets stored, how are they accessed, how do multiple programmers edit the same repository, etc.
+El uso de un sistema de archivos es aun otro tópico importante en el desarrollo de un motor. Es decir, donde se almacenan los assets, como son accesados, como varios programadores editan el mismo repositorio, etc.
 
-Initial versions of the engine (and previous iterations before it was named Godot) used a database. Assets were stored there and assigned an ID. Other approaches were tested, too, with local databases, files with metadata, etc. To say truth, and after a long time, simplicity proved to be best and Godot stores all assets as files in the flesystem. 
+En versiones iniciales del motor (e iteraciones previas antes de ser llamado Godot) usaba una base de datos.
+Los assets fueron alamacenados allí y asignados por un ID. Otras propuestas fueron probadas también con bases de datos locales, archivos con metadatos, etc. Al decir verdad, y después de un largo tiempo, la simplicidad resultó ser lo mejor y Godot almacena todos los assets como archivos en el sistema de archivos.
 
-### Implementation
 
-Godot stores resources to disk. Anything, from a script, to a scene or a PNG image is a resource to the engine. If a resource contains properties that referece other resources on disk, the path to that resource is included. If it has sub-resources that are built-in, the resource is saved in a single file together with all the bundled sub-resources. For example, a font resource is often saved with the character textures bundled inside.
+### Implementación
 
-Metadata files were also dropped and the whole engine design tries to avoid them. The reason for this is simple, existing asset managers and VCSs are just much better than anything we can implement, so Godot tries the best to play along with SVN, Git, Mercurial, Perforce, etc. 
+Godot almacena los recursos a disco. Cualquier cosa, desde un script, hasta una escena o un archivo de imagen PNG es un recurso para el motor. Si un recurso contiene propiedades que hacen referencia a otros recursos en disco, la ruta a ese recurso es incluida. si tiene sub-recursos que están empotrados, el recurso es guardado en un solo archivo junto con todo los sub-recursos empaquetados. Por ejemplo, una recurso de fuente es a menudo guardado con la textura del caracter que está empaquetado en su interior.
+
+Los archivos de metadatos además fueron quitados y todo el diseño del motor intenta anularlos. La razón para esto es simple, la existencia de administradores de assets y VCSs son mucho mejor que cualquier implementación que podamos hacer, así, Godot intenta lo mejor para interactuar con SVN, Git, Mercurial, Preforce, etc.
 
 ### engine.cfg
 
-The mere existence of this file marks that there is a Godot project in that directory and all sub-directories.
-This file contains the project configuration in plain text, win.ini style, though it will work to mark the existence of a project even if the file is empty. 
+La mera existencia de este archivo marca que hay un Proyecto Godot en ese directorio y todos los sub-directorios. Este archivo contiene la configuracion del proyecto en texto claro, al estilo de win.ini, Sin embargo trabajará para marcar la existencia de un proyecto aún si el archivo esta vacío.
 
-Example of a filesystem:
+Ejemplo de un sistema de archivos:
 
 ```
-
 /engine.cfg
 /enemy/enemy.scn
 /enemy/enemy.gd
@@ -29,33 +29,33 @@ Example of a filesystem:
 
 ```
 
-### Directory Delimiter
+### Separador de directorios
 
-Godot only supports "/" as a directory delimiter. This is done for portability reasons. All operating systems support this, even Windows, so a path such as c:\project\engine.cfg  needs to be typed as c:/project/engine.cfg.
-
-
-### Resource Path
-
-For accessing resources, using the host OS filesystem layout can be cumbersome and non portable. To solve this problem, the specal path `"res://"` was created.
-
-The path `"res://"` will always point at the project root (where engine.cfg is located, so in fact `"res://engine.cfg"` is always valid).
-
-This filesystem is read-write only when running the project locally from the editor. When exported or when running on different devices (such as phones or consoles, or running from DVD), the filesystem will become read-only and writing will no longer be permitted.
-
-### User Path
-
-Writing to disk is still needed often, from doing a savegame to downloading content packs. For this, the engine ensures that there is a special path `"user://"` that is always writable.
-
-### Host Filesystem
-
-Of course, opening the host filesystem always works, as this is always useful when Godot is used to write tools, but for shipped projects this is discouraged and may not even be supported in some platforms.
-
-### Drawbacks
+Godot soporta solo "/" como el separador de directorio. Esto es así por razones de portabilidad. Todos los sistemas operativos lo soportan, excepto Windows, así que rutas como c:\project\engine.cfg necesitan ser escritas como c:/project/engine.cfg.
 
 
-Not everything is rosy. Using resources and files and the plain filesystem has two main drawbacks. The first is that moving assets around (renaming them or moving them from a directory to another inside the project) once they are referenced is not that easy. If this is done, then dependencies will need to be re-satisfied upon load. 
+### Ruta de Recursos
 
-The second is that under Windows or OSX, file access is case insensitive. If a developer works in this operating system and saves a file like "myfile.PNG", then references it as "myfile.png", it will work there, but not on any other platform, such as Linux, Android, etc. It may also not work on exported binaries, which use a compressed package for files. 
+Acceder a los recursos usando la capa del sistema de archivos del sistema operativo anfitrión  puede ser incomodo y no portable, Para resolver este problema, la ruta especial `"res://"` fue creada.
 
-Because of this, please instruct your team to use a specific naming convention for files when working with Godot!
+La ruta `"res://"` siempre apuntará al la raíz del proyecto (donde engine.cfg está ubicado, así que de echo `"res://engine.cfg"` siempre es válido).
 
+El sistema de archivo es de lectura y escritura solo cuando se corre el proyecto localmente desde el editor. Cuando se exportó o cuando corre en un dispositivo diferente (como un teléfono o consola, o corre desde un DVD), el sistema de archivo pasa a ser solo lectura y la escritura no es permitida.
+
+
+### Ruta de Usuario
+
+Escirbir a disco es aun necesario con frecuencia, desde hacer un registro de guardado del juego hasta paquetes de contenido descargable. Para esto, el motor se asegura que hay una ruta especial `"user://"` que es siempre escribible.
+
+
+### Sistema de archivo anfitrión
+
+Por supuesto, abrir el sistema de archivos anfitrión siempre funciona, como esto es siempre útil cuando Godot es usado para escribir herramientas, pero para los proyectos lanzados esto se descontinuó y puede incluso no ser soportado en algunas plataformas.
+
+### Inconvenientes
+
+No todo es rosa, Usar recursos y archivos y el sistema de archivos en plano tiene dos principales desventajas, La primera es que mover lo assets por allí (renombrarlos o moverlos desde un directorio a otro dentro del proyecto) una ves ellos son referenciados eso no es fácil. Si esto está hecho, entonces las dependencias necesitarán ser re-satifechas al cargarlas.
+
+Lo segundo es que bajo Windows u OSX, el acceso a los archivos es insensible a mayúsculas. Si un desarrollador trabaja in este sistema operativo y guarda un archivo como "myfile.PNG", entonces la referencia es a "myfile.png", esto podrá funcionar allí, pero no en cualquier otra plataforma, como un Linux, Android, etc. podría también no funcionar en binarios exportados, como usar un paquete comprimido para archivos.
+
+Porque de esto, por favor instruye a tu equipo para usar una convención específica de nombrado para los archivos cuando trabajes con Godot!
