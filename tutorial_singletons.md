@@ -48,19 +48,19 @@ Antes que nada, crea un script global.gd. La manera más sencilla para crear un 
 
 <p align="center"><img src="images/newscript.png"></p>
 
-Save the script to a file global.gd:
+Guarda el script en el archivo global.gd:
 
 <p align="center"><img src="images/saveasscript.png"></p>
 
 
-The script should be opened in the script editor. Next step will be adding it to autoload, for this, go to: Scene -> Project Settings -> AutoLoad and add a new autoload with name "global" that points to this file:
+El script debe abrirse en el editor de scripts. El próximo paso será agregarlo al autoload. Para ello, ve a: "Scene" -> "Project Settings" -> "AutoLoad" y agrega un nuevo autoload con el nombre "global" apuntando a este archivo:
 
 <p align="center"><img src="images/addglobal.png"></p>
 
-Now, when any scene is run, the script will be always loaded.
-So, going back to it, In the _ready() function, the current scene will be fetched. Both the current scene and global.gd are children of root, but the autoloaded nodes are always first. This means that the last child of root is always the loaded scene.
+Ahora, cuando la escena es ejecutada, el script siempre será cargado.
+De modo que volviendo a éste, en la función _ready(), la escena actual será recuperada. Ambas escenas, la actual y global.gd, son hijas de la raíz, pero los nodos autoloaded siempre están primero. Esto significa que el último hijo de la raíz es siempr la escena cargada.
 
-Also, make sure that global.gd extends from Node, otherwise it won't be loaded.
+Además, asegúrate de que global.gd se extienda desde nodo. De modo contrario no será cargada.
 
 ```python
 
@@ -74,7 +74,7 @@ func _ready():
 
 ```
 
-Next, is the function for changing scene. This function will erase the current scene and replace it by the requested one:
+A continuación, está la función para cambiar de escena. This function will erase the current scene and replace it by the requested one:
 
 ```python
 
