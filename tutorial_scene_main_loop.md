@@ -26,7 +26,7 @@ Es importante saber que esta clase existe porque tiene algunos usos importantes:
 * Contiene la información sobre los grupos, y tiene los medios para llamar a todos los nodos en un grupo, u obtener una lista de ellos.
 * Contiene algunas funcionalidades de estados globales, como la configuración del modo de pausa, o salida del proceso.
 
-Cuando un nodo es parte de la Scene Tree, el singleton [SceneTree](class_scenemainloop) puede ser obtenido simplemente llamando a [Node.get_tree](class_node#get_tree)().
+Cuando un nodo es parte del Árbol de Escena, el singleton [SceneTree](class_scenemainloop) puede ser obtenido simplemente llamando a [Node.get_tree](class_node#get_tree)().
 
 ### Viewport Raíz
 
@@ -37,21 +37,21 @@ El [Viewport](class_viewport) raíz está siempre en la parte superior de la esc
     get_node("/root") # acceso vía ruta absoluta
 ```
 
-Este nodo contiene el viewport principal, todo lo que es un hijo de un [Viewport](class_viewport) es dibujado dentro de él por defecto, por lo que hace sentido que la parte superior de todos los nodos sea siempre un nodo de este tipo, de otra forma, nada podría ser visto!.
+Este nodo contiene el Viewport principal, todo lo que es un hijo de un [Viewport](class_viewport) es dibujado dentro de él por defecto, por lo que hace sentido que la parte superior de todos los nodos sea siempre un nodo de este tipo, de otra forma, nada podría ser visto!.
 
-Mientras otros viewports pueden ser creados en la escena (para un efecto de pantalla separada y tal), este es el único que nunca es creada por el usuario. Es creado automáticamente dentro de la SceneTree.
+Mientras otros viewports pueden ser creados en la escena (para un efecto de pantalla separada y tal), este es el único que nunca es creada por el usuario. Es creado automáticamente dentro del SceneTree.
 
 ### Árbol de Escena
 
-Cuando un nodo es conectado, directamente o indirectamente, al viewport raíz, este se convierte en parte de la _Scene Tree_. es decir, como expliqué en tutoriales anteriores, tendrá las llamadas _enter_tree() y _ready() (como también _exit_tree()) 
+Cuando un nodo es conectado, directamente o indirectamente, al viewport raíz, este se convierte en parte de la _Scene Tree_. es decir, como expliqué en tutoriales anteriores, tendrá las llamadas _enter_tree() y _ready() (como también _exit_tree())
 
 <p align="center"><img src="images/activescene.png"></p>
 
-Cuando los nodos entrar al _Scene Tree_, ellos se activan. Ellos tienen acceso a todo lo que necesiten procesar, tienen el input, la visualización 2D y 3D, notificaciones, tocar sonidos, grupos, etc. Cuando son removidos de la _Scene Tree_, se pierden.
+Cuando los nodos entrar al _Scene Tree_, ellos se activan, tienen acceso a todo lo que necesiten procesar, tienen el input, la visualización 2D y 3D, notificaciones, tocar sonidos, grupos, etc. Cuando son removidos de la _Scene Tree_, se pierden.
 
-### Orden del Arbol
+### Orden del Árbol
 
-Muchas operaciones de nodos en Godot, como dibujar 2D, procesar u obtener notificaciones son hechas en el orden del arbol. es decir, que padres y hermanos con menos orden serán notificados antes que el nodo actual.
+Muchas operaciones de nodos en Godot, como dibujar 2D, procesar u obtener notificaciones son hechas en el orden del árbol. es decir, que padres y hermanos con menos orden serán notificados antes que el nodo actual.
 
 <p align="center"><img src="images/toptobottom.png"></p>
 
