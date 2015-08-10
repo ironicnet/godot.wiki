@@ -1,4 +1,4 @@
-# Singletons (AutoLoad) (Editandooooo!!!)
+# Singletons (AutoLoad)
 
 ### Introducción
 
