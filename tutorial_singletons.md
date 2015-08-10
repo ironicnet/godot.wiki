@@ -74,7 +74,7 @@ func _ready():
 
 ```
 
-A continuación, está la función para cambiar de escena. This function will erase the current scene and replace it by the requested one:
+A continuación, está la función para cambiar de escena. Esta función borrará la escena actual y la reemplazará por la especificada:
 
 ```python
 
@@ -90,7 +90,7 @@ func goto_scene(scene):
 
 ```
 
-Finally, all that is left is to fill the empty functions in scene_a.gd and scene_b.gd:
+Finalmente, todo lo que resta es rellenar las funciones vacías en scene_a.gd y scene_b.gd:
 
 ```python
 #add to scene_a.gd
@@ -100,7 +100,7 @@ func _on_goto_scene_pressed():
 
 ```
 
-and
+y
 
 ```python
 #add to scene_b.gd
@@ -110,9 +110,9 @@ func _on_goto_scene_pressed():
 
 ```
 
-Finally, by running the project it's possible to switch bewtween both scenes y pressing the button!
+Ahora, al ejecutar el proyecto es posible cambiar entre ambas escenas presionando el botón!
 
-(To load scenes with a progress bar, check out the next tutorial, [Background Loading](Background loading))
+(Para cargar escenas con una barra de progreso, visita el próximo tutorial, [Carga en sgundo plano](Carga en sgundo plano))
 
 
 
