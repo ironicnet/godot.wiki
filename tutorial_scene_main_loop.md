@@ -1,4 +1,4 @@
-# SceneTree (Jerarquía de Escena)
+# SceneTree (Árbol de Escena)
 
 ### Introducción
 
@@ -14,7 +14,7 @@ Cuando la inicializacion ha completado, la [OS](class_os) necesita ser suministr
 El programa de usuario, o juego, comienza en el MainLoop, Esta clase tiene muchos metodos, para inicializacion, idle (llamadas para el sincronizado de frames), fixed (llamadas para el sincronizado de la física), e input. De nuevo, esto es realmente bajo nivel y cuando haces juegos en Godot, escribir tu propio MainLoop ni siquiera tiene sentido.
 
 
-### SceneTree (Jerarquía de Escena)
+### SceneTree (Árbol de Escena)
 
 Una de las formas de explicar como trabaja Godot, es que es un motor de alto nivel sobre un middleware de bajo nivel. El sistema de escena es el motor del juego, mientras que la clase [OS](class_os) y servidores son la API de bajo nivel.
 
@@ -42,7 +42,7 @@ Este nodo contiene el viewport principal, todo lo que es un hijo de un [Viewport
 
 Mientras otros viewports pueden ser creados en la escena (para un efecto de pantalla separada y tal), este es el único que nunca es creada por el usuario. Es creado automáticamente dentro de la SceneTree.
 
-### Scene Tree
+### Árbol de Escena
 
 Cuando un nodo es conectado, directamente o indirectamente, al viewport raíz, este se convierte en parte de la _Scene Tree_. es decir, como expliqué en tutoriales anteriores, tendrá las llamadas _enter_tree() y _ready() (como también _exit_tree()) 
 
