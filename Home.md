@@ -33,7 +33,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
  9.  [Animación](tutorial_animation)
  10. [Recursos](tutorial_resources)
  11. [Sistema de archivo](tutorial_fs)
- 12. [SceneTree](tutorial_scene_main_loop)
+ 12. [SceneTree (Árbol de Escena)](tutorial_scene_main_loop)
  13. [Singletons (Autoload)](tutorial_singletons)
 
 #### Engine
