@@ -1,23 +1,23 @@
 # Singletons (AutoLoad) (Editandooooo!!!)
 
-### Introduction
+### Introducción
 
-Scene Singletons are very useful things, as they represent a very common use case, but it's not clear at the begining where their value is.
+!!Scene Singletons!! son una cosa muy útil, ya que representan un caso de uso muy común. Sin embargo no queda inmediatamente claro donde yace su valor..
 
-The scene system is very useful, but by itself it has a few drawbacks:
+El sistema de escenas es muy útil, pero por sí mismo tiene algunos inconvenientes:
 
-*  There is no "common" place to store information (such as core, items obtained, etc) between two scenes.
-*  It is possible to make a scene that loads other scenes as children and frees them, while keeping that information, but then if that is done, it's not possible to run a scene alone by itself and expect it to work
-*  It is also possible to store persistent information to disk in `user://` and have scenes always load it, but saving/loading that while changing scenes is cumbersome.
+*  No existe un lugar "en común" donde almacenar información (como el núcleo, items obtenidos, etc) entre dos escenas.
+*  Es posible hacer una escena que carga otras escenas como hijas y las libera, mientras guarda esa información, pero entonces no es posible correr una escena sola, esperando la misma funcione.
+*  También es posible almacenar información persistente en disco (en `user://`) y hacer que las escenas siempre la carguen, pero guardar y cargar esa información mientras se cambia de escena es incómodo.
 
-So, after using Godot for a while, it becomes clear that it is necessary to have parts of a scene that:
+Entonces, depués de usar Godot por un tiempo, queda claro que es necesario tener partes de la escena que:
 
-*  Are always loaded, no matter which scene is opened from the editor.
-*  Can keep global variables, such as player information, items, money, etc.
-*  Can handle switching of scenes and transitions.
-*  Just have something that acts like a singleton, since GDScript does not support global variables by design.
+*  Siempre son cargadas, sin importar qué escena se abre desde el editor.
+*  Puedan guardar variabled globales, como la información del jugador, items, dinero, etc.
+*  Soporten intercambio de escenas y transiciones.
+*  Simplemente tienen algo que actúa como un singleton, ya que GDScript no soporta variables globales en su diseño.
 
-For this, the option for auto-loading nodes and scripts exists.
+Por ello existe la opción de auto-cargado de nodos y scripts.
 
 ### Autoload
 
