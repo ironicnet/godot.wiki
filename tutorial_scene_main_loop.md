@@ -2,26 +2,25 @@
 
 ### Introducción
 
-Acá es donde las cosas empiezan a ponerse abstractas, pero no entres en pánico, ya que no hay realmente más profundidad que esto. En tutoriales anteriores, todo gira alrededor del concepto de Nodos, las escenas esta hechas de ellos, y ellos se activan una ves ellos entran en la _Scene Tree_.
+Acá es donde las cosas empiezan a ponerse abstractas, pero no entres en pánico, ya que no hay realmente más profundidad que esto. En tutoriales anteriores, todo gira alrededor del concepto de Nodos, las escenas están hechas de ellos, y se activan una ves entran en la _Scene Tree_.
 
 Esto merece ir un poco más profundo. De echo, incluso, el sistema de escena no es un componente base de Godot, ya que es posible saltarlo y hacer un script (o código C++) que se comunique directamente al [Servidor](tutorial_servers). Pero hacer un juego de esa manera podría conllevar un montón de trabajo y está reservado para otros usos.
 
 ### MainLoop (Ciclo Principal)
 
 La manera en que Godot trabaja internamente es la siguiente. Está la clase [OS](class_os), que es la única instancia que se ejecuta al comienzo. después, todos los controladores, servidores, lenguajes de script, el sistema de escena, etc, son cargados.
-Cuando la inicializacion ha completado, la [OS](class_os) necesita ser suministrada a un [MainLoop](class_mainloop) para ejecutarse. Hasta este punto, todo es trabajo interno (tu puedes revisar el archivo main/main.cpp en el código fuente si alguna ves estas interesado en ver como este trabaja internamente).
+Cuando la inicialización ha completado, la [OS](class_os) necesita ser suministrada a un [MainLoop](class_mainloop) para ejecutarse. Hasta este punto todo es trabajo interno (tu puedes revisar el código fuente del archivo main/main.cpp si alguna ves estas interesado en ver como este trabaja internamente).
 
-El programa de usuario, o juego, comienza en el MainLoop, Esta clase tiene muchos metodos, para inicializacion, idle (llamadas para el sincronizado de frames), fixed (llamadas para el sincronizado de la física), e input. De nuevo, esto es realmente bajo nivel y cuando haces juegos en Godot, escribir tu propio MainLoop ni siquiera tiene sentido.
-
+El programa de usuario, o juego, comienza en el MainLoop, Esta clase tiene muchos métodos, para inicialización, idle (llamadas para el sincronizado de frames), fixed (llamadas para el sincronizado de la física), e input. De nuevo, esto es realmente de bajo nivel y cuando haces juegos en Godot, escribir tu propio MainLoop ni siquiera tiene sentido.
 
 ### SceneTree (Árbol de Escena)
 
-Una de las formas de explicar como trabaja Godot, es que es un motor de alto nivel sobre un middleware de bajo nivel. El sistema de escena es el motor del juego, mientras que la clase [OS](class_os) y servidores son la API de bajo nivel.
+Una de las formas de explicar como trabaja Godot, es que es un motor de alto nivel sobre un middleware (capa de software intermedia) de bajo nivel. El sistema de escena es el motor del juego, mientras que la clase [OS](class_os) y servidores son la API de bajo nivel.
 
 En cualquier caso, el sistema de escena ofrece su propio ciclo principal al OS, [SceneTree](class_scenetree).
 Este es automáticamente instanciado y configurado cuando se ejecuta una escena, no necesitas hacer ningún trabajo extra.
 
-Es importante saber que esta clase existe porque tiene algunos importantes usos:
+Es importante saber que esta clase existe porque tiene algunos usos importantes:
 
 * Este contiene el [Viewport](class_viewport) raíz, cuando una escena es abierta por primera vez, es agregada como un hijo de este, para convertirse en parte de la _Scene Tree_ (más sobre esto después)
 * Contiene la información sobre los grupos, y tiene los medios para llamar a todos los nodos en un grupo, u obtener una lista de ellos.
