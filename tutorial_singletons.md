@@ -2,7 +2,7 @@
 
 ### Introducción
 
-!!Scene Singletons!! son una cosa muy útil, ya que representan un caso de uso muy común. Sin embargo no queda inmediatamente claro donde yace su valor..
+Los singletons de escena son una cosa muy útil, ya que representan un caso de uso muy común. Sin embargo no queda inmediatamente claro donde yace su valor..
 
 El sistema de escenas es muy útil, pero por sí mismo tiene algunos inconvenientes:
 
@@ -17,17 +17,17 @@ Entonces, depués de usar Godot por un tiempo, queda claro que es necesario tene
 *  Soporten intercambio de escenas y transiciones.
 *  Simplemente tienen algo que actúa como un singleton, ya que GDScript no soporta variables globales en su diseño.
 
-Por ello existe la opción de auto-cargado de nodos y scripts.
+Por ello existe la opción de auto-cargado (autoload) de nodos y scripts.
 
 ### Autoload
 
-Autoload can be a scene, or a script that inherits from Node (a Node will be created and the script will be set to it). They are added to the project in the Scene -> Project Settings -> AutoLoad tab.
+Autoload puede ser una escena or un script que hereda de un Nodo (un Nodo será creado y se le asignará el script). Se agregan al proyecto mediante el menú "Scene" -> "Project Settings" -> pestaña "AutoLoad".
 
-Each autoload needs a name, this name will be the node name, and the node will be always added to the root viewport before any scene is loaded.
+Cada autoload necesita un nombre. Este nombre será el nombre del nodo, y el nodo siempre será agregado al viewport raíz antes de que cualquier escena sea cargada.
 
 <p align="center"><img src="images/singleton.png"></p>
 
-This means, that a for a singleton named "playervariables", any node can access it by requesting:
+Esto significa, que para un singleton llamado "playervariables", cualquier nodo puede accederlo pidiendo:
 
 ```python
 
@@ -37,14 +37,14 @@ var player_vars = get_node("/root/playervariables")
 
 ### Scene Switcher
 
-This short tutorial will explain how to make a scene switcher by using autoload.
-First download the template from here: [autoload.zip](media/autoload.zip), then open it.
+Este pequeño tutorial explicará cómo hacer un cambiador de escenas (scene switcher) usando autoload.
+Primero descarga el template desde aquí: [autoload.zip](media/autoload.zip), y ábrelo.
 
-Two scenes are present, scene_a.scn and scene_b.scn on an otherwise empty project. Each are identical and contain a button connected to a callback for going to the opposite scene. When the project runs, it starts n scene_a.scn. However, this does nothing and pressing the button does not work.
+Dos escenas están presentes, scene_a.scn y scene_b.scn en este proyecto que no presenta más elementos. Ambas son idénticas y contienen un botón conectado a un callback para ir a la otra escena. Cuando el proyecto es ejecutado, comienza en scene_a.scn. Sin embargo, ésto no hace nada y al presionar el botón, mismo no funciona.
 
 ### global.gd
 
-First of all, create a global.gd script. The easier way to create a resource from scratch is from the resources tab:
+Antes que nada, crea un script global.gd. La manera más sencilla para crear un recurso desde cero es desde la pestaña de recursos:
 
 <p align="center"><img src="images/newscript.png"></p>
 
