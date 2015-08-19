@@ -38,7 +38,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
 
 #### Engine
 
-*  [Viewports](tutorial_viewports) (Editando)
+*  [Viewports (Visores)](tutorial_viewports)
 *  [Múltiples Resoluciones de Pantalla](tutorial_multires)
 *  [Input Events & Actions](tutorial_input_events)
 *  [Mouse & Input Coordinates](tutorial_mouse_coords)
