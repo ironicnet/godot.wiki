@@ -10,11 +10,11 @@ Los usos principales en cuestión son:
 
 * **Scene Root**: El root (la raíz o nodo principal) de una escena activa es siempre un Viewport. Este será el que mostrará las escenas creadas por el usuario. (Deberías saber esto si has leído los tutoriales anteriores!)
 * **Sub-Viewports**: Estos pueden ser creados cuando un Viewport es hijo de un [Control](class_control).
-* **Render Targets**: Los Viewports pueden ser configurados en modo "RenderTarget". Esto significa que el viewport no es directamente visible, pero su contenido puede ser accedido mediante una [Textura](class_texture).
+* **Render Targets**: Los Viewports pueden ser configurados en modo "Render Target". Esto significa que el viewport no es directamente visible, pero su contenido puede ser accedido mediante una [Textura](class_texture).
 
 ###Input()
 
-Viewports también son responsables de distribuir eventos de entrada de forma ajustada y escalada apropiadamente a todos sus nodos hijos. Tanto el viewport principal (root) y los sub-viewports hacen esto de forma automática, pero no así los Render Targets. Por tal motivo, de ser necesario, el usuario debe hacer esto de forma manual mediante la función [Viewport.input](class_viewport#input).
+Viewports también son responsables de distribuir eventos de entrada de forma ajustada y escalada apropiadamente a todos sus nodos hijos. Tanto el viewport principal (root) y los sub-viewports hacen esto de forma automática, pero no así los render targets. Por tal motivo, de ser necesario, el usuario debe hacer esto de forma manual mediante la función [Viewport.input](class_viewport#input).
 
 ###Listener 
 
@@ -27,82 +27,80 @@ Cuando se usa una [Cámara 3D](class_camera) ó [Cámara 2D](class_camera2d), la
 - Viewport
   - Camera
 
-La cámara se mostrará en el viewport padre, but in the following one:
+La cámara se mostrará en el viewport padre, pero en el siguiente:
 
 - Camera
   - Viewport
 
-It will not (or may display in the root viewport if this is a subscene).
+No lo hará (o podría mostrarse en el viewport raíz si es una sub-escena).
 
-Puede haber solo una cámara activa por viewport, por lo que si hay más de una, aseguresé que la realmente deseada tiene activada la propiedad "current", o hagalá la cámara activa llamando a:
+Puede haber solo una cámara activa por viewport, por lo que si hay más de una, asegúrese que la desea, realmente tiene activada la propiedad "current", o haga la cámara activa llamando a:
 
 ```python
 camera.make_current()
 ```
-### Scale & Stretching
+### Escalar y Estirar
 
-Viewports have a "rect" property. X and Y are often not used (only the root viewport really uses them), while WIDTH AND HEIGHT represent the size of the viewport in pixels. For Sub-Viewports, these values are overridden by the ones from the parent control, but for render targets this sets their resolution.
+Los Viewports tienen una propiedad "rect". X e Y no son usados a menudo (solo el viewport raíz realmente los usa), Mientras Width y Height representan el tamaño del viewport en pixeles. Para los Sub-Viewports, esos valores están sobrescritos por el control de los padres, pero para los objetivos de dibujado este configura su resolución.
 
-It is also possible to scale the 2D content and make it believe the viewport resolution is other than the one specified in the rect, by calling:
+Es también posible escalar el contenido 2D y hacerlo creer que la resolución del viewport es otra, que, la especificada en el rect, llamando a: 
 
 ```python
-viewport.set_size_override(w,h) #custom size for 2D
-viewport.set_size_override_stretch(true/false) #enable stretch for custom size
+viewport.set_size_override(w,h) #tamaño personalizado para 2D
+viewport.set_size_override_stretch(true/false) #activa estirar para tamaño personalizado
 ```
 
-The root viewport uses this for the stretch options in the project settings.
+El viewport raíz usa esto para las opciones de estirar en la configuración del proyecto.
 
-### Worlds
+### Mundos
 
-For 3D, a Viewport will contain a [World](class_world). This is basically, the universe that links physics and rendering together. Spatial-base nodes will register using the World of the closest viewport. By default,  newly created viewports do not contain a World but use the same as a parent viewport (root viewport does contain one though, which is the one objects are renderer by default). A world can be set in a viewport using the "world" property, and that will separate all children nodes of that viewport from interacting with the parent viewport world. This is specially useful in scenarios where, for example, you might want to show a separate character in 3D imposed over the game (like in Starcraft).
+Para 3D, un Viewport contendrá un [World](class_world). Este es básicamente, el universo que enlaza la física y el renderizado.  los nodos Spatial-base registrarán usando el el Mundo de los viewport mas cercanos. Por defecto, los viewports recientemente creados no contienen un mundo pero usan el mismo como un viewport padre (el viewport raíz contiene uno aunque, es uno de los objetos que son renderizados por defecto). Un mundo puede ser configurado en un viewport usando la propiedad "world", y eso separará todos los nodos hijos de ese viewport desde interactuar con el viewport mundo padre. Esto es especialmente útil en escenarios donde, por ejemplo, tu podrías querer mostrar un caracter por separado en un juego establecido en 3D (como en Starcraft).
 
-As a helper for situations where you want to create viewports that display single objects and don't want to create a world, viewport has the option to use it's own World. This is very useful when you want to instance 3D characters or objects in the 2D world.
+Como una ayuda para situaciones donde tu quieras crear viewports que muestren un solo objeto y no quieras crear un mundo, el viewport tiene una opción para usar su propio mundo. Esto es muy útil cuando tu quieres instanciar un caracter 3D u objetos, en un mundo 2D.
 
-For 2D, each Viewport always contains it's own [World2D](class_world2d). This suffices in most cases, but in case sharing them may be desired, it is possible to do so by calling the viewport API manually.
+Para 2D, cada viewport siempre contiene su propio mundo [World2D](class_world2d). Esto es suficiente en mucho de los casos, pero en caso de compartirlos podría ser decisivo, es posible hacer así una llamada a la API viewport manualmente.
 
-### Capture
+### Captura
 
-It is possible to query a capture of the viewport contents. For the root viewport this is effectively a screen capture. This is done with the following API:
+Es posible consultar una captura del contenido del viewport, Para el viewport raíz esto es efectivamente una captura de pantalla. Esto es echo con la siguiente API:
 
 ```python
-# queues a screen capture, will not happen immediately
+# encola una captura de pantalla, no sucede inmediatamente
 viewport.queue_screen_capture() 
 ```
 
-After a frame or two (check _process() ), the capture will be ready, get it back by using:
+Después un frame o dos (revisa _process()), la captura estará lista,  recupérala usando:
 ```python
 var capture = viewport.get_screen_capture()
 ```
-If the returned image is empty, capture still didn't happen, wait a little more, as this API is asyncronous.
+Si la imagen retornada está vacía, la captura aun no sucede, espera un poco mas, ya qué esta API es asíncrona.
 
 ### Sub-Viewport
 
-If the viewport is a child of a control, it will become active and display anything it has inside. The layout is something like this:
+Si el viewport es un hijo de un control, se activará y mostrará cualquier cosa que tenga. El diseño es algo como esto:
 
 -  Control
    -  Viewport
 
-The viewport will cover the area of it's parent control completely.
-
+El viewport cubrirá el área de su control padre completamente.
 
 <p align="center"><img src="images/subviewport.png"></p>
 
 
 ### Render Target
 
-To set as a render target, just toggle the "render target" property of the viewport to enabled. Note that whatever is inside will not be visible in the scene editor. To display the contents, the render target texture must be used. This can be requested via code using (for example):
+Para configurar un render target, solo cambia la propiedad "render target" del viewport activado. Nota que lo que sea que este dentro no será visible en el editor de escena. Para mostrar el contenido, debes usar la textura del render target. Esto puede ser pedido por medio de código (por ejemplo): 
 
 ```python
 var rtt = viewport.get_render_target_texture() 
 sprite.set_texture(rtt)
 ```
+Por defecto, el re-renderizado del render target sucede cuando el la textura de este ha sido dibujada en un frame. Si es visible, será renderizada, de otra manera no. Este comportamiento puede ser cambiado a renderizado manual (una vez), o siempre renderizar, si importar si es visible o no.
 
-By default, re-rendering of the render target happens when the render target texture has been drawn in a frame. If visible, it will be rendered, otherwise it will not. This behavior can be changed to manual rendering (once), or always render, no matter if visible or not.
+unas pocas clases son creadas para hacer esto mas fácil en muchos de los casos mas comunes dentro del editor: 
 
-A few classes are created to make this easier in most common cases inside the editor:
-
-* [ViewportSprite](class_viewportsprite) (for 2D).
-* [ViewportQuad](class_viewportquad) (for 3D).
-* [ViewportFrame](class_viewportframe) (for GUI).
+* [ViewportSprite](class_viewportsprite) (para 2D).
+* [ViewportQuad](class_viewportquad) (para 3D).
+* [ViewportFrame](class_viewportframe) (para GUI).
 
 Asegurate de hecharle un vistazo a los demos de viewport! (carpeta viewport en demo.zip disponible para la descarga, ó [aquí](https://github.com/okamstudio/godot/tree/master/demos/viewport).
