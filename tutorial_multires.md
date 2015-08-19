@@ -30,9 +30,7 @@ Las configuraciones de estirar están ubicadas en la configuración del proyecto
 
 #### Aspecto de Estirar
 
-* **Ignorar**: ignora la proporción de aspecto cuando se estira la pantalla. Esto significa que la resolución original se estirará para adaptarse a la nueva, incluso si es más ancho o más estrecho.
-
-* **Keep**: Keep aspect ratio when stretching the screen. This means that the original resolution will be kept when fitting the new one, and black bars will be added to the sides or the top/bottom of the screen.
-* **Keep Width**: Keep aspect ratio when stretching the screen, but if the resulting screen is taller than the specified resolution, it will be stretched vertically (and more vertical resolution will be reported in the viewport, proportionally). This is usually the best option for creating GUIs or HUDs that scale, so some controls can be anchored to the bottom ([See Tutorial](tutorial_gui_repositioning)).
-* **Keep Height**: Keep aspect ratio when stretching the screen, but if the resulting screen is wider than the specified resolution, it will be stretched horizontally (and more horizontal resolution will be reported in the viewport, proportionally). This is usually the best option for 2D games that scroll horizontally (like runners or platformers).
-
+* **Ignore**: ignora la proporción de aspecto cuando se estira la pantalla. Esto significa que la resolución original se estirará para adaptarse a la nueva, incluso si es más ancho o más estrecho.
+* **Keep**: mantiene  la proporción de aspecto cuando se estira la pantalla. es decir, que la resolución original será mantenida cuando se encaje a la nueva, y barras negras serán agregadas al los costados o arriba y abajo de la pantalla.
+* **Keep Width**: Mantiene la  proporción de aspecto cuando se estira la pantalla. pero si la pantalla resultante es más grande que la resolución especificada, será estirada verticalmente (y será reportado más resolución vertical en el viewport, proporcionalmente). Esta es usualmente la mejor opción para crear GUIs o HUDs que escalan, así algunos controles pueden ser anclados a la parte de abajo ([ver Tutorial](tutorial_gui_repositioning)).
+* **Keep Height**: Mantiene la  proporción de aspecto cuando se estira la pantalla. pero si la pantalla resultante es más ancha que la resolución especificada, será estirada horizontalmente (y será reportado más resolución horizontal en el viewport, proporcionalmente). Esta es usualmente la mejor opción para juegos 2D que avanzan horizontalmente (como corredores o plataformas).
