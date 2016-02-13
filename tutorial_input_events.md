@@ -2,43 +2,42 @@
 
 ### Qué es?
 
-Manejar la entrada es usualmente complejo, no importa el sistema operativo o la plataforma. Para facilitar esto un poco, un tipo especial incorporado es provisto, [InputEvent](class_inputevent).
+Manejar la entrada es usualmente complejo, no importa el sistema operativo o la plataforma. Para facilitar esto un poco, un tipo especial incorporado es provisto, [InputEvent](class_inputevent). Este tipo de dato puede ser configurado para contener muchos tipos de eventos de entrada. Los Eventos de Entrada recorren a través del motor y pueden ser recibidos en múltiples lugares, dependiendo del propósito.
 
-Managing input is usually complex, no matter the OS or platform. To ease this a little, a special built-in type is provided, [InputEvent](class_inputevent). This datatype can be configured to contain several types of input events. Input Events travel through the engine and can be received in multiple locations, depending on the purpose. 
+### Como trabajan?
 
-### How does it work?
+Todo evento de entrada es originado desde el usuario/jugador (incluso es posible generar un InputEvent y alimentar luego de vuelta al motor, cual es útil para gestos). El objeto OS para cada plataforma leerá eventos desde el dispositivo, luego alimenta al MainLoop. Dado que [SceneTree](class_scenetree) es la implementación de MainLoop por defecto, los eventos son alimentados a él.
 
-Every input event is originated from the user/player (though it's possible to generate an InputEvent and feed then back to the engine, which is useful for gestures). The OS object for each platform will read events from the device, then feed the to MainLoop. As [SceneTree](class_scenetree) is the default MainLoop implementation, events are fed to it.
-
-But SceneTree does not know what to do with the event, so it will give it to the viewports, starting by the "root" [Viewport](class_viewport) (the first node of the scene tree). Viewport does quite a lot of stuff with the received input, in order:
+Pero el SceneTree no sabe que hacer con el evento, así que se lo pasará a los viewports, comenzando por el "root" [Viewport](class_viewport) (erl primer nodo del arbol de escena). El Viewport hace muchas cosas con la entrada recibida, el el siguiente orden:
 
 <p align="center"><img src="images/input_event_flow.png"></p>
 
-1. First, it will try to feed the input to the GUI, and see if any control can receive it. If so, the [Control](class_control) will be called the virtual function [Control._input_event](class_control#_input_event) and the signal "input_event" will be emitted (This function is re-implementable by script by inheriting from it). If the control wants to "consume" the event, it will call  [Control.accept_event](class_control#accept_event) and the event will not spread any more.
-2. If the GUI does not want the event, the standard _input function will be called in any node with input processing enabled (enable with [Node.set_process_input](class_node#set_process_input)) and  override [Node._input](class_node#_input)). If any function consumes the event, it can call [SceneTree.set_input_as_handled()](class_scenetree#set_input_as_handled), and the event will not spread any more.
-3. If so far no one consumed the event, the unhandled input callback will be called (enable with [Node.set_process_unhandled_input](class_node#set_process_unhandled_input)) and  override [Node._unhandled_input](class_node#_unhandled_input)). If any function consumes the event, it can call [SceneTree.set_input_as_handled()](class_scenetree#set_input_as_handled), and the event will not spread any more.
-4. If no one wanted the event so far, and a [Camera](class_camera) is assigned to the Viewport, a ray to the physics world (in the ray direction from he click) will be casted. If this ray hits an object, it will call the [CollisionObject._input_event](class_collisionobject#_input_event) function in the relevant physics object (bodies receive this callback by default, but areas do not. This can be configured through [Area](class_area) properties).
-5. Finally, if the event was unhandled, it will be passed to the next Viewport in the tree, or it will be ignored.
+1. Primero, intentara alimentar la entrada del GUI, y ve si algun control puede recivirlo. Si es asi, la función virtual [Control._input_event](class_control#_input_event) de [Control](class_control) será llamado y la señal "input_event" será emitida (Esta función es re-implementable por el script que herede de él). Si el control quiere "consumir" el evento, iste llamará a [Control.accept_event](class_control#accept_event) y el evento no se propagará más.
+2. Si el GUI no quiere el evento, la funcion estandar _input será ñña,ada in cualquier nodo con procesamiento de input activado (actívelo con [Node.set_process_input](class_node#set_process_input)) y sobrescrito con [Node._input](class_node#_input)). Si alguna función consume el evento, esta puede llamar a [SceneTree.set_input_as_handled()](class_scenetree#set_input_as_handled), y el evento no se propagará más.
+3. Si hasta ahora, ninguno evento es consumido, el callback de entrada no manejado será llamado (actívelo con [Node.set_process_unhandled_input](class_node#set_process_unhandled_input)) y sobrescrito por [Node._unhandled_input](class_node#_unhandled_input)). Si alguna funcion consume el evento, este puede llamar a [SceneTree.set_input_as_handled()](class_scenetree#set_input_as_handled), y el evento no será propagado más.
+4. Si ningún evento es deseado hasta aquí, y una [Camera](class_camera) es asignada al Viewport, un ray para el la física del mundo (en la dirección del ray desde el clic) será casteado. si este ray golpea un objeto, llamará a la función [CollisionObject._input_event](class_collisionobject#_input_event) en el objeto de la física relevante (cuerpos reviven este callback por defecto, pero areas no. Esto puede ser configurado a traves de las propiedades de [Area](class_area)).
+5. Finalmente, si el evento fue desatendido, será pasado al siguiente Viewport en el arbol, o será ignorado.
 
-### Anatomy of an InputEvent
+### Anatomía del un InputEvent
 
-[InputEvent](class_inputevent) is just a base built-in type, it does not represent anything and only contains some basic information, such as event ID (which is increased for each event), device index, etc.
-InputEvent has a "type" member. By assigning it, it can become different types of input event. Every type of InputEvent has different properties, according to it's role.
+[InputEvent](class_inputevent) es solo un tipo de base incorporado, no representa nada y solo contiene alguna informacion basica, como un ID de evento (que es incrementado por cada evento), el índice del dispositivo, etc.
+InputEvent tienen un miembro "type". Asignándolo, puede convertirse en diferentes tipos de evento de entrada. Cada tipo de InputEvent tiene diferentes propiedades, de acuerdo a su rol.
 
-Example of changing event type.
+Ejemplo de cambiar un tipo de evento.
 
 ```python
-# create event
+# crea el evento
 var ev = InputEvent()
-# set type index
+# asigna el índice de tipo
 ev.type=InputEvent.MOUSE_BUTTON
-# button_index is only available for the above type
+# button_index está solo disponible para el tipo anterior
 ev.button_index=BUTTON_LEFT
 ```
 
-There are several types of InputEvent, described in the table below:
+Hay muchos tipos de InputEvent, descritos en la tabla siguiente:
 
-| Event | Type Index | Description |
+
+| Event | Type Index | Descripción |
 |-------|------------|-------------|
 |[InputEvent](class_inputevent)|NONE|Empty Input Event|
 |[InputEventKey](class_inputeventkey)|KEY|Contains a scancode and unicode value, as well as modifiers|
