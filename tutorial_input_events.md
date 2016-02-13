@@ -47,31 +47,31 @@ Hay muchos tipos de InputEvent, descritos en la tabla siguiente:
 |[InputEventJoystickButton](class_inputeventjoystickbutton)|JOYSTICK_BUTTON|Contiene la información del botón del  Joystick/Joypad.|
 |[InputEventScreenTouch](class_inputeventscreentouch)|SCREEN_TOUCH|Contiene la información de presionar/soltar del multi-touch. (solo disponible en dispositivos móviles)|
 |[InputEventScreenDrag](class_inputeventscreendrag)|SCREEN_DRAG|Contiene la información de arrastre del multi-touch. (solo disponible en dispositivos móviles)|
-|[InputEventAction](class_inputeventaction)|SCREEN_ACTION|Contiene una acción generica. Esos eventos son amenudo generados por el programador como retroalimentación. (mas de esto a continuación)|
+|[InputEventAction](class_inputeventaction)|SCREEN_ACTION|Contiene una acción genérica. Esos eventos son a menudo generados por el programador como retroalimentación. (mas de esto a continuación)|
 
 
 ### Acciones
 
-An InputEvent may or may not represent a pre-defined action. Actions are useful because they abstract the input device when programming the game logic. This allows for:
+Un InputEvent puede o no representar una acción predefinida. Las Acciones son útiles porque ellas abstraen la entrada del dispositivo cuando se programa la lógica, esto permite:
 
-* The same code to work on different devices with different inputs (ie: keyboard on PC, Joypad on console)
-* Input to be reconfigured at run-time.
+* El mismo código trabaja en distintos dispositivos con diferentes entradas (Ej: Teclado en PC, Joypad en Consola)
+* La Entrada puede ser configurada en ejecución.
 
-Actions can be created from the Project Settings menu in the Actions tab. If you read the [2D Game Tutorial](tutorial_2d), there is an explanation on how does the action editor work.
+Las acciones pueden ser creadas desde el menú "Project Settings" en la pestaña Actions. Si tu lees el [2D Game Tutorial](tutorial_2d), hay un ejemplo de como el editor de acción trabaja.
 
-Any event has the methods [InputEvent.is_action()](class_inputevent#is_action), [InputEvent.is_pressed()](class_inputevent#is_pressed) amd [InputEvent.is_echo()](class_inputevent#is_echo).
+Cualquier evento tiene los métodos [InputEvent.is_action()](class_inputevent#is_action), [InputEvent.is_pressed()](class_inputevent#is_pressed) y [InputEvent.is_echo()](class_inputevent#is_echo).
 
-Alternatively, it may be desired to supply the game back with an action from the game code (a good example of this is detecting gestures). SceneTree (derived from MainLoop) has a method for this: [MainLoop.input_event(ev)](class_mainloop#input_event). You would normally use it like this:
+Alternativamente, puede ser deseable suministrar al juego de vuelta con una acción en el código del juego (un buen ejemplo de esto es el detectar gestos). SceneTree (derivado desde el MainLoop) tiene un método para esto: [MainLoop.input_event(ev)](class_mainloop#input_event). Tu podrías normalmente usarlo así:
 
 ```python
 var ev = InputEvent()
 ev.type=InputEvent.ACTION
-#set as move_left, pressed
+#asignado como move_left, presionado
 ev.set_as_action("move_left",true) 
-#feedback
+
+# retroalimentación
 get_tree().input_event(ev)
 ```
 ### InputMap
 
-Customizing and re-mapping input from code is often desired. If your whole workflow depends on actions, the [InputMap](class_inputmap) singleton is ideal for reassigning or creating different actions at run-time. This singleton is not saved (must be modified manually) and it's state is run from the project settings (engine.cfg). So any dynamic system of this type needs to store settings in the way the programmer sees best fit.
-
+Personalizar y re-mapiar entradas desde código es a menudo deseado. Si tu fujo de trabajo completo depende de acciones, el singleton [InputMap](class_inputmap) es ideal para reasignar o crear diferentes acciones en ejecucción. Este singleton no es grabado (debe ser modificado manualmente) y su estado se ejecuta desde la configuración del proyecto (engine.cfg). Por lo que cualquier sistema dinámico de este tipo necesita almacenar los ajustes en la forma en que el programador vea mejor.
