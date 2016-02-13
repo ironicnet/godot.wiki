@@ -1,6 +1,8 @@
 # InputEvent
 
-### What is it?
+### Qué es?
+
+Manejar la entrada es usualmente complejo, no importa el sistema operativo o la plataforma. Para facilitar esto un poco, un tipo especial incorporado es provisto, [InputEvent](class_inputevent).
 
 Managing input is usually complex, no matter the OS or platform. To ease this a little, a special built-in type is provided, [InputEvent](class_inputevent). This datatype can be configured to contain several types of input events. Input Events travel through the engine and can be received in multiple locations, depending on the purpose. 
 
