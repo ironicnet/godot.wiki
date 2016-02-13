@@ -40,7 +40,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
 
 *  [Viewports (Visores)](tutorial_viewports)
 *  [Múltiples Resoluciones de Pantalla](tutorial_multires)
-*  [Input Events & Actions](tutorial_input_events)
+*  [Input Events & Actions](tutorial_input_events)(editando)
 *  [Mouse & Input Coordinates](tutorial_mouse_coords)
 *  [Version Control & Project Organization](tutorial_vercontrol)
 *  [GUI Control Repositioning](tutorial_gui_repositioning)
