@@ -1,20 +1,20 @@
-# Version Control & Project Organization
+# Control de Versión & Organización de Proyecto
 
-## Introduction
+## Introducción
 
-This tutorial is aimed to propose a simple workflow on how to organize projects. Since Godot allows the programmer to use the file-system as he or she pleases, figuring out a way to organize the projects when starting to use the engine can be a little challenging. Because of this, a simple workflow will be described, which can be used or not, but should work as a starting point.
+Este tutorial apunta a proponer un flujo de trabajo simple sobre como organizar tus proyectos. Debido a que Godot permite al programador usar el file-system como el o ella quiera, encontrar una forma de organizar los proyectos cuando se empieza a usar el engine puede ser algo desafiante. Por este motivo, un flujo de trabajo sera descrito, el cual puede ser usado o no, pero debería funcionar como un punto de partida.
 
-Additionally, using version control can be challenging so this proposition will include that too.
+Adicionalmente, usar control de versiones puede ser difícil por ello también lo incluimos.
 
-## Organization
+## Organización
 
-Other game engines often work by having an asset database, were you can browse images, models, sounds, etc. Godot is more scene-based in nature so most of the time the assets are bundled inside the scenes or just exist as files but are referenced from scenes.
+Otros motores de juegos a menudo trabajan teniendo una base de datos de assets, donde tu puedes navegar por imágenes, modelos, sonidos, etc. Godot es mas scene-based (basado en escenas) por naturaleza por lo que la mayoría del tiempo los assets están integrados dentro de las escenas o solo existen como archivos pero referenciados desde escenas. 
 
-## Importing & Game Folder
+## Importación & Carpeta del Juego
 
-It is very often necessary to use asset importing in Godot. As the source assets for importing are also recognized as resources by the engine, this can become a problem if both are inside the project folder, because at the time of export the exporter will recognize them and export both.
+Es a menudo necesaria la importación de assets en Godot. Como el origen de los assets para importar son también reconocidos como recursos por el engine, esto puede volverse un problema si ambos están dentro de la carpeta del proyecto, porque al momento de exportar el exportador va a reconocerlos y a exportarlos también.
 
-To solve this, it is a good practice to have your game folder inside another folder (the actual project folder). This allows to have the game assets separated from the source assets, and also allows to use version control (such as svn or git) for both. Here is an example:
+Para resolver esto, es una buena practica tener tu carpeta de juego dentro de otra carpeta (la carpeta del proyecto). Esto permite tener los assets separados de los assets fuente, y también permite usar control de versión (como svn o git) para ambos. Aquí hay un ejemplo:
 
 ```
 myproject/art/models/house.max
@@ -23,7 +23,7 @@ myproject/sound/door_open.wav
 myproject/sound/door_close.wav
 myproject/translations/sheet.csv
 ```
-Then also, the game itself is, in this case, inside a game/ folder:
+Luego también, el juego propiamente esta, en este caso, dentro de una carpeta game/ :
 ```
 myproject/game/engine.cfg
 myproject/game/scenes/house/house.scn
@@ -34,19 +34,18 @@ myproject/game/translations/sheet.en.xl
 myproject/game/translations/sheet.es.xl
 ```
 
-Following this layout, many things can be done:
+Siguiendo este diseño, muchas cosas pueden ser hechas:
 
-* The whole project is still inside a folder (myproject/).
-* Exporting the project will not export the .wav and .png files which were imported.
-* myproject/ can be put directly inside a VCS (like svn or git) for version control, both game and source assets are kept track of.
-* If a team is working on the project, assets can be re-imported by other project members, because Godot keeps track of source assets using relative paths. 
+* El proyecto entero sigue estando dentro de una carpeta (myproyect/)
+* Exportando el proyecto no exportara los archivos .wav y .png que fueron importados
+* myproyect/ puede ser puesto directamente dentro de un VCS (como svn o git) para control de versión, tanto los assets del juego como fuente serán seguidos.
+* Si un equipo esta trabajando en el proyecto, los assets pueden ser re-importados por otros miembros del proyecto, porque Godot mantiene un seguimiento de los assets fuente usando paths relativos.
 
-## Scene Organization
+## Organización de la escena
 
-Inside the game folder, a question that often arises is how to organize the scenes in the filesystem. Many developers try asset-type based organization and end up having a mess after a while, so the best answer is probably to organize them based on how the game works and not based on asset type. Here are some examples.
+Dentro de la carpeta del juego, una pregunta que generalmente aparece is como organizar las escenas en el filesystem. Muchos desarrolladores intentan con la organización basada en tipo de assets y terminan teniendo un desorden en poco tiempo, por lo que la mejor respuesta probablemente es organizarlos basados en como el juego funciona y no basados en el tipo de asset. Aquí algunos ejemplos:
 
-If you were organizing your project based on asset type, it would look like this:
-
+Si estas organizando tu proyecto basado en tipo de asset, luciría así:
 ```
 game/engine.cfg
 game/scenes/scene1.scn
@@ -58,10 +57,9 @@ game/sounds/sound2.wav
 game/music/music1.ogg
 ```
 
-Which is generally a bad idea. When a project starts growing beyond a certain point, this becomes unmanageable. It's really difficult to tell what belongs to what.
+Lo que en general es una mala idea. Cuando un proyecto comienza a crecer mas allá de cierto punto, esto se vuelve inmanejable. Es realmente difícil saber que pertenece donde.
 
-It's generally a better idea to use game-context based organization, something like this:
-
+Es generalmente una mejor idea usar organización basada en contexto-juego, algo como esto:
 ```
 game/engine.cfg
 game/scenes/house/house.scn
@@ -79,8 +77,8 @@ game/gui/main_screen/main_sceen.scn
 game/gui/options/options.scn
 ```
 
-This model or similar models allows projects to grow to really large sizes and still be completely manageable. Notice that everything is based on parts of the game that can be named or described, like the settings screen or the valley. Since everything in Godot is done with scenes, and everything that can be named or described can be a scene, this workflow is very smooth and easygoing.
+Este modelo o modelos similares permiten a los proyectos crecer hasta tamaños realmente grandes y aun ser completamente manejables. Fijate que todo esta basado en partes del juego que pueden ser nombradas o descritas, como la pantalla de configuración o el valle. Debido a que en Godot todo esta hecho con escenas, y todo lo que puede ser nombrado o descrito puede ser una escena, este flujo de trabajo es muy prolija y de fácil trato.
 
-## Cache Files
+## Archivos de Cache
 
-Godot uses a hidden file called ".fscache" at the root of the project. On it, it caches project files and is used to quickly know when one is modified. Make sure to **not commit this file** to git or svn, as it contains local information and might confuse another editor instance in another computer.
+Godot usa un archivo oculto llamado ".fscache" en la raíz del proyecto. En el, se cachean los archivos del proyecto y son usados para rápidamente saber cuando uno es modificado. Asegurate de **no subir este archivo** a git o svn, ya que contiene información local y puede confundir otra instancia del editor en otra computadora.
