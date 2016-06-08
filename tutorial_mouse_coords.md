@@ -1,4 +1,4 @@
-# Coordenadas de mouse y entrada.
+# Coordenadas de mouse y entrada
 
 ## Acerca
 
