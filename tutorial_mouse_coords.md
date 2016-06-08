@@ -1,27 +1,25 @@
-(Editando)
-# Mouse & Input Coordinates
+# Coordenadas de mouse y entrada.
 
-## About
+## Acerca
 
-The reason for this small tutorial is to clear up many common mistakes about input coordinates, obtaining mouse position and screen resolution, etc.
+El motivo de este pequeño tutorial es aclarar varios errores comunes sobre las coordenadas de entrada.
 
-## Hardware Display Coordinates
+## Coordenadas de Hardware de Visualización
 
-Using hardware coordinates makes sense in the case of writing complex UIs meant to run on PC, such as editors, MMOs, tools, etc. Yet, make not as much sense outside of that scope. 
+Usar coordenadas de hardware tiene sentido en caso de escribir UIs pensadas para correr en PC, como editores, MMOs, herramientas, etc. No tiene mucho sentido fuera de dichos usos.
 
-The only way to reliably obtain this information is by using functions such as:
+La única forma de confiable de obtener dicha información es usando funciones como:
 
 ```python
 OS.get_video_mode_size()
 Input.get_mouse_pos()
 ```
 
-However, this is discouraged for pretty much any situation. Please do not use these functions unless you really know what you are doing.
+De todas formas, esto es desalentado prácticamente en cualquier situación. Por favor no use estas funciones a no ser que realmente sepa lo que hace.
 
-## Viewport Display Coordinates
+## Coordenadas de Visualización de Viewport
 
-Godot uses viewports to display content, and viewports can be scaled by several options (see [Multiple Screen Resolutions](tutorial_multires) tutorial). Use, then, the functions in nodes to obtain the mouse coordinates and viewport size, for example:
-
+Godot utiliza viewports para visualizar contenido, los cuales pueden tenes cambios de escala mediante varias opciones (ve [Multiple Screen Resolutions](tutorial_multires) tutorial). Usa, entonces, las funciones en los nodos para obtener las coordenadas de mouse y tamaño del viewport, por ejemplo:
 
 ```python
 
@@ -39,5 +37,3 @@ func _input(ev):
 
 func _ready():
    set_process_input(true)
-
-
