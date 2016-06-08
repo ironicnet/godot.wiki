@@ -1,3 +1,4 @@
+(Editando)
 # Mouse & Input Coordinates
 
 ## About
