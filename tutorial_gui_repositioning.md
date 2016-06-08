@@ -1,41 +1,39 @@
-### Size and Anchors
+### Tamaño y Anclas
 
-If a game was to be always run in the same device and at the same resolution, positioning controls would be a simple matter of setting the position and size of each one of them. Unfortunately, it is rarely the case. 
+Si un juego siempre corre en el mismo dispositivo y en la misma resolución, posicionar controles seria un simple tema de ajustar la posición y el tamaño de cada uno. Desafortunadamente, rara vez es el caso.
 
-Only TVs nowadays have a standard resolution and aspect ratio. Everything else, from computer monitors to tablets, portable consoles and mobile phones have different resolutions and aspect ratios.
+Hoy por hoy solo las televisiones tienen una resolución y relación de aspecto fijas. Todo lo demás, desde monitores de computadores a tabletas, consolas portables y teléfonos mobiles tienen diferente resolución y relación de aspecto.
 
-There are several ways to handle this, but for now let's just imagine that the screen resolution has changed and the controls need to be re-positioned. Some will need to follow the bottom of the screen, others the top of the screen, or maybe the right or left margins.
+Hay varios caminos para manejar esto, pero por ahora vamos simplemente a imaginar que la resolución de pantalla ha cambiado y los controles necesitan ser reposicionados. Algunos van a necesitar seguir la parte inferior de la pantalla, otros la superior, o tal vez los margenes derecho o izquierdo.
 
 <p align="center"><img src="images/anchors.png"></p>
 
-This is done by editing the *margin* properties of controls. Each control has four margins: left, right, bottom and top. By default all of them represent a distance in pixels relative to the top-left corner of the parent control or (in case there is no parent control) the viewport.
+Esto se hace editando la propiedad *margin* de los controles. Cada control tiene cuatro margenes, izquierdo, derecho, inferior y superior. Por omisión todos representan una distancia en pixels relativa a la esquina superior derecha de el control padre o (en caso que no haya control padre) el viewport.
 
 <p align="center"><img src="images/margin.png"></p>
 
-When horizontal (left,right) and/or vertical (top,bottom) anchors are changed to END, the margin values become relative to the bottom-right corner of the parent control or viewport.
+Cuando los anclajes horizontales (izquierda, derecha) y/o verticales (superior, inferior) son cambiados a END, los valores de margen se vuelven relativos a la esquina inferior derecha de el control padre o el viewport.
 
 <p align="center"><img src="images/marginend.png"></p>
 
-Here the control is set to expand it's bottom-right corner with that of the parent, so when re-sizing the parent, the control will always cover it, leaving a 20 pixel margin:
+Aqui el control esta configurado para expandir su esquina inferior-derecha con la del padre, por lo que al cambiar el tamaño del padre, el control siempre lo cubrirá, dejando un margen de 20 pixels:
 
 <p align="center"><img src="images/marginaround.png"></p>
 
-Finally, there is also a ratio option, where 0 means left, 1 means right and anything in between is interpolated.
+Finalmente, existe también una opción de ratio, donde 0 significa izquierda, 1 derecha y cualquier valor entre dichos valores es interpolado.
 
-### Containers
+### Contenedores
 
+Esto significa un problema difícil
 
-This poses a difficult problem
+Hay dos formas de hacerlo
 
-There are two ways of dealing
+Cajas de estilo
 
+Ejemplo de menú de titulo
 
-style boxes
+Contenedores
 
-title menu example
+Temas
 
-containers
-
-theme
-
-focus
+Foco
