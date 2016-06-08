@@ -42,7 +42,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
 *  [Múltiples Resoluciones de Pantalla](tutorial_multires)
 *  [Entrada de Eventos y Acciones](tutorial_input_events)
 *  [Coordenadas de mouse y entrada](tutorial_mouse_coords)
-*  [Version Control & Project Organization](tutorial_vercontrol)
+*  [Control de Versión & Organización de Proyecto](tutorial_vercontrol)
 *  [GUI Control Repositioning](tutorial_gui_repositioning)
 *  [Background Loading](Background loading)
 *  [Encrypting Save Games](tutorial_encrypting_savegames)
