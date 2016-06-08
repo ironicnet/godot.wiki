@@ -19,7 +19,7 @@ De todas formas, esto es desalentado prácticamente en cualquier situación. Por
 
 ## Coordenadas de Visualización de Viewport
 
-Godot utiliza viewports para visualizar contenido, los cuales pueden tenes cambios de escala mediante varias opciones (ve el tutorial [Multiple Screen Resolutions](tutorial_multires)). Usa, entonces, las funciones en los nodos para obtener las coordenadas de mouse y tamaño del viewport, por ejemplo:
+Godot utiliza viewports para visualizar contenido, los cuales pueden tener cambios de escala mediante varias opciones (ve el tutorial [Multiple Screen Resolutions](tutorial_multires)). Usa, entonces, las funciones en los nodos para obtener las coordenadas de mouse y tamaño del viewport, por ejemplo:
 
 ```python
 
