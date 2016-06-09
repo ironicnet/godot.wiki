@@ -1,4 +1,4 @@
-# Instanciamiento (continuación) (Editando)
+# Instanciamiento (continuación)
 
 ###Recapitulación
 
