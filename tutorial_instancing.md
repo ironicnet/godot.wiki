@@ -33,15 +33,15 @@ Este proyecto contiene dos escenas "ball.scn" y "container.scn". La escena de la
 <p align="center"><img src="images/ballscene.png"></p>
 <p align="center"><img src="images/contscene.png"/></p>
 
-Abre la escena contenedora, y luego selecciona el nodo raíz:
+Abre la escena "container", y luego selecciona el nodo raíz:
 
 <p align="center"><img src="images/controot.png"/></p>
 
-A continuación, presiona el botón con el símbolo "+". Este es el botón de instanciación!
+A continuación, presiona el botón con el símbolo "+". ¡Este es el botón de instanciación!
 
 <p align="center"><img src="images/continst.png"/></p>
 
-Selecciona la escena de la pelota (ball.scn). La pelota debería aparecer en el origen de coordenadas (0,0). Muévela alrededor del centro de la escena, así:
+Selecciona la escena de la pelota (ball.scn). La pelota debería aparecer en el origen de coordenadas (0,0). Muévela hacia el centro de la escena, así:
 
 <p align="center"><img src="images/continstanced.png"/></p>
 
