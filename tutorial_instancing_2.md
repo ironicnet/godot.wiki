@@ -19,9 +19,9 @@ Por ejemplo, Así es como un simple juego de disparos puede ser imaginado:
 
 <p align="center"><img src="images/shooter_instancing.png"/></p>
 
-Es bastante fácil llegar con un diagrama como este para casi cualquier tipo de juego. Solo describe los elementos que vengan a la mente, y luego las flechas que representan pertenencia.
+Es bastante fácil llegar a un diagrama como este para casi cualquier tipo de juego. Solo describe los elementos que vengan a la mente y luego las flechas que representan la pertenencia.
 
-Luego que este diagrama existe, hacer un juego se trata de crear una escena para cada una de esos nodos, y usar instancias  (ya sea por código -más de eso después- o desde el editor) para representar la pertenencia.
+Luego de que este diagrama existe, hacer un juego estará basado en crear una escena para cada uno de esos nodos, y usar instancias (ya sea por código -más de eso después- o desde el editor) para representar la pertenencia.
 
 Mucho del tiempo programando juegos (o software en general) es usado en diseñar una arquitectura y montando componentes del juego a la arquitectura. Diseñar basado en escenas remplaza eso y hace el desarrollo mucho mas rápido y mas sencillo, permitiendo concentrarse en el juego en si. un diseño basado en Escenas/instancia es extremadamente eficiente en el ahorro de una gran parte del trabajo, ya que la mayoría de los componentes diseñados hacen referencia directamente a la escena. De esta forma, nada o poco código estructurado es necesario.
 
