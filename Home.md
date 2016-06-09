@@ -24,9 +24,9 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
 
  1.  [Escenas y Nodos](tutorial_scene)
  2.  [Instanciamiento](tutorial_instancing)
- 3.  [Instanciamiento (Continuación)](tutorial_instancing_2)
+ 3.  [Instanciamiento (continuación)](tutorial_instancing_2)
  4.  [Scripting](tutorial_scripting)
- 5.  [Scripting (Continuación)](tutorial_scripting_2)
+ 5.  [Scripting (continuación)](tutorial_scripting_2)
  6.  [Creando un juego 2D](tutorial_2d)
  7.  [Introducción a la GUI](tutorial_gui)
  8.  [Creando una pantalla de presentación](tutorial_splash)
