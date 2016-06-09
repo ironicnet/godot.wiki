@@ -4,9 +4,9 @@
 
 Muchas acciones en Godot son accionadas por callbacks o funciones virtuales, así que no hay necesidad de comprobar por código escrito que se ejecuta a constantemente. Adicionalmente, se puede hacer mucho con los Animation Players (Reproductores de animación).
 
-Sin embargo, todavía es un caso muy común tener un proceso de script en cada frame. hay dos tipos de procesamiento, procesamiento idel (inactivo) y procesamiento fixed (fijo)
+Sin embargo, todavía es un caso muy común tener un proceso de script en cada frame. Hay dos tipos de procesamiento, procesamiento idle (inactivo) y procesamiento fixed (fijo)
 
-El procesamiento Idle  es activado con la funcion [Node.set_process](class_node#set_process)(). yá activado, el callback [Node._process](class_node#set_process)() podra ser llamada en cada frame. Ejemplo:
+El procesamiento Idle  es activado con la función [Node.set_process](class_node#set_process)(). Ya activado, el callback [Node._process](class_node#set_process)() podra ser llamado en cada frame. Ejemplo:
 
 ```python
 
