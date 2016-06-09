@@ -27,16 +27,16 @@ Los programadores generalmente toman algunos días en aprenderlo, y en dos seman
 
 Aunque como con muchos lenguajes de tipado dinámico, el aumento de la productividad (el código es fácil de aprender, rápido de escribir, sin complicaciones, etc.) está balanceado con una penalización en el rendimiento, pero el código más crítico ya está escrito en C++ en el motor (operaciones con vectores, física, matemática, indexación, etc.), lo que hace que el rendimiento resultante sea más que suficiente para la mayoría de los tipos de videojuegos.
 
-En este caso, si más rendimiento es requerido, las secciones críticas pueden ser escritas en C++ y expuestas transparentemente al script. Esto permite remplazar una clase GDScript con una en C++ sin alterar el resto del juego.
+En este caso, si más rendimiento es requerido, las secciones críticas pueden ser escritas en C++ y expuestas transparentemente al script. Esto permite remplazar una clase GDScript con una en C++ sin alterar el resto del videojuego.
 
 ### Codificando una Escena
 
-Antes de continuar, por favor asegúrate de leer la referencia a [GDScript](gdscript). Es un lenguaje simple y la referencia es corta, no debería tomarte más de algunos minutos en mirarlo.
+Antes de continuar, por favor asegúrate de leer la referencia a [GDScript](gdscript). Es un lenguaje simple y la referencia es corta, no debería tomarte más de algunos minutos en echarle un vistazo.
 
 
 #### Configurar la Escena
 
-Este tutorial empresará por programar una simple escena GUI. Usa el Dialogo de agregar nodo para crear la siguiente jerarquia, con los siguientes nodos:
+En este tutorial se programará una simple escena GUI. Usa el Diálogo de agregar nodos para crear la siguiente jerarquía, con los siguientes nodos:
 
 *  Panel
     * Label
@@ -46,21 +46,21 @@ Esto debería verse como en este árbol de escena:
 
 <p align="center"><img src="images/scriptscene.png"></p>
 
-E intente hacer que se vea como esto, en el editor 2D, así tiene sentido:
+E intente hacer que se vea como esto, en el editor 2D, así tendrá sentido:
 
 <p align="center"><img src="images/scriptsceneimg.png"></p>
 
-Finalmente, guarde la escena, un adecuado nombre deberia ser "sayhello.scn"
+Finalmente, guarde la escena, un adecuado nombre podría ser "sayhello.scn"
 
 #### Agregando un Script
 
-Seleccione el nodo Panel, entonces presione el icono "Add Script" como muestra:
+Seleccione el nodo Panel, entonces presione el icono "Add Script" como se muestra:
 
 <p align="center"><img src="images/addscript.png"></p>
 
-El dialogo de creación de script aparecerá. Este dialogo permite selecciona el lenguaje, el nombre de la clase, etc. GDScript no usa nombres de clases en los archivos de script, así que ese campo no es editable.
+El diálogo de creación de script aparecerá. Este diálogo permite seleccionar el lenguaje, el nombre de la clase, etc. GDScript no usa nombres de clases en los archivos de script, así que ese campo no es editable.
 El script debería heredar de "Panel" (ya que está destinado a extender el nodo, que es de tipo Panel, este es declarado automáticamente).
-Escoja el nombre del archivo para el script (si tu guardaste la escena anteriormente, se le generará una automáticamente como sayhello.gd) y pulse "Create":
+Escoje el nombre del archivo para el script (si tú guardaste la escena anteriormente, se le generará uno automáticamente como sayhello.gd) y pulse "Create":
 
 
 <p align="center"><img src="images/scriptcreate.png"></p>
