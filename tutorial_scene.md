@@ -4,11 +4,11 @@
 
 <p align="center"><img src="images/chef.png"></p>
 
-Imagina por un segundo que tú no eres más un desarrollador de videojuegos, sino ¡un chef! Así que cambia tu estilo hipster y cámbiala por un toque y una chaqueta doblemente abotonada. Ahora, en vez de hacer videojuegos, tú creas unas nuevas y deliciosas recetas para tus invitados.
+Imagina por un segundo que tú no eres más un desarrollador de juegos, sino ¡un chef! Así que cambia tu estilo hipster y cámbiala por un toque y una chaqueta doblemente abotonada. Ahora, en vez de hacer juegos, tú creas unas nuevas y deliciosas recetas para tus invitados.
 
 Entonces, ¿cómo hace un chef para crear una receta?. Las recetas están divididas en 2 partes, la primera son los ingredientes y la segunda las instrucciones para prepararla. De esta forma, cualquiera puede seguir la receta y saborear tu magnifica creación.
 
-Hacer videojuegos en Godot se siente más o menos de la misma manera. Usar el motor se siente como empezar en una cocina. En esta cocina, los *nodos* son como un refrigerador lleno de ingredientes frescos para cocinarlos.
+Hacer juegos en Godot se siente más o menos de la misma manera. Usar el motor se siente como empezar en una cocina. En esta cocina, los *nodos* son como un refrigerador lleno de ingredientes frescos para cocinarlos.
 
 Hay muchos tipos de nodos, algunos muestran imágenes, otros reproducen sonido, otros muestran modelos 3D, etc.
 Hay docenas de ellos.
@@ -26,19 +26,19 @@ Pero vamos a lo básico. Un nodo es un elemento básico para crear juegos, y tie
 <p align="center"><img src="images/tree.png"></p>
 Lo último es muy importante. Los nodos pueden tener otros nodos como hijos. Cuando se ordena en esta forma, los nodos se convierten en un *árbol*.
 
-In Godot, la habilidad para ordenar nodos en esta forma permite una poderosa herramienta para organizar los proyectos. Dado que los diferentes nodos tienen diferentes funciones, combinarlos permite crear funciones más complejas.
+En Godot, la habilidad para ordenar nodos en esta forma permite una poderosa herramienta para organizar los proyectos. Dado que los diferentes nodos tienen diferentes funciones, combinarlos permite crear funciones más complejas.
 
-Esto probablemente no es claro aun y no tiene mucho sentido, pero todo hará clic unas cuantas secciones más adelante. El echo más importante para recordar por ahora es que los nodos existen y pueden ser ordenados de esta forma.
+Esto probablemente no es claro aún y no tiene mucho sentido, pero todo hará clic unas cuantas secciones más adelante. El hecho más importante para recordar por ahora es que los nodos existen y pueden ser ordenados de esta forma.
 
 ### Escenas
 
 <p align="center"><img src="images/scene.png"></p>
 
-Ahora que la existencia de nodos ha sido definida, el próximo paso lógico es explicar que es una Escena.
+Ahora que la existencia de nodos ha sido definida, el próximo paso lógico es explicar qué es una Escena.
 Una escena está compuesta de un grupo de nodos organizados jerárquicamente (en estilo de árbol). Esta tiene las siguientes propiedades:
-*  Una escena siempre tiene un solo nodo raíz
+*  Una escena siempre tiene un solo nodo raíz.
 *  Las Escenas pueden ser guardadas en disco y cargadas de vuelta.
-*  Las Escenas pueden ser *instanciadas* (más sobre eso después).
+*  Las Escenas pueden ser *instanciadas* (más sobre esto después).
 *  Ejecutar un juego significa ejecutar una escena. 
 *  Puede haber varias escenas en un proyecto, pero para iniciar, una de ellas debe ser seleccionada para ser cargada primero.
 
@@ -46,7 +46,7 @@ Básicamente, El editor de Godot es un *editor de escena*. Tiene un montón de h
 
 ### Creando un Nuevo Proyecto
 
-La teoría es aburrida, entonces cambiemos de tema y vamos a lo práctico. Siguiendo una larga tradición en tutoriales, El primer proyecto será un Hola mundo. Para esto el editor será usado.
+La teoría es aburrida, entonces cambiemos de tema y vamos a lo práctico. Siguiendo una larga tradición en tutoriales, el primer proyecto será un Hola Mundo. Para esto el editor será usado.
 
 Cuando Godot es ejecutado sin un proyecto, El Administrador de Proyectos aparece. Esto ayuda a los desarrolladores a gestionar sus proyectos.
 
@@ -62,7 +62,7 @@ Luego que el "Nuevo Proyecto" es creado, el siguiente paso es abrirlo. Este abri
 
 <p align="center"><img src="images/editor.png"></p>
 
-Como mencioné antes, hacer juegos en Godot es como empezar en una cocina, vamos a abrir el refrigerador y agragar algunos nodos frescos al proyecto. Comenzaremos con un Hola Mundo!. Para hacer esto, El boton "New Node" debe ser presionado:
+Como mencioné antes, hacer juegos en Godot es como empezar en una cocina, vamos a abrir el refrigerador y agregar algunos nodos frescos al proyecto. Comenzaremos con un "Hola Mundo!". Para hacer esto, El boton "New Node" debe ser presionado:
 
 <p align="center"><img src="images/newnode.png"></p>
 
