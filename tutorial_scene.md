@@ -98,23 +98,23 @@ Las Escenas necesitan ser guardadas para ser ejecutadas, entonces guarda la esce
 
 <p align="center"><img src="images/savescene.png"></p>
  
-Y aquí es cuando algo divertido pasa. El dialogo de archivo es un dialogo de archivo especial, y solo permite guardar dentro del proyecto. La raíz del proyecto es "res://" que significa "ruta de recursos". Esto quiere decir que los archivos pueden ser solo guardados dentro del proyecto. Para el futuro, cuando hagas operaciones con archivos en Godot, recuerda que "res://" es la ruta de recursos, y no importa la plataforma o la ubicación de instalación, esta es la forma de ubicar donde están los archivos de recursos dentro del juego 
+Y aquí es cuando algo divertido pasa. El diálogo de archivo es un diálogo de archivo especial, y solo permite guardar dentro del proyecto. La raíz del proyecto es "res://" que significa "ruta de recursos". Esto quiere decir que los archivos solo pueden ser guardados dentro del proyecto. Para el futuro, cuando hagas operaciones con archivos en Godot, recuerda que "res://" es la ruta de recursos, y no importa la plataforma o la ubicación de instalación, esta es la forma de ubicar en dónde están los archivos de recursos dentro del juego.
 
 Después guarda la escena y presiona ejecutar escena de nuevo, El demo "Hello, World!" debería finalmente ejecutarse:
 
 <p align="center"><img src="images/helloworld.png"></p>
 
-Listo!!
+¡Listo!
 
 ### Configurando el Proyecto
 
-Bien, es tiempo de de hacer alguna configuración del proyecto, Justo ahora, la única forma de ejecutar algo es ejecutar la escena actual. Los Proyectos, sin embargo, tienen muchas escenas entonces una de ellas debe ser elegida como la escena principal. Esta escena es la única que será cargada al momento de que el proyecto se ejecute.
+Bien, es tiempo de hacer alguna configuración del proyecto. Justo ahora, la única forma de ejecutar algo es ejecutar la escena actual. Los Proyectos, sin embargo, tienen muchas escenas, entonces una de ellas debe ser elegida como la escena principal. Esta escena es la única que será cargada al momento de que el proyecto se ejecute.
 
-Esas configuraciones son todas almacenadas en el archivo engine.cfg, cual es un archivo de texto plano en formato ini de Windows, para fácilmente editarlo. Hay docenas de configuraciones que pueden ser cambiadas en ese archivo para alterar como un proyecto se ejecuta, así que para hacer las cosas más simples, existe un dialogo de configuración del proyecto, que es una especie de interfaz para editar engine.cfg.
+Esas configuraciones son todas almacenadas en el archivo engine.cfg, el cual es un archivo de texto plano en formato ini de Windows, para ser fácilmente editado. Hay docenas de configuraciones que pueden ser cambiadas en ese archivo para modificar cómo un proyecto se ejecuta, así que para hacer las cosas más simples existe un diálogo de configuración del proyecto, que es una especie de interfaz para editar engine.cfg.
 
-Para entrar al dialogo, simplemente ve a Scene -> Project Settings.
+Para entrar al diálogo, simplemente ve a Scene -> Project Settings.
 
-Luego la ventana se abre, la tarea será seleccionar una escena principal. Esto puede hacerse fácilmente cambiando la propiedad application/main_scene y seleccionado 'hello.scn'.
+Luego de que la ventana se ha abierto, la tarea será seleccionar una escena principal. Esto puede hacerse fácilmente cambiando la propiedad application/main_scene y seleccionado 'hello.scn'.
 
 <p align="center"><img src="images/main_scene.png"></p>
 
