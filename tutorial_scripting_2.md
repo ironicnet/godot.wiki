@@ -1,4 +1,4 @@
-# Scripting (cotinuación) (Editando)
+# Scripting (cotinuación)
 
 ### Procesamiento
 
