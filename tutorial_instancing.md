@@ -1,8 +1,8 @@
-#Instanciamiento
+#Instanciamiento (Editando)
 
 ###Fundamento
 
-Tener una escena y arrojarle nodos puede funcionar en proyectos pequeños, pero a medida que los proyectos crecen, se utilizan más y más nodos y el trabajo puede volverse rápidamente inmanejable. Para resolver esto, Godot permite que los proyectos sean divididos en varias escenas. Esto, sin embargo, no funciona de igual manera en otros motores de desarrollo de juegos. De echo, es bastante diferente, motivo por el cual no deberías perderte este tutorial!
+Tener una escena y arrojarle nodos puede funcionar en proyectos pequeños, pero a medida que los proyectos crecen, se utilizan más y más nodos y el trabajo puede volverse rápidamente inmanejable. Para resolver esto, Godot permite que los proyectos sean divididos en varias escenas. Esto, sin embargo, no funciona de igual manera en otros motores de desarrollo de juegos. De hecho, es bastante diferente, motivo por el cual no deberías perderte este tutorial!
 
 Recapitulando: Una escena es una colección de nodos organizados en una estructura de árbol, donde sólo puede haber un solo nodo actuando como raíz. 
 
