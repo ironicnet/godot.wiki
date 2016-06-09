@@ -1,4 +1,4 @@
-# Escenas y Nodos (Editando)
+# Escenas y Nodos
 
 ### Introducción
 
