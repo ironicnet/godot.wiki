@@ -45,15 +45,15 @@ Selecciona la escena de la pelota (ball.scn). La pelota debería aparecer en el 
 
 <p align="center"><img src="images/continstanced.png"/></p>
 
-Presiona "Play" y Voila!
+Presiona "Play" y ¡Voila!
 
 <p align="center"><img src="images/playinst.png"/></p>
 
-La pelota instanciada cayó en el fondo del pozo. 
+La pelota instanciada cayó al fondo del pozo. 
 
 ###Un poco más
 
-Pueden haber tantas instancias en una escena como se desee. Sólo intenta instanciar más pelotas o duplicarlas (presionando "ctrl-D" o el botón "Duplicate"):
+Pueden haber tantas instancias en una escena como se desee. Sólo intenta instanciar más pelotas o duplicarlas (presionando "Ctrl + D" o el botón "Duplicate"):
 
 <p align="center"><img src="images/instmany.png"/></p>
 
@@ -61,7 +61,7 @@ Luego intenta correr la escena otra vez:
 
 <p align="center"><img src="images/instmanyrun.png"/></p>
 
-Está bueno, no? Así es como funciona el instanciamiento.
+Está bueno, ¿no? Así es como funciona el instanciamiento.
 
 ###Editando instancias
 
@@ -73,6 +73,10 @@ Lo próximo que sucederá es que aparecerá un botón verde con la etiqueta "Rev
 
 ###Conclusión
 
-El instanciamiento resulta provechoso, pero hay más en esto de lo que se ve a simple vista! La próxima parte del tutorial de instanciamiento debería cubrir el resto.
+El instanciamiento resulta provechoso, ¡pero hay más en esto de lo que se ve a simple vista! La próxima parte del tutorial de instanciamiento debería cubrir el resto.
 
 
+<br>
+[Anterior](https://github.com/ironicnet/godot/wiki/tutorial_scene)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+[Siguiente](https://github.com/ironicnet/godot/wiki/tutorial_instancing_2)
