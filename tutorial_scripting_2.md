@@ -154,7 +154,7 @@ func _someaction():
 
 ### Instanciando Escenas
 
-Instanciar una escena desde código es muy fácil y hazlo en dos pasos. Lo primero es cargar la escena desde el disco.
+Instanciar una escena desde código es muy fácil y puede hacerse en dos pasos. Lo primero es cargar la escena desde el disco.
 
 ```python
 var scene = load("res://myscene.scn") # cargará la escena cuando el script sea instanciado
@@ -165,11 +165,16 @@ Precargándola puede ser más conveniente algunas veces, ya que ocurre en tiempo
 ```python
 var scene = preload("res://myscene.scn") # cargará cuando el script sea parseado
 ```
-Pero 'la escena' todavía no es un nodo que contenga subnodos. Es empaquetado en un recurso especial llamado [PackedScene](class_packedscene). Para crear el nodo actual, la función [PackedScene.instance](class_packedscene#instance)() debe ser llamada. Este retornará el árbol de nodos que puede ser agregado a la escena activa:
+Pero 'la escena' todavía no es un nodo que contenga subnodos. Es empaquetado en un recurso especial llamado [PackedScene](class_packedscene). Para crear el nodo actual, la función [PackedScene.instance](class_packedscene#instance)() debe ser llamada. Ésta retornará el árbol de nodos que puede ser agregado a la escena activa:
 
 ```python
 var node = scene.instance()
 add_child(node)
 ```
 
-La ventaja de este proceso dos pasos es que una escena empaquetada podría mantenerse cargada y lista para usarse, así puede ser usada para crear tantas instancias como decidas. Es especialmente útil, por ejemplo, para instanciar muchos enemigos, balas, etc. rápidamente en la escena activa.
+La ventaja de este proceso de dos pasos es que una escena empaquetada podría mantenerse cargada y lista para usarse, así puede ser usada para crear tantas instancias como decidas. Es especialmente útil, por ejemplo, para instanciar muchos enemigos, balas, etc. rápidamente en la escena activa.
+
+<br>
+[Anterior](https://github.com/ironicnet/godot/wiki/tutorial_scripting)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+[Siguiente](https://github.com/ironicnet/godot/wiki/tutorial_2d)
