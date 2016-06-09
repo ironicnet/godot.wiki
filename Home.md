@@ -20,7 +20,7 @@ Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
 
 # Tutoriales
 
-####  Básico (Paso a Paso)
+####  Básico (paso a paso)
 
  1.  [Escenas y Nodos](tutorial_scene)
  2.  [Instanciamiento](tutorial_instancing)
