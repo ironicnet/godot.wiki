@@ -1,4 +1,4 @@
-<p align="center"><img src="http://www.godotengine.org/wp/wp-content/uploads/2014/01/godot_logo_63px_alto-02-021.png"/></p>
+<p align="center"><img src="http://godotengine.org/themes/godotengine/assets/logo.svg"/></p>
 # Introducción
 
 Bienvenido al Centro de Documentación en Español del Motor Godot. El objetivo de estas páginas es de proveer un acceso centralizado a todos los materiales relacionados con la documentación.
