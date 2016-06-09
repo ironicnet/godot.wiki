@@ -12,7 +12,7 @@ Actualmente la wiki se encuentra en proceso de traducción, pero cualquier perso
 Algunos tipos y nombres de métodos cambiaron recientemente, por favor leer:
 * [SceneMainLoop -> SceneTree Notes](devel_scene_tree)
 
-# Roadmap
+# Hoja de ruta
 
 * [Development Roadmap](devel_roadmap)
 * [Volunteers Needed](devel_volunteers)
