@@ -1,4 +1,4 @@
-#Instanciamiento (Editando)
+#Instanciamiento
 
 ###Fundamento
 
