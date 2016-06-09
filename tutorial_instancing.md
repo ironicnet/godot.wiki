@@ -20,7 +20,7 @@ En la figura anterior, la Escena B fue agregada a la Escena A como una instancia
 
 ###Instanciamiento, paso a paso
 
-Para aprender cómo hacer un instanciamiento, comencemos por descargar una [escena preparada](media/instancing.zip) para tales efectos [pre-made scene](media/instancing.zip).
+Para aprender cómo hacer un instanciamiento, comencemos por descargar una [escena preparada](media/instancing.zip) para tales efectos.
 
 Descomprime esta escena en cualquier lugar de tu preferencia. Luego, agrégala al "Project Manager" usando la opción "Import":
 
