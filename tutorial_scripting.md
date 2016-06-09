@@ -95,9 +95,9 @@ el cual mostrará la lista de señales que un Button puede emitir.
 
 Pero este ejemplo no lo uses. Nosotros no queremos hacer cosas *tan* fáciles. Entonces, por favor, ¡cierra esa pantalla!.
 
-En cualquier caso, en este punto es claro que nosotros estamos interesados en la señal "pressed", entonces en ves de hacerlo con la interfaz visual, la conexión será hecha usando código.
+En cualquier caso, en este punto es claro que nosotros estamos interesados en la señal "pressed", entonces en vez de hacerlo con la interfaz visual, la conexión será hecha usando código.
 
-Para esto, hay una función que probablemente es la única que los programadores de Godot usaran más, esta es [get_node](class_node#get_node)(). Esta función usa rutas para traer nodos en el árbol actual o de cualquier parte de la escena, relativa al nodo que mantiene el script.
+Para esto hay una función que probablemente es la única que los programadores de Godot usaran más, ésta es [get_node](class_node#get_node)(). Esta función usa rutas para traer nodos en el árbol actual o de cualquier parte de la escena, relativa al nodo que mantiene el script.
 
 Para traer el Button, lo siguiente debe ser usado:
 
@@ -107,7 +107,7 @@ get_node("Button")
 
 ```
 
-Entonces, al lado, un callback podra ser agregado para cuando un Button es precionado, que cambiara el texto del Label:
+Entonces, a continuación, un callback podrá ser agregado para cuando un Button sea presionado, que cambiará el texto del Label:
 
 ```python
 
@@ -149,4 +149,7 @@ Ejecutando la escena debería tener el resultado esperado cuando presione el But
 
 <p align="center"><img src="images/scripthello.png"></p>
 
- --- //[Juan Linietsky](reduzio@gmail.com) 2013/12/08 07:54//
+<br>
+[Anterior](https://github.com/ironicnet/godot/wiki/tutorial_instancing_2)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+[Siguiente](https://github.com/ironicnet/godot/wiki/tutorial_scripting_2)
