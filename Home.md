@@ -1,7 +1,7 @@
 <p align="center"><img src="http://godotengine.org/themes/godotengine/assets/logo.svg"/></p>
 # Introducción
 
-Bienvenido al Centro de Documentación en Español del Motor Godot. El objetivo de estas páginas es de proveer un acceso centralizado a todos los materiales relacionados con la documentación.
+Bienvenido al Centro de Documentación en Español de Godot Engine. El objetivo de estas páginas es de proveer un acceso centralizado a todos los materiales relacionados con la documentación.
 
 Los elementos ~~tachados~~ significa **que la funcionalidad existe**, pero que la documentación para ello no se ha escrito aún.
 
