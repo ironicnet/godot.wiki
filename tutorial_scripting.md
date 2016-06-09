@@ -65,11 +65,11 @@ Escoje el nombre del archivo para el script (si tú guardaste la escena anterior
 
 <p align="center"><img src="images/scriptcreate.png"></p>
 
-Una ves echo esto, el script será creado y agragado al nodo. tu puedes ver esto tanto como un icono extra en el nodo, como también en la propiedad script:
+Una ves hecho esto, el script será creado y agregado al nodo. Tú puedes ver esto tanto como un icono extra en el nodo, como también en la propiedad script:
 
 <p align="center"><img src="images/scriptadded.png"></p>
 
-Para editar el script, pulser el icono de script de arriba (la interfaz de usuario le llevará directamente a la pantalla del editor de script). Entonces aquí:
+Para editar el script, pulse el icono de script de arriba (la interfaz de usuario le llevará directamente a la pantalla del editor de script). Entonces aquí:
 
 <p align="center"><img src="images/script_template.png"></p>
 
@@ -77,7 +77,7 @@ No hay mucho, La función "_ready()" es llamada cuando el nodo (y todos sus hijo
 
 #### El Rol del Script
 
-Un script básicamente agrega un comportamiento al nodo. es usado para controlar las funciones del nodo como también otros nodos (hijos, padres, pares, etc). El contexto local del script es el nodo (tal cual como en una regular herencia) y las funciones virtuales del nodo son capturadas por el script.
+Un script básicamente agrega un comportamiento al nodo. Es usado para controlar las funciones del nodo como también otros nodos (hijos, padres, hermanos, etc.). El contexto local del script es el nodo (tal cual como en una herencia regular) y las funciones virtuales del nodo son capturadas por el script.
 
 <p align="center"><img src="images/brainslug.jpg"></p>
 
