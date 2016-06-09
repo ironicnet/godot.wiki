@@ -29,13 +29,18 @@ Lo siguiente es un ejemplo mas complejo, un tipo de juego de mundo abierto con u
 
 <p align="center"><img src="images/openworld_instancing.png"/></p>
 
-Hace algunos cuartos con muebles, entonces conéctalos. Haz una casa después, y usa esos cuartos en su interior. La casa puede ser parte de una ciudadela, que tiene muchas casas. Finalmente la ciudadela puede ser puesta en el mapa del terreno del mundo. Agrega también guardias y otros NPCs al la ciudadela, previamente creados en su escena.
+Haz algunos cuartos con muebles, luego conéctalos. Haz una casa después, y usa esos cuartos en su interior. La casa puede ser parte de una ciudadela, que tiene muchas casas. Finalmente la ciudadela puede ser puesta en el mapa del terreno del mundo. Agrega también guardias y otros NPCs a la ciudadela, previamente creados en su escena.
 
-Con Godot, los juegos pueden crecer rápidamente como decidas, ya que sólo más escenas tienen que ser hechas e instanciadas. El editor UI está también diseñado para ser operado por no programadores también, ya que el proceso usual de un equipo de desarrollo contempla artistas 3D o 2D, diseñadores de niveles, diseñadores de juego, animadores, etc, todos trabajando con la interfaz del editor.
+Con Godot, los juegos pueden crecer rápidamente tanto como tú decidas, ya que sólo más escenas tienen que ser hechas e instanciadas. El editor UI también está diseñado para ser operado por no programadores, ya que el proceso usual de un equipo de desarrollo contempla artistas 3D o 2D, diseñadores de niveles, diseñadores de juego, animadores, etc., todos trabajando con la interfaz del editor.
 
 
-###Sobrecarga de información!
-No te preocupes mucho, la parte importante de este tutorial es crear conciencia de como las escenas e instancias son usadas en la vida real. La mejor forma de entender todo esto es hacer algunos juegos.
+###¡Sobrecarga de información!
+No te preocupes mucho, la parte importante de este tutorial es crear conciencia de cómo las escenas e instancias son usadas en la vida real. La mejor forma de entender todo esto es hacer algunos juegos.
 
-Todo será muy obvio cuando lo pongas en practica, entonces, por favor no te rasques la cabeza y ve al siguiente tutorial!
+Todo será muy obvio cuando lo pongas en práctica, entonces, ¡por favor no te rasques la cabeza y ve al siguiente tutorial!
 
+
+<br>
+[Anterior](https://github.com/ironicnet/godot/wiki/tutorial_instancing)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+[Siguiente](https://github.com/ironicnet/godot/wiki/tutorial_scripting)
