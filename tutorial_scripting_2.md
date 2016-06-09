@@ -143,9 +143,9 @@ func _someaction():
 
 Cuando un nodo es liberado, también libera todos sus nodos hijos. Gracias a esto, eliminar manualmente nodos es mucho más simple de lo que parece. Solo libera el nodo base y todo lo demás en el sub-arbol se va con él.
 
-Sin embargo, podría pasar muy a menudo que nosotros podríamos querer eliminar un nodo que actualmente esta "bloqueado", esto significa, que el nodo está emitiendo una señal o llamando a una función. Esto resultara en romper el juego. Corriendo Godot, en el Depurador a menudo capturará este caso y te alertará de él.
+Sin embargo, podría pasar muy a menudo que nosotros podríamos querer eliminar un nodo que actualmente está "bloqueado", esto significa, que el nodo está emitiendo una señal o llamando a una función. Esto resultará en la finalización del juego. Corriendo Godot en el Depurador a menudo capturará este caso y te alertará de él.
 
-La forma segura de eliminar un nodo es usando [queue_free](class_node#queue_free)() en ves. Este borra el nodo durante su inactividad, con seguridad.
+La forma más segura de eliminar un nodo es usando [queue_free](class_node#queue_free)(). Este borra el nodo durante el estado de inactividad, con seguridad.
 
 ```python
 func _someaction():
