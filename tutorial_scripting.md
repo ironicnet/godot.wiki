@@ -93,7 +93,7 @@ el cual mostrará la lista de señales que un Button puede emitir.
 
 <p align="center"><img src="images/button_connections.png"></p>
 
-Pero este ejemplo no lo uses. Nosotros no queremos hacer cosas *tan* fáciles. Entonces, por favor, ¡cierra esa pantalla!.
+Pero en este ejemplo no los usaremos. Nosotros no queremos hacer cosas *tan* fáciles. Entonces, por favor, ¡cierra esa pantalla!.
 
 En cualquier caso, en este punto es claro que nosotros estamos interesados en la señal "pressed", entonces en vez de hacerlo con la interfaz visual, la conexión será hecha usando código.
 
