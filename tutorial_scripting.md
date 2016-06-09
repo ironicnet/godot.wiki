@@ -2,11 +2,11 @@
 
 ### Introducción
 
-Mucho se ha dicho de herramientas que permiten a los usuarios crear video juegos sin programación. Ha sido un sueño para muchos desarrolladores independientes crear juegos sin aprender como codificar. Esta necesidad ha estado por mucho tiempo, incluso dentro de empresas, donde los diseñadores de juegos que tienen más control del flujo del juego.
+Mucho se ha dicho de herramientas que permiten a los usuarios crear videojuegos sin programación. Ha sido un sueño para muchos desarrolladores independientes crear juegos sin aprender como codificar. Esta necesidad ha existido por mucho tiempo, incluso dentro de empresas, donde los diseñadores de juegos desean tener más control del flujo del juego.
 
-Muchos productos han sido lanzados prometiendo un entorno sin programación, pero el resultado es a menudo incompleto, muy complejo o ineficiente comparado con el tradicional código. Como resultado, la programación esta aquí para quedarse por un largo tiempo. De hecho, la dirección general en el motor del juego ha sido agregar herramientas que intenten reducir la cantidad de código que se necesita para escribir tareas especificas, para acelerar el desarrollo.
+Muchos productos han sido lanzados prometiendo un entorno sin programación, pero el resultado es a menudo incompleto, muy complejo o ineficiente comparado con el tradicional código. Como resultado, la programación está aquí para quedarse por un largo tiempo. De hecho, la dirección general en el motor del videojuego ha sido agregar herramientas que intenten reducir la cantidad de código que se necesita para escribir tareas especificas, para acelerar el desarrollo.
 
-En este sentido, Godot ha tomado algunas decisiones de diseño usables para alcanzar esa meta. Lo primero y mas importante es el sistema de escenas. El objetivo de este, no tan obvio al principio, pero que trabaja bien después. Es decir, para aliviar a los programadores de la responsabilidad de la arquitectura de código.
+En este sentido, Godot ha tomado algunas decisiones útiles de diseño para alcanzar esa meta. Lo primero y más importante es el sistema de escenas. El objetivo de éste no es tan obvio al principio, pero trabaja bien después. Es decir, le quita a los programadores la responsabilidad de la arquitectura de código.
 
 Cuando se diseñan juegos usando el sistema de escenas, el proyecto entero es fragmentado en escenas *complementarias* (no individuales en si). Las escenas complementan a otra, envés de partir por separado. 
 Habrá un montón de ejemplos sobre esto más adelante, pero es muy importante que lo recuerde.
