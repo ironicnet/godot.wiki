@@ -130,4 +130,5 @@ Como nota al margen, para futuras referencias y un poco fuera de contexto (¡est
 Este tutorial habla sobre "Escenas y Nodos", pero hasta ahora solo ha habido ¡**una** escena y **un** nodo! No te preocupes, el próximo tutorial se ocupará de eso...
 
 [<- Atrás](https://github.com/ironicnet/godot/wiki)
+`&emsp;&emsp;&emsp;&emsp;`
 [Siguiente ->](https://github.com/ironicnet/godot/wiki/tutorial_instancing)
