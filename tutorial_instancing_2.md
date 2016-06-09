@@ -13,7 +13,7 @@ Las Instancias tiene muchos usos prácticos. Echa un vistazo, al instanciar tien
 Pero el punto fuerte real de las instancias de escena es que trabajan como un excelente lenguaje de diseño.
 Este es más o menos lo que hace a Godot especial y diferente a cualquier otro motor que hay. Todo el motor fue diseñado desde cero en torno a este concepto.
 
-Cuando haces juegos con Godot, el enfoque recomendado es dejar de lado otros patrones de diseño como MVC o diagramas de Relacion-Entidad y comenzar a pensar en los juegos de una forma más natural. Empieza por imaginar los elementos visibles en un juego, los que pueden ser nombrados no solo por un programador sino por cualquiera.
+Cuando haces juegos con Godot, el enfoque recomendado es dejar de lado otros patrones de diseño como MVC o Diagramas de Relación-Entidad y comenzar a pensar en los juegos de una forma más natural. Empieza por imaginar los elementos visibles en un juego, los que pueden ser nombrados no solo por un programador sino por cualquiera.
 
 Por ejemplo, Así es como un simple juego de disparos puede ser imaginado:
 
