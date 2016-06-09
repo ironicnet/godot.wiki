@@ -2,7 +2,7 @@
 
 ###Fundamento
 
-Tener una escena y arrojarle nodos puede funcionar en proyectos pequeños, pero a medida que los proyectos crecen, se utilizan más y más nodos y el trabajo puede volverse rápidamente inmanejable. Para resolver esto, Godot permite que los proyectos sean divididos en varias escenas. Esto, sin embargo, no funciona de igual manera en otros motores de desarrollo de juegos. De hecho, es bastante diferente, motivo por el cual no deberías perderte este tutorial!
+Tener una escena y arrojarle nodos puede funcionar en proyectos pequeños, pero a medida que los proyectos crecen, se utilizan más y más nodos y el trabajo puede volverse rápidamente inmanejable. Para resolver esto, Godot permite que los proyectos sean divididos en varias escenas. Esto, sin embargo, no funciona de igual manera en otros motores de desarrollo de juegos. De hecho, es bastante diferente, ¡motivo por el cual no deberías perderte este tutorial!
 
 Recapitulando: Una escena es una colección de nodos organizados en una estructura de árbol, donde sólo puede haber un solo nodo actuando como raíz. 
 
@@ -16,11 +16,11 @@ Luego, mientras se está editando una escena existente o una nueva, otras escena
 
 <p align="center"><img src="images/instancing.png"/></p>
 
-En figura anterior, la Escena B fue agregada a la Escena A como una instancia. Puede parecer extraño en un principio, pero al final de este tutorial tendrá mucho sentido!
+En la figura anterior, la Escena B fue agregada a la Escena A como una instancia. Puede parecer extraño en un principio, ¡pero al final de este tutorial tendrá mucho sentido!
 
 ###Instanciamiento, paso a paso
 
-Para aprender cómo hacer un instanciamiento, comencemos por descargar una escena preparada para tales efectos [pre-made scene](media/instancing.zip).
+Para aprender cómo hacer un instanciamiento, comencemos por descargar una [escena preparada](media/instancing.zip) para tales efectos [pre-made scene](media/instancing.zip).
 
 Descomprime esta escena en cualquier lugar de tu preferencia. Luego, agrégala al "Project Manager" usando la opción "Import":
 
