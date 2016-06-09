@@ -92,22 +92,22 @@ func _notification(what):
 ```
 
 La documentación de cada clase en [class list](class_class_list) muestra las notificaciones que pueden recibir.
-Sin embargo, de nuevo, para la mayoría de los casos el script proporciona funciones más simples sobrescribibles.
+Sin embargo, de nuevo, para la mayoría de los casos el script proporciona funciones más simples sobreescribibles.
 
-### Funciones Sobrescribibles
+### Funciones Sobreescribibles
 
-Como se mencionó antes, es mejor usar esas funciones. Los nodos proveen muchas funciones sobrescribibles útiles, que son descritas como sigue:
+Como se mencionó antes, es mejor usar esas funciones. Los nodos proveen muchas funciones sobreescribibles útiles, que son descritas como sigue:
 
 ```python
 
 func _enter_tree():
-   pass # Cuando el nodo entra al _Scene Tree_, se activa y esta función es llamada. los nodos hijos no han entrado a la escena activa aun. En general, es mejor usar _ready() en algunos casos.
+   pass # Cuando el nodo entra al _Scene Tree_, se activa y esta función es llamada. los nodos hijos no han entrado a la escena activa aún. En general, es mejor usar _ready() en algunos casos.
 
 func _ready():
    pass # Esta función es llamada después de _enter_tree, pero se asegura que todos los nodos hijos hayan entrado al _Scene Tree_ y se activen
    
 func _exit_tree():
-   pass #Cuando el nodo existe en el _Scene Tree_, esta funcion es llamada. Todos los nodos hijos han salido de _Scene Tree_ en este punto y todos quedan inactivos.
+   pass #Cuando el nodo existe en el _Scene Tree_, esta función es llamada. Todos los nodos hijos han salido de _Scene Tree_ en este punto y todos quedan inactivos.
    
 func _process(delta):
    pass #Cuando set_process() es activado, este es llamado en cada frame.
@@ -141,7 +141,7 @@ func _someaction():
    s.free() # inmediatamente remueve el nodo desde la escena y lo libera
 ```
 
-Cuando un nodo es liberado, también libera todos sus nodos hijos. Porque de esto, manualmente eliminar nodos es mucho más simple de lo que parece. Solo libera el nodo base y todo lo demás en el sub-arbol se va con él.
+Cuando un nodo es liberado, también libera todos sus nodos hijos. Gracias a esto, eliminar manualmente nodos es mucho más simple de lo que parece. Solo libera el nodo base y todo lo demás en el sub-arbol se va con él.
 
 Sin embargo, podría pasar muy a menudo que nosotros podríamos querer eliminar un nodo que actualmente esta "bloqueado", esto significa, que el nodo está emitiendo una señal o llamando a una función. Esto resultara en romper el juego. Corriendo Godot, en el Depurador a menudo capturará este caso y te alertará de él.
 
