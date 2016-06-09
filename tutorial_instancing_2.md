@@ -1,10 +1,10 @@
-# Instanciamiento (Continuación)
+# Instanciamiento (Continuación) (Editando)
 
 ###Recapitulación
 
 Las Instancias tiene muchos usos prácticos. Echa un vistazo, al instanciar tienes:
 
-* La habilidad para subdividir las escenas y hacerlas fácil de administrar
+* La habilidad para subdividir las escenas y hacerlas fácil de administrar.
 * Una mayor alternativa flexible para prefabricados (y mucho más poderoso dado que las instancias trabajan a muchos niveles)
 * Una forma de diseño del flujo del juego más compleja o incluso UIs (Los elementos UI son nodos en Godot también).
 
