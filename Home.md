@@ -1,11 +1,11 @@
 <p align="center"><img src="http://www.godotengine.org/wp/wp-content/uploads/2014/01/godot_logo_63px_alto-02-021.png"/></p>
 # Introducción
 
-Bienvenido al Centro de Documentación en Español del Motor Godot . El objetivo de estas páginas es de proveer un acceso centralizado a todos los materiales relacionados con la documentación.
+Bienvenido al Centro de Documentación en Español del Motor Godot. El objetivo de estas páginas es de proveer un acceso centralizado a todos los materiales relacionados con la documentación.
 
 Los elementos ~~tachados~~ significa **que la funcionalidad existe**, pero que la documentación para ello no se ha escrito aún.
 
-# Atención!
+#¡Atención!
 
 Actualmente la wiki se encuentra en proceso de traducción, pero cualquier persona puede colaborar editando o añadiendo paginas.
 
