@@ -118,13 +118,13 @@ Luego de que la ventana se ha abierto, la tarea será seleccionar una escena pri
 
 <p align="center"><img src="images/main_scene.png"></p>
 
-Con este cambio, presionando el simple boton Play (o F5) podra ejecutar el proyecto, no importa qué escena se está editando.
+Con este cambio, presionando el botón simple Play (o F5) podrás ejecutar el proyecto, no importa qué escena se está editando.
 
-volviendo al dialogo de configuraciones del proyecto. Este dialogo provee un montón de opciones que pueden ser agregadas al engine.cfg y mostrar sus valores por defecto. Si el valor por defecto está bien, entonces no es necesario cambiarlo. Cuando un valor es cambiado, un tique es marcado a la izquierda del nombre. Esto significa que la propiedad será guardada al archivo engine.cfg y recordada.
+Volviendo al diálogo de configuraciones del proyecto, este diálogo provee un montón de opciones que pueden ser agregadas al engine.cfg y mostrar sus valores por defecto. Si el valor por defecto está bien, entonces no es necesario cambiarlo. Cuando un valor es cambiado, una palomita es marcada a la izquierda del nombre. Esto significa que la propiedad será guardada al archivo engine.cfg y recordada.
 
-Como nota al margen, para futuras referencias y un poco fuera de contexto (este es el primer tutorial después de todo!), es también posible agregar opciones de configuraciones personalizadas y leerlas en tiempo de ejecución usando el singletón [Globals](class_globals).
+Como nota al margen, para futuras referencias y un poco fuera de contexto (¡este es el primer tutorial después de todo!), es también posible agregar opciones de configuraciones personalizadas y leerlas en tiempo de ejecución usando el singletón [Globals](class_globals).
 
 
 ### Continuará...
 
-Este tutorial habla sobre "Escena**s** y Nodo**s**", pero hasta ahora ha habido solo **una** escena y **un** nodo! No te preocupes, el próximo tutorial se ocupará de eso...
+Este tutorial habla sobre "Escenas y Nodos", pero hasta ahora solo ha habido ¡**una** escena y **un** nodo! No te preocupes, el próximo tutorial se ocupará de eso...
