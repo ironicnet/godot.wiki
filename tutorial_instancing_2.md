@@ -1,4 +1,4 @@
-# Instanciamiento (Continuación) (Editando)
+# Instanciamiento (continuación) (Editando)
 
 ###Recapitulación
 
@@ -23,7 +23,7 @@ Es bastante fácil llegar a un diagrama como este para casi cualquier tipo de ju
 
 Luego de que este diagrama existe, hacer un juego estará basado en crear una escena para cada uno de esos nodos, y usar instancias (ya sea por código -más de eso después- o desde el editor) para representar la pertenencia.
 
-Mucho del tiempo programando juegos (o software en general) es usado en diseñar una arquitectura y montando componentes del juego a la arquitectura. Diseñar basado en escenas remplaza eso y hace el desarrollo mucho mas rápido y mas sencillo, permitiendo concentrarse en el juego en si. un diseño basado en Escenas/instancia es extremadamente eficiente en el ahorro de una gran parte del trabajo, ya que la mayoría de los componentes diseñados hacen referencia directamente a la escena. De esta forma, nada o poco código estructurado es necesario.
+Mucho del tiempo invertido en programar juegos (o software en general) es usado en diseñar una arquitectura y montando componentes del juego a la arquitectura. El diseño basado en escenas remplaza eso y hace el desarrollo mucho más rápido y sencillo, permitiendo concentrarse en el juego en sí. Un diseño basado en Escenas/Instanciación es extremadamente eficiente en el ahorro de una gran parte del trabajo, ya que la mayoría de los componentes diseñados hacen referencia directamente a la escena. De esta forma, nada o poco código estructurado es necesario.
 
 Lo siguiente es un ejemplo mas complejo, un tipo de juego de mundo abierto con un montón de assets y partes que interactúan:
 
