@@ -1,8 +1,8 @@
-# Scripting (Cotinuación)
+# Scripting (cotinuación) (Editando)
 
 ### Procesamiento
 
-Muchas acciones en Godot son lanzadas por callbacks o funciones virtuales, así que no hay necesidad de comprobar en el código escrito a cada momento. Adicionalmente, se puede hacer mucho con los Animation Players (Reproductores de animación).
+Muchas acciones en Godot son accionadas por callbacks o funciones virtuales, así que no hay necesidad de comprobar código escrito que se ejecuta a constantemente. Adicionalmente, se puede hacer mucho con los Animation Players (Reproductores de animación).
 
 Sin embargo, todavía es un caso muy común tener un proceso de script en cada frame. hay dos tipos de procesamiento, procesamiento idel (inactivo) y procesamiento fixed (fijo)
 
