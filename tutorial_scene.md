@@ -46,7 +46,7 @@ Básicamente, El editor de Godot es un *editor de escena*. Tiene un montón de h
 
 ### Creando un Nuevo Proyecto
 
-La teoría es aburrida, entonces cambiemos de tema y vamos a lo práctico. Siguiendo una larga tradición en tutoriales, el primer proyecto será un Hola Mundo. Para esto el editor será usado.
+La teoría es aburrida, entonces cambiemos de tema y vamos a lo práctico. Siguiendo una larga tradición en tutoriales, el primer proyecto será un "Hola Mundo!". Para esto el editor será usado.
 
 Cuando Godot es ejecutado sin un proyecto, El Administrador de Proyectos aparece. Esto ayuda a los desarrolladores a gestionar sus proyectos.
 
@@ -62,11 +62,11 @@ Luego que el "Nuevo Proyecto" es creado, el siguiente paso es abrirlo. Este abri
 
 <p align="center"><img src="images/editor.png"></p>
 
-Como mencioné antes, hacer juegos en Godot es como empezar en una cocina, vamos a abrir el refrigerador y agregar algunos nodos frescos al proyecto. Comenzaremos con un "Hola Mundo!". Para hacer esto, El boton "New Node" debe ser presionado:
+Como mencioné antes, hacer juegos en Godot es como empezar en una cocina, vamos a abrir el refrigerador y agregar algunos nodos frescos al proyecto. Comenzaremos con un "Hola Mundo!". Para hacer esto, el botón "New Node" debe ser presionado:
 
 <p align="center"><img src="images/newnode.png"></p>
 
-Este abrirá el dialogo de Creador de Nodo, mostrando una larga lista de nodos que pueden ser creados:
+Este abrirá el diálogo de Creador de Nodo, mostrando una larga lista de nodos que pueden ser creados:
 
 <p align="center"><img src="images/createnode.png"></p>
 
@@ -74,7 +74,7 @@ Desde allí, selecciona el nodo "Label" primero. Buscar por él es probablemente
 
 <p align="center"><img src="images/nodesearch.png"></p>
 
-Y finalmente, crea el Label! Un montón de cosas pasan cuando Crear es presionado:
+Y finalmente, ¡crea el Label! Un montón de cosas pasan cuando Crear es presionado:
 
 <p align="center"><img src="images/addedlabel.png"></p>
 
@@ -82,11 +82,11 @@ Primero que todo, la escena es cambiada al editor 2D (porque Label es un tipo de
 
 El nodo aparece en el editor de árbol de la escena (caja en la esquina superior derecha), y las propiedades de Label aparecen en el Inspector (caja en la esquina inferior derecha)
 
-El siguiente paso, será cambiar la propiedad "Text" del Label, cambialo a "Hello, World!":
+El siguiente paso, será cambiar la propiedad "Text" del Label, cámbialo a "Hello, World!":
 
 <p align="center"><img src="images/hw.png"></p>
 
-Bien, todo está listo para ejecutar la escena!, Presiona el botón PLAY SCENE en la barra superior (o presiona F6)
+Bien, ¡todo está listo para ejecutar la escena!, Presiona el botón PLAY SCENE en la barra superior (o presiona F6)
 
 <p align="center"><img src="images/playscene.png"></p>
 
