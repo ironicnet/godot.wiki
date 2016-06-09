@@ -4,11 +4,11 @@
 
 <p align="center"><img src="images/chef.png"></p>
 
-Imagina por un segundo que tu no eres más un desarrollador de juegos, sino, un chef!, así que cambia tu estilo hipster y cámbiala por un toque y una chaqueta doblemente abotonada. Ahora, en vez de hacer juegos, tu creas unas nuevas y deliciosas recetas para tus invitados.
+Imagina por un segundo que tú no eres más un desarrollador de videojuegos, sino ¡un chef! Así que cambia tu estilo hipster y cámbiala por un toque y una chaqueta doblemente abotonada. Ahora, en vez de hacer videojuegos, tú creas unas nuevas y deliciosas recetas para tus invitados.
 
-Entonces, Como hace un chef para crear una receta?. Las recetas están divididas en 2 partes, la primera son los ingredientes y la segunda las instrucciones para prepararla. De esta forma, cualquiera puede seguir la receta y saborear su magnifica creación.
+Entonces, ¿cómo hace un chef para crear una receta?. Las recetas están divididas en 2 partes, la primera son los ingredientes y la segunda las instrucciones para prepararla. De esta forma, cualquiera puede seguir la receta y saborear tu magnifica creación.
 
-Hacer juegos en Godot se siente más o menos de la misma manera. Usar el motor se siente como empezar en una cocina. En esta cocina, los *nodos* son como un refrigerador lleno de ingredientes frescos para cocinarlos.
+Hacer videojuegos en Godot se siente más o menos de la misma manera. Usar el motor se siente como empezar en una cocina. En esta cocina, los *nodos* son como un refrigerador lleno de ingredientes frescos para cocinarlos.
 
 Hay muchos tipos de nodos, algunos muestran imágenes, otros reproducen sonido, otros muestran modelos 3D, etc.
 Hay docenas de ellos.
