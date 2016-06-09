@@ -83,17 +83,18 @@ Un script básicamente agrega un comportamiento al nodo. Es usado para controlar
 
 #### Manipulando una Señal
 
-Señales son usadas en su mayoría en los nodos de GUI, (aunque otro nodos también tienen). Las señales son "emitidas" cuando algun tipo de accion especifica pasa, y puede ser conectado a cualquier funcion de cualquier instancia de script. En este paso, la señal "pressed" del Button será conectada a una función personalizada.
+Las señales son usadas en su mayoría en los nodos de GUI, (aunque otro nodos también las tienen). Las señales son "emitidas" cuando algún tipo de acción especifica sucede, y puede ser conectada a cualquier función de cualquier instancia del script. En este paso, la señal "pressed" del Button será conectada a una función personalizada.
 
-Hay una Interfaz para conectar señales, solo selecciona el nodo y presiona el botón "Signals":
+Hay una interfaz para conectar señales, solo selecciona el nodo y presiona el botón "Signals":
 
 <p align="center"><img src="images/signals.png"></p>
 
-Cual mostrará la lista de señales que un Button puede emitir
+el cual mostrará la lista de señales que un Button puede emitir.
 
 <p align="center"><img src="images/button_connections.png"></p>
 
-Pero este ejemplo no lo uses. Nosotros no queremos hacer cosas *tan* fáciles. Entonces por favor cierra esa pantalla!.
+Pero este ejemplo no lo uses. Nosotros no queremos hacer cosas *tan* fáciles. Entonces, por favor, ¡cierra esa pantalla!.
+
 En cualquier caso, en este punto es claro que nosotros estamos interesados en la señal "pressed", entonces en ves de hacerlo con la interfaz visual, la conexión será hecha usando código.
 
 Para esto, hay una función que probablemente es la única que los programadores de Godot usaran más, esta es [get_node](class_node#get_node)(). Esta función usa rutas para traer nodos en el árbol actual o de cualquier parte de la escena, relativa al nodo que mantiene el script.
