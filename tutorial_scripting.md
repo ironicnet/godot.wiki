@@ -8,25 +8,24 @@ Muchos productos han sido lanzados prometiendo un entorno sin programación, per
 
 En este sentido, Godot ha tomado algunas decisiones útiles de diseño para alcanzar esa meta. Lo primero y más importante es el sistema de escenas. El objetivo de éste no es tan obvio al principio, pero trabaja bien después. Es decir, le quita a los programadores la responsabilidad de la arquitectura de código.
 
-Cuando se diseñan juegos usando el sistema de escenas, el proyecto entero es fragmentado en escenas *complementarias* (no individuales en si). Las escenas complementan a otra, envés de partir por separado. 
-Habrá un montón de ejemplos sobre esto más adelante, pero es muy importante que lo recuerde.
+Cuando se diseñan juegos usando el sistema de escenas, el proyecto entero es fragmentado en escenas *complementarias* (no individuales en sí). Las escenas complementan a otra, en vez de existir por separado. 
+Habrá un montón de ejemplos sobre esto más adelante, pero es muy importante que lo recuerdes.
 
 Para aquellos con una buena cantidad de conocimientos de programación, esto significa un patrón de diseño diferente a MVC. Godot promete eficiencia a costa de abandonar los hábitos del MVC, que se sustituyen por el patrón *escenas como complementos*.
 
-Godot además usa el patrón [extend](http://c2.com/cgi/wiki?EmbedVsExtend) para el scripting, significa que los scripts se extienden de todas las clases disponibles en el motor.
+Godot además usa el patrón [extend](http://c2.com/cgi/wiki?EmbedVsExtend) para el scripting, esto significa que los scripts extienden a todas las clases disponibles en el motor.
 
 
 ### GDScript
 
-[GDScript](gdscript) (click en el link para referencia) es un lenguaje de scripting dinámicamente tipado 
-que encaja dentro de Godot. Fue diseñado con los siguientes objetivos:
+[GDScript](gdscript) (click en el link para referencia) es un lenguaje de scripting de tipado dinámico dentro de Godot. Fue diseñado con los siguientes objetivos:
 
-* Los primero y mas importante, hacerlo simple, familiar y tan fácil de aprender como sea posible.
+* El primero y más importante, hacerlo simple, familiar y tan fácil de aprender como sea posible.
 * Crear código legible y libre de errores. La sintaxis es principalmente tomada de Python.
 
-Los programadores generalmente toman algunos días en aprenderlo, y en dos semanas sentirse confortables con él.
+Los programadores generalmente toman algunos días en aprenderlo, y en dos semanas sentirse cómodos con él.
 
-Aunque como con muchos lenguajes dinámicamente tipados, la mayor productividad (código es fácil de aprender, rápido de escribir, sin complicaciones, etc.) está balanceada con una penalización en el rendimiento, pero más código crítico ya está escrito en C++ en el motor (operaciones con vectores, física, matemática, indexación, etc.), hace que el rendimiento resultante sea más que suficiente para la mayoría de los tipos de juegos.
+Aunque como con muchos lenguajes de tipado dinámico, el aumento de la productividad (el código es fácil de aprender, rápido de escribir, sin complicaciones, etc.) está balanceado con una penalización en el rendimiento, pero el código más crítico ya está escrito en C++ en el motor (operaciones con vectores, física, matemática, indexación, etc.), lo que hace que el rendimiento resultante sea más que suficiente para la mayoría de los tipos de videojuegos.
 
 En este caso, si más rendimiento es requerido, las secciones críticas pueden ser escritas en C++ y expuestas transparentemente al script. Esto permite remplazar una clase GDScript con una en C++ sin alterar el resto del juego.
 
